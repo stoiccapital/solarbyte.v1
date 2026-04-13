@@ -3,8 +3,8 @@ import "./globals.css";
 import { DEFAULT_THEME } from "../lp-system/config/preferences";
 
 export const metadata: Metadata = {
-  title: "Landing Page Template",
-  description: "Minimal reusable landing page template",
+  title: "Routenoptimierung",
+  description: "Optimieren Sie die Routen um Zeit zu sparen.",
 };
 
 export default function RootLayout({
