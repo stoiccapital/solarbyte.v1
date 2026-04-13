@@ -18,13 +18,10 @@ export type TestimonialsProps = {
  * Grid: 1 column mobile, 2–3 desktop, gaps via grid tokens
  */
 export function Testimonials({ copy, theme }: TestimonialsProps) {
-  const testimonials = copy.testimonials && copy.testimonials.length > 0 
-    ? copy.testimonials 
-    : [
-        { quote: 'Great product!', name: 'Customer', role: 'User', metric: undefined },
-        { quote: 'Highly recommended.', name: 'Client', role: 'Team Lead', metric: undefined },
-        { quote: 'Excellent service.', name: 'Partner', role: 'Director', metric: undefined },
-      ];
+  const testimonials = copy.testimonials ?? [];
+  if (testimonials.length === 0) {
+    return null;
+  }
 
   const testimonialCards = testimonials.slice(0, 3).map((testimonial, index) => (
     <TestimonialCard

@@ -2,8 +2,8 @@ import React from 'react';
 import type { SectionDeepDiveCopy } from '../config/types';
 import { SplitGrid } from '../components/layouts/SplitGrid';
 import { SingleColumn } from '../components/layouts/SingleColumn';
-import { ValuePropMock } from '../components/ui/mocks';
-import { spacing, typography, colors, maxTextWidth, globalBackground, ColorTheme } from '../config/design-system';
+import { HowItWorksMock } from '../components/ui/mocks/HowItWorksMock';
+import { spacing, typography, maxTextWidth, globalBackground, ColorTheme } from '../config/design-system';
 
 export type DeepDiveProps = {
   copy: SectionDeepDiveCopy;
@@ -17,7 +17,7 @@ export type DeepDiveProps = {
  * Internal: H2 → body block.y.md, Body → media block.y.lg
  */
 export function DeepDive({ copy, theme }: DeepDiveProps) {
-  void theme; // Reserved for future use, kept for API compatibility
+  const isDark = theme === 'dark';
   return (
     <section id="deep-dive" data-section-id="deep-dive" className={`${spacing.section.y.xl} ${globalBackground.neutral.darkest}`}>
       <SingleColumn>
@@ -32,7 +32,7 @@ export function DeepDive({ copy, theme }: DeepDiveProps) {
           </div>
           <div className="flex justify-center lg:justify-end">
             <div className="w-full max-w-xl lg:max-w-2xl">
-              <ValuePropMock kind="timeline" />
+              <HowItWorksMock dark={isDark} />
             </div>
           </div>
         </SplitGrid>

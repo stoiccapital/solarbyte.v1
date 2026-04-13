@@ -18,8 +18,13 @@ export type SecurityProps = {
  */
 export function Security({ copy, theme }: SecurityProps) {
   const themeColors = colors[theme];
+  const items = copy.items ?? [];
 
-  const securityItems = copy.items.map((item, index) => {
+  if (items.length === 0) {
+    return null;
+  }
+
+  const securityItems = items.map((item, index) => {
     const isEnterpriseCodeItem = item.title === 'Enterprise-Grade Code' || item.title === 'Enterprise-Qualität Code';
     const isSeoItem = item.title === 'SEO-Ready Structure' || item.title === 'SEO-fähige Struktur';
     const isResponsiveItem = item.title === 'Responsive + Dark/Light Mode';

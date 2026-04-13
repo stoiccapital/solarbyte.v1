@@ -2,7 +2,7 @@ import React from 'react';
 import type { SectionSocialProofCopy } from '../config/types';
 import { CenteredLayout } from '../components/layouts/CenteredLayout';
 import { LogoGrid } from '../components/ui/LogoGrid';
-import { spacing, typography, colors, globalBackground, ColorTheme } from '../config/design-system';
+import { spacing, globalBackground, ColorTheme } from '../config/design-system';
 
 export type SocialProofProps = {
   copy: SectionSocialProofCopy;
@@ -17,11 +17,14 @@ export type SocialProofProps = {
  * Internal: H2 → subtitle block.y.md, Subtitle → LogoGrid block.y.lg
  */
 export function SocialProof({ copy, theme }: SocialProofProps) {
-  const logos = Array.from({ length: 8 }, (_, i) => ({ src: undefined, alt: `Logo ${i + 1}` }));
+  const logos =
+    copy.logos && copy.logos.length > 0
+      ? copy.logos
+      : Array.from({ length: 8 }, (_, i) => ({ src: undefined, alt: `Logo ${i + 1}` }));
 
   const heading = copy.label ? (
     <div className={spacing.block.y.md}>
-      <h2 className={`${typography.h2} text-text-primary`}>
+      <h2 className="text-sm md:text-base font-medium text-text-primary">
         {copy.label}
       </h2>
     </div>

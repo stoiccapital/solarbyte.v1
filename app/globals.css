@@ -2,7 +2,7 @@
 
 /* Light theme (default) - :root has lower specificity */
 :root {
-  --bg-default: white;
+  --bg-default: #FFFFFF;
   --bg-neutral: rgb(245 247 250); /* Increased contrast for section separation */
   --bg-neutral-hover: rgb(235 239 245); /* Hover state for neutral backgrounds (more visible) */
   --bg-neutral-active: rgb(225 231 239); /* Active state for neutral backgrounds (stronger than hover) */

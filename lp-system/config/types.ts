@@ -8,6 +8,10 @@ export type SectionHeroCopy = {
 
 export type SectionSocialProofCopy = {
   label?: string;
+  logos?: {
+    src?: string;
+    alt: string;
+  }[];
 };
 
 export type SectionValuePropsCopy = {

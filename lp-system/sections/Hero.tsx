@@ -2,10 +2,10 @@ import React from 'react';
 import type { SectionHeroCopy } from '../config/types';
 import { CTAButton } from '../components/ui/CTAButton';
 import { CTAGroup } from '../components/ui/CTAGroup';
-import { HeroLpPreviewMock } from '../components/ui/mocks';
-import { SplitGrid } from '../components/layouts/SplitGrid';
+import { HeroDashboardMock } from '../components/ui/mocks/HeroDashboardMock';
 import { CenteredLayout } from '../components/layouts/CenteredLayout';
-import { spacing, typography, maxTextWidth, globalBackground, ColorTheme } from '../config/design-system';
+import { SplitGrid } from '../components/layouts/SplitGrid';
+import { spacing, typography, maxTextWidth, globalBackground, ColorTheme, components } from '../config/design-system';
 
 export type HeroProps = {
   copy: SectionHeroCopy;
@@ -20,6 +20,8 @@ export type HeroProps = {
  * Internal spacing: H1 → subtitle block.y.md, Subtitle → CTAGroup block.y.md
  */
 export function Hero({ copy, theme }: HeroProps) {
+  const isDark = theme === 'dark';
+
   return (
     <section id="hero" data-section-id="hero" className={`${spacing.section.y['2xl']} ${globalBackground.neutral.darkest}`}>
       <CenteredLayout>
@@ -36,13 +38,20 @@ export function Hero({ copy, theme }: HeroProps) {
             <div className={spacing.block.y.md}>
               <CTAGroup align="left" stack="horizontal">
                 <CTAButton variant="primary" theme={theme} label={copy.primaryCtaLabel} />
-                {copy.secondaryCtaLabel && (
-                  <CTAButton variant="ghost" theme={theme} label={copy.secondaryCtaLabel} />
-                )}
+                <a
+                  href="#features"
+                  className={`${components.button.secondary.base} bg-bg-default border border-border-subtle text-text-primary hover:bg-bg-neutral-hover hover:border-border-strong active:bg-bg-neutral-active active:border-border-strong cursor-pointer`}
+                >
+                  {copy.secondaryCtaLabel || 'Learn More'}
+                </a>
               </CTAGroup>
             </div>
           </div>
-          <HeroLpPreviewMock variant="single" />
+          <div className="flex items-center justify-center lg:justify-end">
+            <div className="w-full max-w-xl lg:max-w-2xl">
+              <HeroDashboardMock dark={isDark} />
+            </div>
+          </div>
         </SplitGrid>
       </CenteredLayout>
     </section>

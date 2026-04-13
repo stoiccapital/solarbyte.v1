@@ -30,7 +30,7 @@ export function UseCases({ copy, theme }: UseCasesProps) {
     const isProductLaunchItem = item.title === 'Product Launches' || item.title === 'Produktlaunches';
     const isMarketingCampaignsItem = item.title === 'Marketing Campaigns' || item.title === 'Marketingkampagnen';
     
-    let icon;
+    let icon: React.ReactNode | undefined;
     if (isAgenciesItem) {
       icon = (
         <Icon>
@@ -49,8 +49,6 @@ export function UseCases({ copy, theme }: UseCasesProps) {
           <MarketingCampaignsIcon />
         </Icon>
       );
-    } else {
-      icon = <div className={`${typography.textXs}`}>⚡</div>;
     }
     
     return (

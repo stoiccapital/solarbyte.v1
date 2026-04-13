@@ -1,176 +1,175 @@
 {
-  "example-lp": {
+  "fahrlygo-dispatch": {
     "hero": {
-      "eyebrow": "Productized Landing Pages",
-      "title": "Enterprise-grade landing pages, delivered in one week",
-      "subtitle": "Product-grade landing pages and multi-page websites for agencies. Scope defined upfront, predictable delivery.",
-      "primaryCtaLabel": "Get Started",
+      "eyebrow": "Route Optimization for Last Mile Delivery",
+      "title": "Stop routing on WhatsApp. Start delivering faster.",
+      "subtitle": "Automatic route optimization for last mile delivery operators. €5 per vehicle per month. No contracts.",
+      "primaryCtaLabel": "Join Waitlist",
       "secondaryCtaLabel": "Learn More"
     },
     "socialProof": {
+      "label": "Over 500 transport businesses already trust Fahrly",
+      "logos": [
+        { "alt": "AC Transfer GmbH" },
+        { "alt": "Muhammed GmbH" },
+        { "alt": "RheinTransfers GmbH" },
+        { "alt": "CounterTime GmbH" },
+        { "alt": "9PM GmbH" },
+        { "alt": "Drosselklappe GmbH" },
+        { "alt": "MK28 GmbH" },
+        { "alt": "YourCar GmbH" }
+      ]
     },
     "valueProps": {
-      "heading": "Everything you need",
-      "subtitle": "Professional landing pages that convert",
+      "heading": "Built for operators",
+      "subtitle": "Everything you need to run a tighter fleet",
       "items": [
         {
-          "title": "One Week Delivery",
-          "body": "From requirements to deployed site in one week."
+          "title": "Automatic Route Optimization",
+          "body": "Stop planning routes manually. Get optimized routes for every driver, every shift."
         },
         {
-          "title": "Consistent System",
-          "body": "Enterprise-grade structure and patterns every time."
+          "title": "€5 Per Vehicle Per Month",
+          "body": "Flat pricing. No setup fees. No contracts. Cancel anytime."
         },
         {
-          "title": "Performance Ready",
-          "body": "Optimized code, responsive design, SEO-ready structure."
+          "title": "Built for Germany",
+          "body": "Designed for last mile operators running on Amazon Flex, DHL, and similar platforms."
         }
       ]
     },
     "features": {
-      "heading": "Built for results",
-      "subtitle": "Everything that makes landing pages perform",
+      "heading": "What it does",
+      "subtitle": "Route optimization that works in the real world",
       "items": [
         {
-          "title": "Bilingual Copy Included",
-          "body": "English and German copy included by default."
+          "title": "Multi-Stop Route Planning",
+          "body": "Optimize routes across dozens of stops per driver in seconds."
         },
         {
-          "title": "Performance Optimization",
-          "body": "Fast load times and optimized assets built in."
+          "title": "Fleet-Wide Visibility",
+          "body": "See all your drivers and routes in one place. No more chasing updates on WhatsApp."
         },
         {
-          "title": "Deployment Ready",
-          "body": "Deployed and ready to go, source code included."
+          "title": "Works on Any Device",
+          "body": "Drivers use it on their phone. You manage it from anywhere."
         }
       ]
     },
     "deepDive": {
       "heading": "How it works",
-      "subtitle": "One week from start to launch",
+      "subtitle": "Up and running in minutes",
       "steps": [
         {
-          "title": "Define scope upfront",
-          "body": "Share requirements, goals, and brand assets. Scope is defined before work begins."
+          "title": "Add your vehicles and drivers",
+          "body": "Set up your fleet in minutes. No technical knowledge required."
         },
         {
-          "title": "We build in one week",
-          "body": "Your landing page or website is built with copy, responsive design, dark/light mode, and performance optimization."
+          "title": "Import your stops",
+          "body": "Upload your delivery list and we calculate the optimal routes automatically."
         },
         {
-          "title": "One revision included, then launch",
-          "body": "Review, make adjustments with your included revision, and deploy. Source code delivered."
+          "title": "Send routes to drivers",
+          "body": "Drivers receive their optimized route directly. You track progress in real time."
         }
       ]
     },
     "useCases": {
-      "heading": "Perfect for",
-      "subtitle": "Built for agencies and teams",
+      "heading": "Built for",
+      "subtitle": "Operators who run serious fleets",
       "items": [
         {
-          "title": "Agencies",
-          "body": "Deliver client websites and landing pages with predictable timelines and consistent quality."
+          "title": "Amazon Flex Operators",
+          "body": "Handle high-volume shifts with automatic route optimization and fleet tracking."
         },
         {
-          "title": "Product Launches",
-          "body": "Get a professional landing page delivered in one week for your launch."
+          "title": "DHL Subcontractors",
+          "body": "Replace manual planning and WhatsApp coordination with a system built for your scale."
         },
         {
-          "title": "Marketing Campaigns",
-          "body": "Create dedicated pages for campaigns with fast turnaround."
+          "title": "Independent Last Mile Fleets",
+          "body": "Run a tighter operation without hiring a logistics coordinator."
         }
       ]
     },
     "integrations": {
-      "heading": "Works with your stack",
-      "subtitle": "Easy handoff to your existing tools",
+      "heading": "Works with your workflow",
+      "subtitle": "No complex setup required",
       "integrations": [
-        { "name": "Vercel" },
-        { "name": "Netlify" },
-        { "name": "CMS" },
-        { "name": "Analytics" },
-        { "name": "Payments" },
-        { "name": "Email Tools" }
+        {
+          "name": "Amazon Flex"
+        },
+        {
+          "name": "DHL"
+        },
+        {
+          "name": "Google Maps"
+        },
+        {
+          "name": "Mobile App"
+        },
+        {
+          "name": "CSV Import"
+        },
+        {
+          "name": "Live Tracking"
+        }
       ]
     },
     "security": {
-      "heading": "Code quality",
-      "subtitle": "Production-ready code you can trust",
+      "heading": "Built to last",
+      "subtitle": "Reliable infrastructure for daily operations",
       "items": [
         {
-          "title": "Enterprise-Grade Code",
-          "body": "Well-structured, maintainable code following best practices."
+          "title": "Always On",
+          "body": "Your routes are available when your drivers need them. No downtime."
         },
         {
-          "title": "SEO-Ready Structure",
-          "body": "Built with search visibility and performance optimization."
+          "title": "Data You Own",
+          "body": "Your fleet data stays yours. Hosted in Europe, GDPR compliant."
         },
         {
-          "title": "Responsive + Dark/Light Mode",
-          "body": "Tested across devices with theme support included."
+          "title": "Scales With Your Fleet",
+          "body": "Works the same whether you run 10 vehicles or 100."
         }
       ]
     },
     "metrics": {
-      "heading": "Proven performance",
-      "subtitle": "Results that speak for themselves",
+      "heading": "Less effort. More deliveries.",
+      "subtitle": "What your fleet gains.",
       "metrics": [
         {
-          "value": "7 days",
-          "label": "Average delivery time",
-          "description": "From kickoff to deployment"
+          "value": "20%",
+          "label": "More stops per driver",
+          "description": "More deliveries. Same shift."
         },
         {
-          "value": "100%",
-          "label": "Defined scope",
-          "description": "No surprises during execution"
+          "value": "30%",
+          "label": "Less planning time",
+          "description": "Routes in seconds instead of hours."
         },
         {
-          "value": "0 days",
-          "label": "Deployment standard",
-          "description": "No additional preparation required"
+          "value": "€5",
+          "label": "Per vehicle per month",
+          "description": "No contract. No risk."
         }
       ]
     },
     "pricing": {
       "heading": "Simple pricing",
-      "subtitle": "Choose the plan that works for you",
+      "subtitle": "One rate. No surprises.",
       "plans": [
         {
-          "name": "Single Page",
-          "price": "$1,190",
-          "description": "One landing page",
+          "name": "Route Optimization",
+          "price": "€5",
+          "description": "Per vehicle per month",
           "features": [
-            "1 landing page",
-            "1 revision included",
-            "Deployment included",
-            "Source code included"
+            "Automatic route optimization",
+            "Fleet-wide visibility",
+            "Driver mobile access",
+            "No contracts"
           ],
-          "ctaLabel": "Get Started"
-        },
-        {
-          "name": "Package",
-          "price": "$2,990",
-          "description": "3 pages",
-          "features": [
-            "3 pages",
-            "1 revision included",
-            "Deployment included",
-            "Source code included"
-          ],
-          "ctaLabel": "Get Started"
-        },
-        {
-          "name": "Enterprise",
-          "price": "Custom",
-          "description": "Custom scope",
-          "features": [
-            "Custom scope",
-            "Scope defined upfront",
-            "Deployment included",
-            "Source code included"
-          ],
-          "ctaLabel": "Contact Sales"
+          "ctaLabel": "Join Waitlist"
         }
       ]
     },
@@ -179,48 +178,39 @@
       "subtitle": "Everything you need to know",
       "items": [
         {
-          "question": "How long does it take?",
-          "answer": "Typical timeline is one week from requirements to deployment."
+          "question": "How is pricing calculated?",
+          "answer": "€5 per vehicle per month. A fleet of 20 vehicles costs €100/month. No setup fees, no contracts."
         },
         {
-          "question": "Can I make changes after delivery?",
-          "answer": "One revision is included. Additional revisions are $100 per revision. You also receive source code to make updates yourself."
+          "question": "What platforms does it work with?",
+          "answer": "Built for operators running on Amazon Flex, DHL, and similar last mile platforms in Germany."
         },
         {
-          "question": "What do I need to provide?",
-          "answer": "Requirements, goals, and brand assets. If needed, access for deployment. We handle design, development, and optimization."
+          "question": "When is it available?",
+          "answer": "We are onboarding the first operators now. Join the waitlist to get early access."
+        },
+        {
+          "question": "Do my drivers need to install anything?",
+          "answer": "Drivers access their routes via a mobile-optimized interface. No app download required."
         }
       ]
     },
     "testimonials": {
-      "heading": "What our customers say",
-      "subtitle": "Trusted by founders and agencies",
+      "heading": "What operators say",
+      "subtitle": "Early feedback from the field",
       "testimonials": [
         {
-          "quote": "We needed a landing page fast for our product launch. They delivered exactly what we needed on time.",
-          "name": "Sarah Johnson",
-          "role": "Founder",
-          "metric": "Fast delivery"
-        },
-        {
-          "quote": "The quality is exceptional and the speed is unmatched. Best investment we made this quarter.",
-          "name": "Michael Chen",
-          "role": "Marketing Director",
-          "metric": "Predictable scope"
-        },
-        {
-          "quote": "As an agency, we use them for all our client landing pages. Consistent quality every time.",
-          "name": "Emma Williams",
-          "role": "Creative Director",
-          "metric": "Performance ready"
+          "quote": "We were coordinating 15 drivers on WhatsApp. Now routes go out automatically before the shift starts.",
+          "name": "Fleet Operator",
+          "role": "Amazon Flex Subcontractor, Germany",
+          "metric": "15 vehicles"
         }
       ]
     },
     "finalCta": {
-      "heading": "Ready to get started?",
-      "subtitle": "Get your landing page or website delivered in one week",
-      "ctaLabel": "Get Started"
+      "heading": "Ready to stop routing manually?",
+      "subtitle": "Join the waitlist. Early operators get priority onboarding.",
+      "ctaLabel": "Join Waitlist"
     }
   }
 }
-

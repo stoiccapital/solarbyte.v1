@@ -3,7 +3,7 @@ import type { SectionValuePropsCopy } from '../config/types';
 import { CenteredLayout } from '../components/layouts/CenteredLayout';
 import { FeatureCard } from '../components/ui/FeatureCard';
 import { Icon } from '../components/ui/Icon';
-import { CalendarIcon, SettingsIcon, ChartIcon } from '../components/icons';
+import { CalendarIcon, SettingsIcon, ChartIcon, RouteOptimizationIcon, GermanyIcon, PricingIcon } from '../components/icons';
 import { spacing, typography, globalBackground, ColorTheme } from '../config/design-system';
 
 export type ValuePropsProps = {
@@ -21,12 +21,33 @@ export type ValuePropsProps = {
  */
 export function ValueProps({ copy, theme }: ValuePropsProps) {
   const featureCards = copy.items.map((item, index) => {
+    const isRouteOptimizationItem = item.title === 'Routenoptimierung' || item.title === 'Route Optimization' || item.title === 'Automatic Route Optimization';
+    const isPricingItem = item.title === '€5 pro Fahrzeug pro Monat' || item.title === '€5 Per Vehicle Per Month';
+    const isGermanyItem = item.title === 'Gebaut für Deutschland' || item.title === 'Built for Germany';
     const isDeliveryItem = item.title === 'One Week Delivery' || item.title === 'Eine Woche Lieferzeit';
     const isConsistentSystemItem = item.title === 'Consistent System' || item.title === 'Konsistentes System';
     const isPerformanceReadyItem = item.title === 'Performance Ready' || item.title === 'Performance-Ready';
     
     let icon;
-    if (isDeliveryItem) {
+    if (isRouteOptimizationItem) {
+      icon = (
+        <Icon>
+          <RouteOptimizationIcon />
+        </Icon>
+      );
+    } else if (isPricingItem) {
+      icon = (
+        <Icon>
+          <PricingIcon />
+        </Icon>
+      );
+    } else if (isGermanyItem) {
+      icon = (
+        <Icon>
+          <GermanyIcon />
+        </Icon>
+      );
+    } else if (isDeliveryItem) {
       icon = (
         <Icon>
           <CalendarIcon />

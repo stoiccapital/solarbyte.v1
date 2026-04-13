@@ -28,7 +28,8 @@ export function LogoCell({ src, alt, theme, className = '', wrapperClassName = '
         ${spacing.logo.pad.md}
         ${borderClass}
         border
-        ${spacing.logo.width.md}
+        w-[220px]
+        h-16
         flex
         items-center
         justify-center
@@ -51,10 +52,13 @@ export function LogoCell({ src, alt, theme, className = '', wrapperClassName = '
         />
       ) : (
         <div className={`
-          ${spacing.logo.height.md}
-          w-auto
+          w-full
           text-text-muted
           text-xs
+          text-center
+          whitespace-nowrap
+          overflow-hidden
+          text-ellipsis
           ${opacityClass}
           ${className}
         `}>

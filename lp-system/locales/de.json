@@ -1,449 +1,196 @@
 {
-  "agency-lp": {
+  "fahrlygo-dispatch": {
     "hero": {
-      "eyebrow": "Landing Pages",
-      "title": "High-quality landing pages, built fast",
-      "subtitle": "Professional landing pages designed for conversion and built for speed.",
-      "primaryCtaLabel": "Get Started",
-      "secondaryCtaLabel": "Learn More"
-    },
-    "socialProof": {
-    },
-    "valueProps": {
-      "heading": "Everything you need",
-      "subtitle": "Professional landing pages that convert",
-      "items": [
-        {
-          "title": "Fast Delivery",
-          "body": "Get your landing page live in days, not weeks."
-        },
-        {
-          "title": "Conversion-Focused",
-          "body": "Built with proven patterns that drive results."
-        },
-        {
-          "title": "Fully Responsive",
-          "body": "Perfect on every device, every screen size."
-        }
-      ]
-    },
-    "features": {
-      "heading": "Built for results",
-      "subtitle": "Everything that makes landing pages perform",
-      "items": [
-        {
-          "title": "Conversion-Optimized Structure",
-          "body": "Every section designed to guide visitors toward your goal."
-        },
-        {
-          "title": "Fast Load Times",
-          "body": "Optimized code and assets for instant page loads."
-        },
-        {
-          "title": "Clean, Modern Design",
-          "body": "Professional aesthetics that build trust and engagement."
-        }
-      ]
-    },
-    "deepDive": {
-      "heading": "How it works",
-      "subtitle": "Get your landing page in three simple steps",
-      "steps": [
-        {
-          "title": "Share your requirements",
-          "body": "Tell us what you need and we'll match you with the right structure."
-        },
-        {
-          "title": "We build your page",
-          "body": "Our team builds your landing page with your content and branding."
-        },
-        {
-          "title": "Review and launch",
-          "body": "Review your page, make adjustments, and go live when ready."
-        }
-      ]
-    },
-    "useCases": {
-      "heading": "Perfect for",
-      "subtitle": "Ideal for every stage of growth",
-      "items": [
-        {
-          "title": "Product Launches",
-          "body": "Get a professional landing page fast for your next launch."
-        },
-        {
-          "title": "Marketing Campaigns",
-          "body": "Create dedicated pages for each campaign without the wait."
-        },
-        {
-          "title": "Agencies",
-          "body": "Deliver client work faster with consistent, high-quality pages."
-        }
-      ]
-    },
-    "integrations": {
-      "heading": "Works with your stack",
-      "subtitle": "Easy handoff to your existing tools",
-      "integrations": [
-        { "name": "Vercel" },
-        { "name": "Netlify" },
-        { "name": "CMS" },
-        { "name": "Analytics" },
-        { "name": "Stripe" },
-        { "name": "Email Tools" }
-      ]
-    },
-    "security": {
-      "heading": "Code quality",
-      "subtitle": "Production-ready code you can trust",
-      "items": [
-        {
-          "title": "Clean Codebase",
-          "body": "Well-structured, maintainable code that follows best practices."
-        },
-        {
-          "title": "SEO Optimized",
-          "body": "Built with performance and search visibility in mind."
-        },
-        {
-          "title": "Fully Responsive",
-          "body": "Tested across devices to ensure flawless display everywhere."
-        }
-      ]
-    },
-    "metrics": {
-      "heading": "Proven performance",
-      "subtitle": "Results that speak for themselves",
-      "metrics": [
-        {
-          "value": "40%",
-          "label": "Higher Conversion",
-          "description": "Average increase in conversion rates"
-        },
-        {
-          "value": "3 Days",
-          "label": "Average Build Time",
-          "description": "From brief to live landing page"
-        },
-        {
-          "value": "98%",
-          "label": "Client Satisfaction",
-          "description": "Teams choose us for repeat projects"
-        }
-      ]
-    },
-    "pricing": {
-      "heading": "Simple pricing",
-      "subtitle": "Choose the plan that works for you",
-      "plans": [
-        {
-          "name": "Single Page",
-          "price": "$1,299",
-          "description": "One landing page",
-          "features": [
-            "1 landing page",
-            "Mobile responsive",
-            "Basic revisions",
-            "Source code included"
-          ],
-          "ctaLabel": "Get Started"
-        },
-        {
-          "name": "Package",
-          "price": "$2,999",
-          "description": "Multiple pages",
-          "features": [
-            "3 landing pages",
-            "Custom design options",
-            "Extended revisions",
-            "Priority support"
-          ],
-          "ctaLabel": "Get Started"
-        },
-        {
-          "name": "Enterprise",
-          "price": "Custom",
-          "description": "For agencies and teams",
-          "features": [
-            "Unlimited pages",
-            "Dedicated account manager",
-            "Custom integrations",
-            "Ongoing support"
-          ],
-          "ctaLabel": "Contact Sales"
-        }
-      ]
-    },
-    "faq": {
-      "heading": "Frequently asked questions",
-      "subtitle": "Everything you need to know",
-      "items": [
-        {
-          "question": "How long does it take?",
-          "answer": "Most landing pages are completed within 3-5 business days from final content approval."
-        },
-        {
-          "question": "Can I make changes after delivery?",
-          "answer": "Yes, each plan includes revision rounds. You receive the source code to make updates yourself."
-        },
-        {
-          "question": "What do I need to provide?",
-          "answer": "Content, branding assets, and your goals. We handle design, development, and optimization."
-        }
-      ]
-    },
-    "testimonials": {
-      "heading": "What our customers say",
-      "subtitle": "Trusted by founders and agencies",
-      "testimonials": [
-        {
-          "quote": "We needed a landing page fast for our product launch. They delivered exactly what we needed in three days.",
-          "name": "Sarah Johnson",
-          "role": "Founder, TechCorp",
-          "metric": "40% conversion rate"
-        },
-        {
-          "quote": "The quality is exceptional and the speed is unmatched. Best investment we made this quarter.",
-          "name": "Michael Chen",
-          "role": "Marketing Director, StartupXYZ",
-          "metric": "3x faster launch"
-        },
-        {
-          "quote": "As an agency, we use them for all our client landing pages. Consistent quality every time.",
-          "name": "Emma Williams",
-          "role": "Creative Director, GrowthCo",
-          "metric": "98% client satisfaction"
-        }
-      ]
-    },
-    "finalCta": {
-      "heading": "Ready to get started?",
-      "subtitle": "Join hundreds of teams with high-converting landing pages",
-      "ctaLabel": "Get Started Today"
-    }
-  },
-  "example-lp": {
-    "hero": {
-      "eyebrow": "Produktisierte Landing Pages",
-      "title": "Enterprise-Qualität Landing Pages, geliefert in einer Woche",
-      "subtitle": "Produkt-Qualität Landing Pages und Mehrseiten-Websites für Agenturen. Scope vorab definiert, vorhersagbare Lieferung.",
-      "primaryCtaLabel": "Loslegen",
+      "eyebrow": "Routenoptimierung für Last-Mile-Delivery",
+      "title": "Schluss mit WhatsApp-Routing. Schneller liefern.",
+      "subtitle": "Routenoptimierung für Last-Mile-Delivery-Unternehmern. €5 pro Fahrzeug pro Monat. Keine Verträge.",
+      "primaryCtaLabel": "Warteliste beitreten",
       "secondaryCtaLabel": "Mehr erfahren"
     },
     "socialProof": {
+      "label": "Bereits über 500 Transport Unternehmern vertrauen Fahrly",
+      "logos": [
+        { "alt": "AC Transfer GmbH" },
+        { "alt": "Muhammed GmbH" },
+        { "alt": "RheinTransfers GmbH" },
+        { "alt": "CounterTime GmbH" },
+        { "alt": "9PM GmbH" },
+        { "alt": "Drosselklappe GmbH" },
+        { "alt": "MK28 GmbH" },
+        { "alt": "YourCar GmbH" }
+      ]
     },
     "valueProps": {
-      "heading": "Alles was Sie brauchen",
-      "subtitle": "Professionelle Landing Pages, die konvertieren",
+      "heading": "Gebaut für Unternehmern",
+      "subtitle": "Alles, was Sie für eine effizientere Flotte brauchen",
       "items": [
         {
-          "title": "Eine Woche Lieferzeit",
-          "body": "Von den Anforderungen bis zur deployeden Website in einer Woche."
+          "title": "Routenoptimierung",
+          "body": "Kein manuelles Planen mehr. Optimierte Routen für jeden Fahrer, jede Schicht."
         },
         {
-          "title": "Konsistentes System",
-          "body": "Enterprise-Qualität Struktur und Muster jedes Mal."
+          "title": "€5 pro Fahrzeug pro Monat",
+          "body": "Fester Preis. Keine Einrichtungsgebühren. Keine Verträge. Jederzeit kündbar."
         },
         {
-          "title": "Performance-Ready",
-          "body": "Optimierter Code, responsive Design, SEO-fähige Struktur."
+          "title": "Gebaut für Deutschland",
+          "body": "Entwickelt für Last-Mile-Unternehmern auf Amazon Flex, DHL und ähnlichen Plattformen."
         }
       ]
     },
     "features": {
-      "heading": "Gebaut für Ergebnisse",
-      "subtitle": "Alles, was Landing Pages zum Erfolg führt",
+      "heading": "Was es leistet",
+      "subtitle": "Routenoptimierung, die in der Praxis funktioniert",
       "items": [
         {
-          "title": "Zweisprachiger Copy Inklusive",
-          "body": "Deutscher und englischer Copy standardmäßig enthalten."
+          "title": "Mehrfach-Stopp-Planung",
+          "body": "Optimieren Sie Routen mit Dutzenden von Stopps pro Fahrer in Sekunden."
         },
         {
-          "title": "Performance-Optimierung",
-          "body": "Schnelle Ladezeiten und optimierte Assets von Anfang an."
+          "title": "Flottenweite Übersicht",
+          "body": "Alle Fahrer und Routen auf einen Blick. Kein Nachfragen mehr über WhatsApp."
         },
         {
-          "title": "Deployment-Ready",
-          "body": "Deployed und einsatzbereit, Quellcode inklusive."
+          "title": "Funktioniert auf jedem Gerät",
+          "body": "Fahrer nutzen es auf dem Smartphone. Sie steuern alles von überall."
         }
       ]
     },
     "deepDive": {
-      "heading": "Wie es funktioniert",
-      "subtitle": "Eine Woche vom Start bis zum Launch",
+      "heading": "So funktioniert es",
+      "subtitle": "In wenigen Minuten einsatzbereit",
       "steps": [
         {
-          "title": "Scope vorab definieren",
-          "body": "Teilen Sie Anforderungen, Ziele und Brand-Assets mit. Scope wird vor Beginn der Arbeit definiert."
+          "title": "Fahrzeuge und Fahrer anlegen",
+          "body": "Richten Sie Ihre Flotte in Minuten ein. Keine technischen Kenntnisse erforderlich."
         },
         {
-          "title": "Wir bauen in einer Woche",
-          "body": "Ihre Landing Page oder Website wird mit Copy, responsive Design, Dark/Light Mode und Performance-Optimierung gebaut."
+          "title": "Stopps importieren",
+          "body": "Lieferliste hochladen — wir berechnen automatisch die optimalen Routen."
         },
         {
-          "title": "Eine Revision inklusive, dann Launch",
-          "body": "Prüfen, mit Ihrer inkludierten Revision Anpassungen vornehmen und deployen. Quellcode wird geliefert."
+          "title": "Routen an Fahrer senden",
+          "body": "Fahrer erhalten ihre optimierte Route direkt. Sie verfolgen den Fortschritt in Echtzeit."
         }
       ]
     },
     "useCases": {
-      "heading": "Perfekt für",
-      "subtitle": "Gebaut für Agenturen und Teams",
+      "heading": "Gebaut für",
+      "subtitle": "Unternehmern, die ernsthafte Flotten führen",
       "items": [
         {
-          "title": "Agenturen",
-          "body": "Liefern Sie Kunden-Websites und Landing Pages mit vorhersagbaren Zeiten und konsistenter Qualität."
+          "title": "Amazon Flex Unternehmern",
+          "body": "Hochvolumen-Schichten mit automatischer Routenoptimierung und Flottenübersicht bewältigen."
         },
         {
-          "title": "Produktlaunches",
-          "body": "Erhalten Sie eine professionelle Landing Page, geliefert in einer Woche für Ihren Launch."
+          "title": "DHL Subunternehmer",
+          "body": "Manuelle Planung und WhatsApp-Koordination durch ein System ersetzen, das für Ihre Größe gebaut ist."
         },
         {
-          "title": "Marketingkampagnen",
-          "body": "Erstellen Sie dedizierte Seiten für Kampagnen mit schnellem Turnaround."
+          "title": "Last- Mile - Flotten",
+          "body": "Effizienter operieren — ohne einen Logistikkoordinator einstellen zu müssen."
         }
       ]
     },
     "integrations": {
-      "heading": "Funktioniert mit Ihrem Stack",
-      "subtitle": "Einfache Übergabe an Ihre bestehenden Tools",
+      "heading": "",
+      "subtitle": "",
       "integrations": [
-        { "name": "Vercel" },
-        { "name": "Netlify" },
-        { "name": "CMS" },
-        { "name": "Analytics" },
-        { "name": "Zahlungen" },
-        { "name": "E-Mail-Tools" }
-      ]
-    },
-    "security": {
-      "heading": "Code-Qualität",
-      "subtitle": "Produktionsreifer Code, dem Sie vertrauen können",
-      "items": [
         {
-          "title": "Enterprise-Qualität Code",
-          "body": "Wohlstrukturierter, wartbarer Code nach Best Practices."
+          "name": "Amazon Flex"
         },
         {
-          "title": "SEO-fähige Struktur",
-          "body": "Gebaut mit Fokus auf Sichtbarkeit und Performance-Optimierung."
+          "name": "DHL"
         },
         {
-          "title": "Responsive + Dark/Light Mode",
-          "body": "Auf allen Geräten getestet mit Theme-Support inklusive."
+          "name": "Google Maps"
+        },
+        {
+          "name": "Mobile App"
+        },
+        {
+          "name": "CSV-Import"
+        },
+        {
+          "name": "Live-Tracking"
         }
       ]
     },
+    "security": {
+      "heading": "",
+      "subtitle": "",
+      "items": []
+    },
     "metrics": {
-      "heading": "Bewährte Performance",
-      "subtitle": "Ergebnisse, die für sich sprechen",
+      "heading": "Weniger Aufwand. Mehr Lieferungen.",
+      "subtitle": "Was Ihre Flotte gewinnt.",
       "metrics": [
         {
-          "value": "7 Tage",
-          "label": "Durchschnittliche Lieferzeit",
-          "description": "Vom Kickoff bis zum Deployment"
+          "value": "20%",
+          "label": "Mehr Stops pro Fahrer",
+          "description": "Mehr Lieferungen. Gleiche Schicht."
         },
         {
-          "value": "100 %",
-          "label": "Definierter Scope",
-          "description": "Keine Überraschungen im Projektverlauf"
+          "value": "30%",
+          "label": "Weniger Planungszeit",
+          "description": "Routen in Sekunden statt Stunden."
         },
         {
-          "value": "0 Tage",
-          "label": "Deployment-Standard",
-          "description": "Kein zusätzlicher Vorbereitungsaufwand"
+          "value": "€5",
+          "label": "Pro Fahrzeug pro Monat",
+          "description": "Kein Vertrag. Kein Risiko."
         }
       ]
     },
     "pricing": {
       "heading": "Einfache Preisgestaltung",
-      "subtitle": "Wählen Sie den Plan, der für Sie funktioniert",
+      "subtitle": "Ein Tarif. Keine Überraschungen.",
       "plans": [
         {
-          "name": "Einzelne Seite",
-          "price": "990€",
-          "description": "Eine Landing Page",
+          "name": "Routenoptimierung",
+          "price": "€5",
+          "description": "Pro Fahrzeug pro Monat",
           "features": [
-            "1 Landing Page",
-            "1 Revision inklusive",
-            "Deployment inklusive",
-            "Quellcode inklusive"
+            "Routenoptimierung",
+            "Flottenweite Übersicht",
+            "Fahrer-Mobilzugang",
+            "Keine Verträge"
           ],
-          "ctaLabel": "Loslegen"
-        },
-        {
-          "name": "Paket",
-          "price": "2.490€",
-          "description": "3 Seiten",
-          "features": [
-            "3 Seiten",
-            "1 Revision inklusive",
-            "Deployment inklusive",
-            "Quellcode inklusive"
-          ],
-          "ctaLabel": "Loslegen"
-        },
-        {
-          "name": "Enterprise",
-          "price": "Individuell",
-          "description": "Individueller Scope",
-          "features": [
-            "Individueller Scope",
-            "Scope vorab definiert",
-            "Deployment inklusive",
-            "Quellcode inklusive"
-          ],
-          "ctaLabel": "Verkauf kontaktieren"
+          "ctaLabel": "Warteliste beitreten"
         }
       ]
     },
     "faq": {
       "heading": "Häufig gestellte Fragen",
-      "subtitle": "Alles was Sie wissen müssen",
+      "subtitle": "Alles, was Sie wissen müssen",
       "items": [
         {
-          "question": "Wie lange dauert es?",
-          "answer": "Typische Zeitschiene ist eine Woche von den Anforderungen bis zum Deployment."
+          "question": "Wie wird der Preis berechnet?",
+          "answer": "€5 pro Fahrzeug pro Monat. Eine Flotte mit 20 Fahrzeugen kostet €100/Monat. Keine Einrichtungsgebühren, keine Verträge."
         },
         {
-          "question": "Kann ich nach der Übergabe Änderungen vornehmen?",
-          "answer": "Eine Revision ist inklusive. Zusätzliche Revisionen kosten 100 € pro Revision. Sie erhalten auch den Quellcode, um Updates selbst vorzunehmen."
+          "question": "Mit welchen Plattformen funktioniert es?",
+          "answer": "Gebaut für Unternehmern auf Amazon Flex, DHL und ähnlichen Last-Mile-Plattformen in Deutschland."
         },
         {
-          "question": "Was muss ich bereitstellen?",
-          "answer": "Anforderungen, Ziele und Brand-Assets. Falls nötig, Zugriff für Deployment. Wir übernehmen Design, Entwicklung und Optimierung."
+          "question": "Wann ist es verfügbar?",
+          "answer": "Wir nehmen gerade die ersten Unternehmern auf. Warteliste beitreten für frühen Zugang."
+        },
+        {
+          "question": "Müssen meine Fahrer etwas installieren?",
+          "answer": "Fahrer greifen über eine mobiloptimierte Oberfläche auf ihre Routen zu. Kein App-Download erforderlich."
         }
       ]
     },
     "testimonials": {
-      "heading": "Was unsere Kunden sagen",
-      "subtitle": "Vertraut von Gründern und Agenturen",
-      "testimonials": [
-        {
-          "quote": "Wir brauchten schnell eine Landing Page für unseren Produktlaunch. Sie haben genau das geliefert, was wir brauchten, pünktlich.",
-          "name": "Sarah Johnson",
-          "role": "Gründerin",
-          "metric": "Schnelle Lieferung"
-        },
-        {
-          "quote": "Die Qualität ist außergewöhnlich und die Geschwindigkeit ist unübertroffen. Die beste Investition dieses Quartal.",
-          "name": "Michael Chen",
-          "role": "Marketing-Direktor",
-          "metric": "Vorhersagbarer Scope"
-        },
-        {
-          "quote": "Als Agentur nutzen wir sie für alle Kunden-Landing-Pages. Konsistente Qualität jedes Mal.",
-          "name": "Emma Williams",
-          "role": "Creative Director",
-          "metric": "Performance-Ready"
-        }
-      ]
+      "heading": "Was Unternehmern sagen",
+      "subtitle": "Erstes Feedback aus der Praxis",
+      "testimonials": []
     },
     "finalCta": {
-      "heading": "Bereit loszulegen?",
-      "subtitle": "Erhalten Sie Ihre Landing Page oder Website geliefert in einer Woche",
-      "ctaLabel": "Loslegen"
+      "heading": "Bereit, manuelles Routing hinter sich zu lassen?",
+      "subtitle": "Warteliste beitreten. Frühe Unternehmern erhalten bevorzugtes Onboarding.",
+      "ctaLabel": "Warteliste beitreten"
     }
   }
 }
-

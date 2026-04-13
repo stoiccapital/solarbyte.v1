@@ -46,14 +46,14 @@ export type ShellMessages = {
 const shellMessages: Record<'en' | 'de', ShellMessages> = {
   en: {
     navbar: {
-      brand: 'Logo',
+      brand: 'Fahrly',
       links: {
         features: 'Features',
         pricing: 'Pricing',
         useCases: 'Use Cases',
         faq: 'FAQ',
       },
-      cta: 'Get Started',
+      cta: 'Join Waitlist',
       ariaLabels: {
         goToHomepage: 'Go to homepage',
         switchToEnglish: 'Switch to English',
@@ -73,14 +73,14 @@ const shellMessages: Record<'en' | 'de', ShellMessages> = {
   },
   de: {
     navbar: {
-      brand: 'Logo',
+      brand: 'Fahrly',
       links: {
         features: 'Funktionen',
         pricing: 'Preise',
         useCases: 'Anwendungsfälle',
         faq: 'FAQ',
       },
-      cta: 'Loslegen',
+      cta: 'Warteliste beitreten',
       ariaLabels: {
         goToHomepage: 'Zur Startseite',
         switchToEnglish: 'Zu Englisch wechseln',
@@ -90,7 +90,7 @@ const shellMessages: Record<'en' | 'de', ShellMessages> = {
       },
     },
     footer: {
-      copyright: '© 2024 Firmenname. Alle Rechte vorbehalten.',
+      copyright: '© 2026 Fahrly. Alle Rechte vorbehalten.',
       links: {
         privacy: 'Datenschutz',
         terms: 'Nutzungsbedingungen',

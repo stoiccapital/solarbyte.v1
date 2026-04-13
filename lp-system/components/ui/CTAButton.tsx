@@ -1,11 +1,15 @@
 import React from 'react';
 import { components, colors, ColorTheme } from '../../config/design-system';
+import { WAITLIST_FORM_URL, isWaitlistLabel } from '../../config/links';
 
 export type CTAButtonProps = {
   variant: 'primary' | 'ghost';
   theme: ColorTheme;
   label: string;
   onClick?: () => void;
+  href?: string;
+  target?: '_self' | '_blank';
+  rel?: string;
   type?: 'button' | 'submit' | 'reset';
   className?: string;
 };
@@ -21,6 +25,9 @@ export function CTAButton({
   theme,
   label,
   onClick,
+  href,
+  target = '_self',
+  rel,
   type = 'button',
   className = '',
 }: CTAButtonProps) {
@@ -45,11 +52,23 @@ export function CTAButton({
     variantClasses = `bg-bg-default border border-border-subtle text-text-primary hover:bg-bg-neutral-hover hover:border-border-strong active:bg-bg-neutral-active active:border-border-strong`;
   }
 
+  const effectiveHref = href ?? (isWaitlistLabel(label) ? WAITLIST_FORM_URL : undefined);
+  const anchorRel = rel ?? (target === '_blank' ? 'noreferrer' : undefined);
+  const sharedClassName = `${baseClasses} ${variantClasses} cursor-pointer ${className}`;
+
+  if (effectiveHref) {
+    return (
+      <a href={effectiveHref} target={target} rel={anchorRel} className={sharedClassName}>
+        {label}
+      </a>
+    );
+  }
+
   return (
     <button
       type={type}
       onClick={onClick}
-      className={`${baseClasses} ${variantClasses} cursor-pointer ${className}`}
+      className={sharedClassName}
     >
       {label}
     </button>

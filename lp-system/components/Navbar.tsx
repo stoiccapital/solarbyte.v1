@@ -1,10 +1,11 @@
 'use client';
 
 import React, { useState } from 'react';
+import { useRouter } from 'next/navigation';
 import { spacing, layout, navbar, ColorTheme } from '../config/design-system';
+import { WAITLIST_FORM_URL, isWaitlistLabel } from '../config/links';
 import { CTAButton } from './ui/CTAButton';
 import { LocaleToggle } from './ui/LocaleToggle';
-import { ThemeToggle } from './ui/ThemeToggle';
 
 export type NavbarLabels = {
   brand: string;
@@ -32,26 +33,42 @@ export type NavbarProps = {
 
 export function Navbar({ theme, labels, locale }: NavbarProps) {
   const [isOpen, setIsOpen] = useState(false);
+  const router = useRouter();
+  const homePath = `/${locale}`;
+  const hasWaitlistCta = isWaitlistLabel(labels.cta);
 
-  // Scroll to section handler
-  const scrollToSection = (sectionId: string) => {
+  // Scroll to section if present on current page, otherwise navigate to landing page section.
+  const navigateToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
     if (element) {
       element.scrollIntoView({ behavior: 'smooth' });
+      if (window.location.hash !== `#${sectionId}`) {
+        window.history.replaceState(null, '', `#${sectionId}`);
+      }
+      return;
     }
+    router.push(`${homePath}#${sectionId}`);
   };
 
-  // Logo click handler - scroll to Hero
+  // Logo click handler - scroll to hero if present, otherwise go to landing page root.
   const handleLogoClick = (e: React.MouseEvent<HTMLDivElement>) => {
     e.preventDefault();
-    scrollToSection('hero');
+    const heroElement = document.getElementById('hero');
+    if (heroElement) {
+      heroElement.scrollIntoView({ behavior: 'smooth' });
+      if (window.location.hash !== '#hero') {
+        window.history.replaceState(null, '', '#hero');
+      }
+    } else {
+      router.push(homePath);
+    }
     setIsOpen(false); // Close mobile menu if open
   };
 
   // Nav link click handlers
   const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, sectionId: string) => {
     e.preventDefault();
-    scrollToSection(sectionId);
+    navigateToSection(sectionId);
     setIsOpen(false); // Close mobile menu after clicking a link
   };
 
@@ -88,7 +105,7 @@ export function Navbar({ theme, labels, locale }: NavbarProps) {
             {navLinks.map((link) => (
               <a 
                 key={link.id}
-                href={`#${link.id}`} 
+                href={`${homePath}#${link.id}`} 
                 onClick={(e) => handleNavClick(e, link.id)}
                 className="text-text-secondary hover:text-link-hover transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring-focus focus-visible:ring-offset-2 focus-visible:ring-offset-ring-focus rounded"
               >
@@ -99,11 +116,17 @@ export function Navbar({ theme, labels, locale }: NavbarProps) {
           
           {/* Right: Toggle Cluster + CTA + Hamburger (Mobile) */}
           <div className={`flex items-center ${spacing.gap.sm}`}>
-            {/* Toggle Cluster (Desktop): LocaleToggle, ThemeToggle, CTA */}
+            {/* Toggle Cluster (Desktop): LocaleToggle, CTA */}
             <div className={`hidden md:flex items-center ${spacing.gap.sm}`}>
               <LocaleToggle />
-              <ThemeToggle />
-              <CTAButton variant="primary" theme={theme} label={labels.cta} />
+              <CTAButton
+                variant="primary"
+                theme={theme}
+                label={labels.cta}
+                href={hasWaitlistCta ? WAITLIST_FORM_URL : undefined}
+                target={hasWaitlistCta ? '_blank' : '_self'}
+                onClick={hasWaitlistCta ? undefined : () => navigateToSection('final-cta')}
+              />
             </div>
 
             {/* Hamburger Button (Mobile Only) */}
@@ -152,17 +175,16 @@ export function Navbar({ theme, labels, locale }: NavbarProps) {
             className={`md:hidden border-t ${navbar.borderColor} ${spacing.block.y.md}`}
           >
             <div className={`flex flex-col ${spacing.block.y.md}`}>
-              {/* Toggle Cluster (Mobile): LocaleToggle, ThemeToggle */}
+              {/* Toggle Cluster (Mobile): LocaleToggle */}
               <div className={`flex items-center ${spacing.gap.sm} ${spacing.block.y.sm}`}>
                 <LocaleToggle />
-                <ThemeToggle />
               </div>
 
               {/* Navigation Links (Mobile) */}
               {navLinks.map((link) => (
                 <a
                   key={link.id}
-                  href={`#${link.id}`}
+                  href={`${homePath}#${link.id}`}
                   onClick={(e) => handleNavClick(e, link.id)}
                   className={`text-text-secondary hover:text-link-hover transition-colors ${spacing.block.y.sm} focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring-focus focus-visible:ring-offset-2 focus-visible:ring-offset-ring-focus rounded`}
                 >
@@ -172,7 +194,19 @@ export function Navbar({ theme, labels, locale }: NavbarProps) {
 
               {/* CTA Button (Mobile) */}
               <div className={spacing.block.y.sm}>
-                <CTAButton variant="primary" theme={theme} label={labels.cta} onClick={() => setIsOpen(false)} />
+                <CTAButton
+                  variant="primary"
+                  theme={theme}
+                  label={labels.cta}
+                  href={hasWaitlistCta ? WAITLIST_FORM_URL : undefined}
+                  target={hasWaitlistCta ? '_blank' : '_self'}
+                  onClick={() => {
+                    if (!hasWaitlistCta) {
+                      navigateToSection('final-cta');
+                    }
+                    setIsOpen(false);
+                  }}
+                />
               </div>
             </div>
           </div>
