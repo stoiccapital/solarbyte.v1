@@ -115,6 +115,24 @@ export type SectionMetricsCopy = {
   }[];
 };
 
+export type LegalSectionCopy = {
+  heading: string;
+  paragraphs: string[];
+};
+
+export type LegalDocumentCopy = {
+  title: string;
+  description: string;
+  lastUpdated?: string;
+  sections: LegalSectionCopy[];
+};
+
+export type LegalPagesCopy = {
+  datenschutz: LegalDocumentCopy;
+  impressum: LegalDocumentCopy;
+  nutzungsbedingungen: LegalDocumentCopy;
+};
+
 export type PageCopyConfig = {
   hero: SectionHeroCopy;
   socialProof: SectionSocialProofCopy;

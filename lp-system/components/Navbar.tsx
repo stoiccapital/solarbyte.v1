@@ -3,7 +3,7 @@
 import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { spacing, layout, navbar, ColorTheme } from '../config/design-system';
-import { WAITLIST_FORM_URL, isWaitlistLabel } from '../config/links';
+import { WAITLIST_FORM_URL, getPrimaryCtaUrl, isWaitlistLabel, isPrimaryCtaLabel } from '../config/links';
 import { CTAButton } from './ui/CTAButton';
 import { LocaleToggle } from './ui/LocaleToggle';
 
@@ -36,6 +36,8 @@ export function Navbar({ theme, labels, locale }: NavbarProps) {
   const router = useRouter();
   const homePath = `/${locale}`;
   const hasWaitlistCta = isWaitlistLabel(labels.cta);
+  const hasPrimaryCtaUrl = isPrimaryCtaLabel(labels.cta);
+  const ctaHref = hasPrimaryCtaUrl ? getPrimaryCtaUrl(locale) : hasWaitlistCta ? WAITLIST_FORM_URL : undefined;
 
   // Scroll to section if present on current page, otherwise navigate to landing page section.
   const navigateToSection = (sectionId: string) => {
@@ -123,9 +125,10 @@ export function Navbar({ theme, labels, locale }: NavbarProps) {
                 variant="primary"
                 theme={theme}
                 label={labels.cta}
-                href={hasWaitlistCta ? WAITLIST_FORM_URL : undefined}
-                target={hasWaitlistCta ? '_blank' : '_self'}
-                onClick={hasWaitlistCta ? undefined : () => navigateToSection('final-cta')}
+                locale={locale}
+                href={ctaHref}
+                target={ctaHref ? '_blank' : '_self'}
+                onClick={ctaHref ? undefined : () => navigateToSection('final-cta')}
               />
             </div>
 
@@ -198,10 +201,11 @@ export function Navbar({ theme, labels, locale }: NavbarProps) {
                   variant="primary"
                   theme={theme}
                   label={labels.cta}
-                  href={hasWaitlistCta ? WAITLIST_FORM_URL : undefined}
-                  target={hasWaitlistCta ? '_blank' : '_self'}
+                  locale={locale}
+                  href={ctaHref}
+                  target={ctaHref ? '_blank' : '_self'}
                   onClick={() => {
-                    if (!hasWaitlistCta) {
+                    if (!ctaHref) {
                       navigateToSection('final-cta');
                     }
                     setIsOpen(false);

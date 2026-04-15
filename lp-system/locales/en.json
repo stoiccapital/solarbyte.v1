@@ -1,14 +1,14 @@
 {
-  "fahrlygo-dispatch": {
+  "fahrly-route": {
     "hero": {
-      "eyebrow": "Route Optimization for Last Mile Delivery",
-      "title": "Stop routing on WhatsApp. Start delivering faster.",
-      "subtitle": "Automatic route optimization for last mile delivery operators. €5 per vehicle per month. No contracts.",
-      "primaryCtaLabel": "Join Waitlist",
+      "eyebrow": "Route Planning for Last-Mile Operators",
+      "title": "Plan routes in minutes, not hours",
+      "subtitle": "Fahrly Route calculates stops automatically for Amazon, DHL, and Hermes subcontractors — no stop limits. From $10 per driver per month.",
+      "primaryCtaLabel": "Get Started",
       "secondaryCtaLabel": "Learn More"
     },
     "socialProof": {
-      "label": "Over 500 transport businesses already trust Fahrly",
+      "label": "Trusted by 500+ Subcontractors",
       "logos": [
         { "alt": "AC Transfer GmbH" },
         { "alt": "Muhammed GmbH" },
@@ -21,196 +21,103 @@
       ]
     },
     "valueProps": {
-      "heading": "Built for operators",
-      "subtitle": "Everything you need to run a tighter fleet",
+      "heading": "Built for fleet operators",
+      "subtitle": "Fahrly Route solves the three most common problems in daily route planning.",
       "items": [
-        {
-          "title": "Automatic Route Optimization",
-          "body": "Stop planning routes manually. Get optimized routes for every driver, every shift."
-        },
-        {
-          "title": "€5 Per Vehicle Per Month",
-          "body": "Flat pricing. No setup fees. No contracts. Cancel anytime."
-        },
-        {
-          "title": "Built for Germany",
-          "body": "Designed for last mile operators running on Amazon Flex, DHL, and similar platforms."
-        }
+        {"title": "Fast route planning", "body": "You upload your stop list — the route is calculated and assigned within minutes."},
+        {"title": "Driver performance", "body": "You see how many stops each driver completes per shift."},
+        {"title": "Revenue per hour", "body": "You track revenue per driver and per hour directly from completed routes."}
       ]
     },
     "features": {
-      "heading": "What it does",
-      "subtitle": "Route optimization that works in the real world",
+      "heading": "What Fahrly Route does",
+      "subtitle": "Three core functions that reduce daily planning effort to a minimum.",
       "items": [
-        {
-          "title": "Multi-Stop Route Planning",
-          "body": "Optimize routes across dozens of stops per driver in seconds."
-        },
-        {
-          "title": "Fleet-Wide Visibility",
-          "body": "See all your drivers and routes in one place. No more chasing updates on WhatsApp."
-        },
-        {
-          "title": "Works on Any Device",
-          "body": "Drivers use it on their phone. You manage it from anywhere."
-        }
+        {"title": "Automatic route planning", "body": "Fahrly Route calculates routes with 100 or more stops — no manual work across multiple tools."},
+        {"title": "Measure driver performance", "body": "You see stops per working hour for every driver and identify performance differences immediately."},
+        {"title": "Track revenue", "body": "Fahrly Route shows total revenue and revenue per hour — pulled directly from completed routes."}
       ]
     },
     "deepDive": {
-      "heading": "How it works",
-      "subtitle": "Up and running in minutes",
+      "heading": "How Fahrly Route works",
+      "subtitle": "From stop list to finished route in three steps.",
       "steps": [
-        {
-          "title": "Add your vehicles and drivers",
-          "body": "Set up your fleet in minutes. No technical knowledge required."
-        },
-        {
-          "title": "Import your stops",
-          "body": "Upload your delivery list and we calculate the optimal routes automatically."
-        },
-        {
-          "title": "Send routes to drivers",
-          "body": "Drivers receive their optimized route directly. You track progress in real time."
-        }
+        {"title": "Upload your stop list", "body": "You import your delivery points — whether 20 or 200 stops."},
+        {"title": "Route is calculated", "body": "Fahrly Route optimizes the sequence automatically and assigns routes to your drivers."},
+        {"title": "Drivers start their route", "body": "Each driver receives their tour and you track progress from the overview."}
       ]
     },
     "useCases": {
-      "heading": "Built for",
-      "subtitle": "Operators who run serious fleets",
+      "heading": "Who Fahrly Route is built for",
+      "subtitle": "Three operator types — one shared problem.",
       "items": [
-        {
-          "title": "Amazon Flex Operators",
-          "body": "Handle high-volume shifts with automatic route optimization and fleet tracking."
-        },
-        {
-          "title": "DHL Subcontractors",
-          "body": "Replace manual planning and WhatsApp coordination with a system built for your scale."
-        },
-        {
-          "title": "Independent Last Mile Fleets",
-          "body": "Run a tighter operation without hiring a logistics coordinator."
-        }
+        {"title": "Amazon subcontractors", "body": "You receive new stop lists from Amazon daily and need fast assignment across your drivers."},
+        {"title": "DHL subcontractors", "body": "Your drivers rotate regularly — Fahrly Route gives new drivers a clear route without onboarding time."},
+        {"title": "Hermes subcontractors", "body": "You manage 10 or more drivers and lose hours to manual planning across multiple tools."}
       ]
     },
     "integrations": {
-      "heading": "Works with your workflow",
-      "subtitle": "No complex setup required",
+      "heading": "Compatible with your operation",
+      "subtitle": "Fahrly Route works with the platforms you already operate on.",
       "integrations": [
-        {
-          "name": "Amazon Flex"
-        },
-        {
-          "name": "DHL"
-        },
-        {
-          "name": "Google Maps"
-        },
-        {
-          "name": "Mobile App"
-        },
-        {
-          "name": "CSV Import"
-        },
-        {
-          "name": "Live Tracking"
-        }
+        {"name": "Amazon Flex"},
+        {"name": "DHL"},
+        {"name": "Hermes"},
+        {"name": "Google Maps"}
       ]
     },
     "security": {
-      "heading": "Built to last",
-      "subtitle": "Reliable infrastructure for daily operations",
-      "items": [
-        {
-          "title": "Always On",
-          "body": "Your routes are available when your drivers need them. No downtime."
-        },
-        {
-          "title": "Data You Own",
-          "body": "Your fleet data stays yours. Hosted in Europe, GDPR compliant."
-        },
-        {
-          "title": "Scales With Your Fleet",
-          "body": "Works the same whether you run 10 vehicles or 100."
-        }
-      ]
+      "heading": "Your data stays yours",
+      "subtitle": "Fahrly Route stores your route data securely and does not share it with third parties.",
+      "items": []
     },
     "metrics": {
-      "heading": "Less effort. More deliveries.",
-      "subtitle": "What your fleet gains.",
+      "heading": "What operators report",
+      "subtitle": "Early users describe the difference in concrete terms.",
       "metrics": [
-        {
-          "value": "20%",
-          "label": "More stops per driver",
-          "description": "More deliveries. Same shift."
-        },
-        {
-          "value": "30%",
-          "label": "Less planning time",
-          "description": "Routes in seconds instead of hours."
-        },
-        {
-          "value": "€5",
-          "label": "Per vehicle per month",
-          "description": "No contract. No risk."
-        }
+        {"value": "100+", "label": "Stops per route", "description": "No artificial 20-stop limit like other tools impose"},
+        {"value": "1", "label": "Software, not several", "description": "Planning, performance, and revenue in one system"},
+        {"value": "$10", "label": "Per driver per month", "description": "Fixed price with no hidden fees"}
       ]
     },
     "pricing": {
-      "heading": "Simple pricing",
-      "subtitle": "One rate. No surprises.",
+      "heading": "Pricing",
+      "subtitle": "One plan. No hidden costs.",
       "plans": [
         {
-          "name": "Route Optimization",
-          "price": "€5",
-          "description": "Per vehicle per month",
+          "name": "Fahrly Route",
+          "price": "$10 per driver / month",
+          "description": "Billed per active driver. Cancel any month.",
           "features": [
-            "Automatic route optimization",
-            "Fleet-wide visibility",
-            "Driver mobile access",
-            "No contracts"
+            "Route planning with 100+ stops",
+            "Automatic driver assignment",
+            "Driver performance per shift",
+            "Revenue and hourly tracking",
+            "Unlimited routes per month"
           ],
-          "ctaLabel": "Join Waitlist"
+          "ctaLabel": "Get Started"
         }
       ]
     },
     "faq": {
-      "heading": "Frequently asked questions",
-      "subtitle": "Everything you need to know",
+      "heading": "Common questions",
+      "subtitle": "Direct answers to what operators ask before buying.",
       "items": [
-        {
-          "question": "How is pricing calculated?",
-          "answer": "€5 per vehicle per month. A fleet of 20 vehicles costs €100/month. No setup fees, no contracts."
-        },
-        {
-          "question": "What platforms does it work with?",
-          "answer": "Built for operators running on Amazon Flex, DHL, and similar last mile platforms in Germany."
-        },
-        {
-          "question": "When is it available?",
-          "answer": "We are onboarding the first operators now. Join the waitlist to get early access."
-        },
-        {
-          "question": "Do my drivers need to install anything?",
-          "answer": "Drivers access their routes via a mobile-optimized interface. No app download required."
-        }
+        {"question": "Is $10 per driver per month worth it?", "answer": "An operator with 10 drivers pays $100 per month. If daily planning takes one hour less, the cost is covered many times over. You decide."},
+        {"question": "How is this different from tools with a 20-stop limit?", "answer": "Fahrly Route has no stop limit. You import your full daily list and receive a finished route — whether that is 50 or 200 stops."},
+        {"question": "How long does setup take?", "answer": "You can run your first route on the same day you sign up. There is no complex implementation and no required training for drivers."},
+        {"question": "Does Fahrly Route work with Amazon, DHL, and Hermes?", "answer": "Yes. Fahrly Route is platform-independent. You import your stop list manually or by file — regardless of where it comes from."}
       ]
     },
     "testimonials": {
       "heading": "What operators say",
-      "subtitle": "Early feedback from the field",
-      "testimonials": [
-        {
-          "quote": "We were coordinating 15 drivers on WhatsApp. Now routes go out automatically before the shift starts.",
-          "name": "Fleet Operator",
-          "role": "Amazon Flex Subcontractor, Germany",
-          "metric": "15 vehicles"
-        }
-      ]
+      "subtitle": "Results from live operations.",
+      "testimonials": []
     },
     "finalCta": {
-      "heading": "Ready to stop routing manually?",
-      "subtitle": "Join the waitlist. Early operators get priority onboarding.",
-      "ctaLabel": "Join Waitlist"
+      "heading": "Route planning that does not block your day",
+      "subtitle": "$10 per driver per month. Cancel any time. Start today.",
+      "ctaLabel": "Get Started"
     }
   }
 }

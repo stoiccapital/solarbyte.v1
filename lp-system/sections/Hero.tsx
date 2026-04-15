@@ -10,6 +10,7 @@ import { spacing, typography, maxTextWidth, globalBackground, ColorTheme, compon
 export type HeroProps = {
   copy: SectionHeroCopy;
   theme: ColorTheme;
+  locale?: 'de' | 'en';
 };
 
 /**
@@ -19,7 +20,7 @@ export type HeroProps = {
  * Section spacing: Top section.y.2xl, Bottom section.y.2xl
  * Internal spacing: H1 → subtitle block.y.md, Subtitle → CTAGroup block.y.md
  */
-export function Hero({ copy, theme }: HeroProps) {
+export function Hero({ copy, theme, locale = 'de' }: HeroProps) {
   const isDark = theme === 'dark';
 
   return (
@@ -37,7 +38,7 @@ export function Hero({ copy, theme }: HeroProps) {
             )}
             <div className={spacing.block.y.md}>
               <CTAGroup align="left" stack="horizontal">
-                <CTAButton variant="primary" theme={theme} label={copy.primaryCtaLabel} />
+                <CTAButton variant="primary" theme={theme} label={copy.primaryCtaLabel} locale={locale} />
                 <a
                   href="#features"
                   className={`${components.button.secondary.base} bg-bg-default border border-border-subtle text-text-primary hover:bg-bg-neutral-hover hover:border-border-strong active:bg-bg-neutral-active active:border-border-strong cursor-pointer`}
@@ -47,9 +48,9 @@ export function Hero({ copy, theme }: HeroProps) {
               </CTAGroup>
             </div>
           </div>
-          <div className="flex items-center justify-center lg:justify-end">
-            <div className="w-full max-w-xl lg:max-w-2xl">
-              <HeroDashboardMock dark={isDark} />
+          <div className="flex h-full items-stretch justify-center lg:justify-end">
+            <div className="h-full w-full">
+              <HeroDashboardMock dark={isDark} locale={locale} />
             </div>
           </div>
         </SplitGrid>

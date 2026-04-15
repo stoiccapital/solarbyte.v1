@@ -1,0 +1,41 @@
+{
+  "title": "Impressum",
+  "description": "Rechtliche Angaben gemaess Section 5 TMG",
+  "sections": [
+    {
+      "heading": "Angaben gemaess Section 5 TMG",
+      "paragraphs": [
+        "Fahrly Solutions LLC",
+        "1111b South Governors Avenue, STE 40935",
+        "Dover, DE 19904",
+        "United States"
+      ]
+    },
+    {
+      "heading": "Kontakt",
+      "paragraphs": [
+        "E-Mail: support@fahrly.de",
+        "WhatsApp: +49 171 841 1868"
+      ]
+    },
+    {
+      "heading": "Vertretungsberechtigte Person",
+      "paragraphs": [
+        "Adam Belamri (verantwortlich fuer den Inhalt nach Section 55 Abs. 2 RStV)."
+      ]
+    },
+    {
+      "heading": "EU-Streitschlichtung",
+      "paragraphs": [
+        "Plattform der EU-Kommission zur Online-Streitbeilegung: https://ec.europa.eu/consumers/odr/",
+        "Unsere E-Mail-Adresse finden Sie oben."
+      ]
+    },
+    {
+      "heading": "Verbraucherstreitbeilegung",
+      "paragraphs": [
+        "Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen."
+      ]
+    }
+  ]
+}

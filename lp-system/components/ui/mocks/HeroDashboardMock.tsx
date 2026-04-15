@@ -1,86 +1,93 @@
-type DashboardRow = {
-  name: string;
-  status: 'Aktiv' | 'Pause' | 'Fertig';
-  stops: string;
-  updated: string;
+import { MockShell, getMockTokens } from './mock-shell';
+
+type StopRow = {
+  address: string;
+  city: string;
+  status: 'active' | 'pending' | 'completed';
+  tag: { de: string; en: string };
 };
 
-const rows: DashboardRow[] = [
-  { name: 'Ahmed K.', status: 'Aktiv', stops: '18 / 24 Stops', updated: 'vor 2 Min' },
-  { name: 'Mehmet D.', status: 'Aktiv', stops: '21 / 26 Stops', updated: 'vor 1 Min' },
-  { name: 'Lukas R.', status: 'Pause', stops: '11 / 20 Stops', updated: 'vor 5 Min' },
-  { name: 'Yusuf A.', status: 'Fertig', stops: '19 / 19 Stops', updated: 'vor 8 Min' },
+const stops: StopRow[] = [
+  { address: 'Karl-Marx-Allee 78', city: 'Friedrichshain, Berlin', status: 'pending', tag: { de: 'Abholung', en: 'Pickup' } },
+  { address: 'Leipziger Str. 45', city: 'Mitte, Berlin', status: 'active', tag: { de: 'ETA 9:26', en: 'ETA 9:26' } },
+  { address: 'Schönhauser Allee 120', city: 'Prenzlauer Berg, Berlin', status: 'active', tag: { de: 'ETA 1:04', en: 'ETA 1:04' } },
+  { address: 'Kottbusser Damm 33', city: 'Kreuzberg, Berlin', status: 'pending', tag: { de: 'Sep 19', en: 'Sep 19' } },
+  { address: 'Kurfürstendamm 191', city: 'Charlottenburg, Berlin', status: 'completed', tag: { de: 'Sep 17', en: 'Sep 17' } },
 ];
+
+const copy = {
+  de: { title: 'Stopps heute', tabAll: 'Alle', tabOpen: 'Offen', tabDone: 'Erledigt' },
+  en: { title: 'Stops Today', tabAll: 'All', tabOpen: 'Open', tabDone: 'Done' },
+} as const;
 
 interface Props {
   dark?: boolean;
+  locale?: 'de' | 'en';
 }
 
-export function HeroDashboardMock({ dark = true }: Props) {
+export function StopListMock({ dark = false, locale = 'de' }: Props) {
+  const c = copy[locale];
   const t = {
-    bg: dark ? 'bg-[#0A0A0A]' : 'bg-[#FFFFFF]',
-    panel: dark ? 'bg-[#0F0F0F]' : 'bg-[#FFFFFF]',
-    border: dark ? 'border-gray-800' : 'border-gray-200',
-    text: dark ? 'text-white' : 'text-gray-900',
-    muted: dark ? 'text-gray-400' : 'text-gray-600',
-    faint: dark ? 'text-gray-600' : 'text-gray-400',
-    row: dark ? 'border-gray-800' : 'border-gray-100',
-  };
-  const statusClassMap: Record<DashboardRow['status'], string> = dark
-    ? {
-        Aktiv: 'bg-emerald-900/40 text-emerald-300 border border-emerald-800/60',
-        Pause: 'bg-amber-900/35 text-amber-300 border border-amber-800/60',
-        Fertig: 'bg-gray-800 text-gray-300 border border-gray-700',
-      }
-    : {
-        Aktiv: 'bg-green-100 text-green-800',
-        Pause: 'bg-amber-100 text-amber-800',
-        Fertig: 'bg-gray-100 text-gray-600',
-      };
+    ...getMockTokens(dark),
+    rowActive: dark ? 'bg-blue-950/40 border-l-2 border-blue-500' : 'bg-blue-50 border-l-2 border-blue-500',
+    rowInactive: 'border-l-2 border-transparent',
+    tabActive: dark ? 'bg-blue-900/40 text-blue-200' : 'bg-blue-50 text-blue-700',
+    tabIdle: dark ? 'text-gray-400' : 'text-gray-500',
+    icon: {
+      pending: dark ? 'border-2 border-gray-500 bg-transparent' : 'border-2 border-gray-400 bg-transparent',
+      active: dark ? 'bg-blue-400' : 'bg-blue-500',
+      completed: dark ? 'bg-green-400' : 'bg-green-500',
+    },
+    tag: {
+      active: dark ? 'bg-blue-900/40 text-blue-200' : 'bg-blue-50 text-blue-700',
+      pending: dark ? 'bg-gray-800 text-gray-300' : 'bg-gray-100 text-gray-600',
+      completed: dark ? 'bg-green-900/40 text-green-200' : 'bg-green-50 text-green-700',
+    },
+  } as const;
 
   return (
-    <section
-      className={`h-[320px] w-full border ${t.border} ${t.panel} ${
-        dark
-          ? 'shadow-[0_-20px_60px_rgba(59,130,246,0.08)]'
-          : 'shadow-[0_-20px_60px_rgba(0,0,0,0.06)]'
-      }`}
-    >
-      <header className={`flex items-center justify-between border-b px-4 py-3 font-mono text-sm ${t.border} ${t.muted}`}>
-        <span>6 Fahrer</span>
-        <span className="flex items-center gap-2">
-          <span className="h-2.5 w-2.5 animate-pulse rounded-full bg-emerald-400" />
-          <span>4 Aktiv</span>
-        </span>
-        <span>112 Stops heute</span>
-      </header>
+    <MockShell dark={dark}>
+      <div className="flex h-full w-full min-w-0 flex-col text-left">
+        <header className={`flex shrink-0 items-center justify-between gap-2 border-b px-3 py-2 ${t.border}`}>
+          <p className={`text-sm font-semibold whitespace-nowrap overflow-hidden text-ellipsis ${t.text}`}>
+            {c.title}
+          </p>
+          <div className="flex items-center gap-1">
+            <span className={`inline-flex rounded-full px-2 py-0.5 text-xs font-medium whitespace-nowrap ${t.tabActive}`}>{c.tabAll}</span>
+            <span className={`inline-flex rounded-full px-2 py-0.5 text-xs font-medium whitespace-nowrap ${t.tabIdle}`}>{c.tabOpen}</span>
+            <span className={`inline-flex rounded-full px-2 py-0.5 text-xs font-medium whitespace-nowrap ${t.tabIdle}`}>{c.tabDone}</span>
+          </div>
+        </header>
 
-      <div className="h-[calc(100%-5.5rem)] overflow-hidden px-4 py-3">
-        <table className="w-full border-collapse">
-          <tbody>
-            {rows.map((row) => (
-              <tr key={row.name} className={`border-b ${t.row} last:border-b-0`}>
-                <td className={`py-3 text-sm ${t.text}`}>{row.name}</td>
-                <td className="py-3">
-                  <span className={`inline-flex px-2 py-1 text-xs font-medium ${statusClassMap[row.status]}`}>
-                    {row.status}
-                  </span>
-                </td>
-                <td className={`py-3 font-mono text-xs ${t.muted}`}>{row.stops}</td>
-                <td className={`py-3 text-right font-mono text-xs ${t.faint}`}>{row.updated}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
+        <div className="flex-1 min-h-0 overflow-hidden px-3 py-1">
+          {stops.slice(0, 5).map((stop, index) => {
+            const isLast = index === stops.length - 1;
+            return (
+              <div
+                key={stop.address}
+                className={`flex min-w-0 items-center justify-between gap-2 px-2 py-2 ${stop.status === 'active' ? t.rowActive : t.rowInactive} ${!isLast ? `border-b ${t.border}` : ''}`}
+              >
+                <div className="flex min-w-0 items-center gap-2">
+                  <span className={`h-5 w-5 shrink-0 rounded-full ${t.icon[stop.status]}`} />
+                  <div className="min-w-0">
+                    <p className={`text-sm font-semibold whitespace-nowrap overflow-hidden text-ellipsis ${t.text}`}>{stop.address}</p>
+                    <p className={`text-xs whitespace-nowrap overflow-hidden text-ellipsis ${t.muted}`}>{stop.city}</p>
+                  </div>
+                </div>
+                <span className={`inline-flex shrink-0 rounded-full px-2 py-0.5 text-xs font-medium whitespace-nowrap ${t.tag[stop.status]}`}>
+                  {stop.tag[locale]}
+                </span>
+              </div>
+            );
+          })}
+        </div>
       </div>
-
-      <footer className={`grid grid-cols-3 border-t px-4 py-2 font-mono text-xs ${t.border} ${t.faint}`}>
-        <span className="text-left">Optimiert in 2s</span>
-        <span className="text-center">Routen aktiv</span>
-        <span className="text-right">Keine manuellen Eingriffe</span>
-      </footer>
-    </section>
+    </MockShell>
   );
+}
+
+export function HeroDashboardMock({ dark = false, locale = 'de' }: Props) {
+  return <StopListMock dark={dark} locale={locale} />;
 }
 
 export default HeroDashboardMock;

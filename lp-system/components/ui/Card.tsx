@@ -1,6 +1,6 @@
 import React from 'react';
-import { FeatureCard } from './ui/FeatureCard';
-import type { ColorTheme } from '../config/design-system';
+import { FeatureCard } from './FeatureCard';
+import type { ColorTheme } from '../../config/design-system';
 
 export type CardProps = {
   theme: ColorTheme;

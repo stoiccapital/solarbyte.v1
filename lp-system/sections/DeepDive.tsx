@@ -8,6 +8,7 @@ import { spacing, typography, maxTextWidth, globalBackground, ColorTheme } from 
 export type DeepDiveProps = {
   copy: SectionDeepDiveCopy;
   theme: ColorTheme;
+  locale?: 'de' | 'en';
 };
 
 /**
@@ -16,7 +17,7 @@ export type DeepDiveProps = {
  * Section spacing: section.y.xl
  * Internal: H2 → body block.y.md, Body → media block.y.lg
  */
-export function DeepDive({ copy, theme }: DeepDiveProps) {
+export function DeepDive({ copy, theme, locale = 'de' }: DeepDiveProps) {
   const isDark = theme === 'dark';
   return (
     <section id="deep-dive" data-section-id="deep-dive" className={`${spacing.section.y.xl} ${globalBackground.neutral.darkest}`}>
@@ -30,9 +31,9 @@ export function DeepDive({ copy, theme }: DeepDiveProps) {
               {copy.subtitle}
             </p>
           </div>
-          <div className="flex justify-center lg:justify-end">
-            <div className="w-full max-w-xl lg:max-w-2xl">
-              <HowItWorksMock dark={isDark} />
+          <div className="flex h-full items-stretch justify-center lg:justify-end">
+            <div className="h-full w-full">
+              <HowItWorksMock dark={isDark} locale={locale} />
             </div>
           </div>
         </SplitGrid>

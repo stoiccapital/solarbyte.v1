@@ -6,11 +6,11 @@ export type LandingPageConfig = {
 };
 
 export const DEFAULT_LOCALE = 'en';
-export const DEFAULT_LP_ID = 'fahrlygo-dispatch';
+export const DEFAULT_LP_ID = 'fahrly-route';
 
 export const landingPages: LandingPageConfig[] = [
   { id: 'agency-lp', vertical: 'agency', slug: 'landing-pages', theme: 'light' },
-  { id: 'fahrlygo-dispatch', vertical: 'saas', slug: 'fleet', theme: 'dark' },
+  { id: 'fahrly-route', vertical: 'saas', slug: 'fleet', theme: 'dark' },
 ];
 
 export function getDefaultLandingPage(locale: 'en' | 'de'): { vertical: string; slug: string } {

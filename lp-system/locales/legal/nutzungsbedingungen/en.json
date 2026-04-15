@@ -1,0 +1,112 @@
+{
+  "title": "Terms of Use",
+  "description": "General terms and conditions of Fahrly",
+  "lastUpdated": "Updated: January 2025",
+  "sections": [
+    {
+      "heading": "Section 1 Scope",
+      "paragraphs": [
+        "These terms apply to all agreements for using Fahrly software and related services.",
+        "Depending on the contract, the provider is either Fahrly Solutions LLC, Dover, Delaware, USA, or Fahrly OUE, Estonia (jointly \"Fahrly\").",
+        "These terms apply regardless of which listed entity concluded the contract with the customer.",
+        "Fahrly services are intended exclusively for businesses (B2B)."
+      ]
+    },
+    {
+      "heading": "Section 2 Contract Formation",
+      "paragraphs": [
+        "A contract is formed through registration on our platform, our confirmation by email or in-app, and account activation.",
+        "By registering, you confirm that you are authorized to act on behalf of your company."
+      ]
+    },
+    {
+      "heading": "Section 3 Services",
+      "paragraphs": [
+        "Fahrly GO includes messaging, push routes, digital timesheets, expense capture, and community rating.",
+        "Fahrly Fleet includes digital onboarding, e-signatures, AI-assisted document processing, authority communication, and maintenance reminders.",
+        "The exact scope depends on the booked product version."
+      ]
+    },
+    {
+      "heading": "Section 4 Pricing and Payment",
+      "paragraphs": [
+        "Self Driver (single driver): EUR 30 per month.",
+        "Fleets (companies): EUR 50 per month.",
+        "All prices are net prices. For EU customers with valid VAT ID, reverse charge applies (0% VAT).",
+        "Billing is monthly in advance. Accepted payment methods include SEPA direct debit, credit card, and bank transfer.",
+        "Access may be suspended in case of payment default."
+      ]
+    },
+    {
+      "heading": "Section 5 Free Trial",
+      "paragraphs": [
+        "2-day free full trial.",
+        "No payment details required.",
+        "Trial ends automatically after 2 days.",
+        "Optional transition to a paid subscription."
+      ]
+    },
+    {
+      "heading": "Section 6 Term and Termination",
+      "paragraphs": [
+        "No minimum contract term.",
+        "Monthly termination with 30 days notice to month end.",
+        "Termination must be submitted in writing by email to info@fahrly.de.",
+        "On request, we provide a data export before contract end.",
+        "Non-usage of software does not count as termination."
+      ]
+    },
+    {
+      "heading": "Section 7 Data Protection and Security",
+      "paragraphs": [
+        "Fahrly processes data according to GDPR requirements.",
+        "Key measures include EU hosting, SSL encryption, access control for authorized staff, and regular security updates.",
+        "Further details are available in our privacy policy."
+      ]
+    },
+    {
+      "heading": "Section 8 Availability and Support",
+      "paragraphs": [
+        "Target availability: 99.9% yearly average.",
+        "Support: Monday to Friday, 9:00 to 18:00 via WhatsApp.",
+        "Priority support for Fleet customers.",
+        "Maintenance windows are announced in advance."
+      ]
+    },
+    {
+      "heading": "Section 9 Liability",
+      "paragraphs": [
+        "Fahrly has unlimited liability in cases of intent, gross negligence, injury to life/body/health, and breach of essential contractual duties.",
+        "Otherwise, liability is limited to foreseeable, typical contractual damage.",
+        "No liability for lost profit."
+      ]
+    },
+    {
+      "heading": "Section 10 Changes to Terms",
+      "paragraphs": [
+        "Fahrly may update these terms.",
+        "Changes will be announced at least 4 weeks before taking effect.",
+        "If no objection is raised within that period, updated terms are considered accepted."
+      ]
+    },
+    {
+      "heading": "Section 11 Applicable Law and Jurisdiction",
+      "paragraphs": [
+        "The law of the State of Delaware, USA, applies.",
+        "For B2B customers, the exclusive place of jurisdiction is Delaware, USA.",
+        "Mandatory EU consumer protection rules do not apply because Fahrly is B2B-only."
+      ]
+    },
+    {
+      "heading": "Section 12 Contact",
+      "paragraphs": [
+        "Fahrly Solutions LLC",
+        "1111b South Governors Avenue, STE 40935",
+        "Dover, DE 19904, United States",
+        "Email: support@fahrly.de",
+        "WhatsApp: +49 171 841 1868",
+        "Web: www.fahrly.de"
+      ]
+    }
+  ]
+}

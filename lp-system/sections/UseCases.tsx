@@ -2,8 +2,6 @@ import React from 'react';
 import type { SectionUseCasesCopy } from '../config/types';
 import { CenteredLayout } from '../components/layouts/CenteredLayout';
 import { FeatureCard } from '../components/ui/FeatureCard';
-import { Icon } from '../components/ui/Icon';
-import { AgenciesIcon, ProductLaunchIcon, MarketingCampaignsIcon } from '../components/icons';
 import { spacing, typography, globalBackground, ColorTheme } from '../config/design-system';
 
 export type UseCasesProps = {
@@ -26,35 +24,9 @@ export function UseCases({ copy, theme }: UseCasesProps) {
   ];
 
   const useCaseItems = items.map((item, index) => {
-    const isAgenciesItem = item.title === 'Agencies' || item.title === 'Agenturen';
-    const isProductLaunchItem = item.title === 'Product Launches' || item.title === 'Produktlaunches';
-    const isMarketingCampaignsItem = item.title === 'Marketing Campaigns' || item.title === 'Marketingkampagnen';
-    
-    let icon: React.ReactNode | undefined;
-    if (isAgenciesItem) {
-      icon = (
-        <Icon>
-          <AgenciesIcon />
-        </Icon>
-      );
-    } else if (isProductLaunchItem) {
-      icon = (
-        <Icon>
-          <ProductLaunchIcon />
-        </Icon>
-      );
-    } else if (isMarketingCampaignsItem) {
-      icon = (
-        <Icon>
-          <MarketingCampaignsIcon />
-        </Icon>
-      );
-    }
-    
     return (
       <FeatureCard
         key={index}
-        icon={icon}
         title={item.title}
         body={item.body}
         theme={theme}

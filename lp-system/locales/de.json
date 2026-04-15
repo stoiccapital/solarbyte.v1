@@ -1,14 +1,14 @@
 {
-  "fahrlygo-dispatch": {
+  "fahrly-route": {
     "hero": {
-      "eyebrow": "Routenoptimierung für Last-Mile-Delivery",
-      "title": "Schluss mit WhatsApp-Routing. Schneller liefern.",
-      "subtitle": "Routenoptimierung für Last-Mile-Delivery-Unternehmern. €5 pro Fahrzeug pro Monat. Keine Verträge.",
-      "primaryCtaLabel": "Warteliste beitreten",
+      "eyebrow": "Routenplanung für Last-Mile-Betreiber",
+      "title": "Routen planen in Minuten, nicht Stunden",
+      "subtitle": "Fahrly Route berechnet Touren mit 100+ Stopps automatisch — für Amazon-, DHL- und Hermes-Subunternehmer. Ab €10 pro Fahrer pro Monat.",
+      "primaryCtaLabel": "Jetzt loslegen",
       "secondaryCtaLabel": "Mehr erfahren"
     },
     "socialProof": {
-      "label": "Bereits über 500 Transport Unternehmern vertrauen Fahrly",
+      "label": "Vertraut von 500+ Subunternehmer",
       "logos": [
         { "alt": "AC Transfer GmbH" },
         { "alt": "Muhammed GmbH" },
@@ -21,176 +21,163 @@
       ]
     },
     "valueProps": {
-      "heading": "Gebaut für Unternehmern",
-      "subtitle": "Alles, was Sie für eine effizientere Flotte brauchen",
+      "heading": "Gebaut für Flottenbetreiber",
+      "subtitle": "Fahrly Route löst die drei häufigsten Probleme bei der täglichen Tourenplanung.",
       "items": [
         {
-          "title": "Routenoptimierung",
-          "body": "Kein manuelles Planen mehr. Optimierte Routen für jeden Fahrer, jede Schicht."
+          "title": "Schnelle Tourenplanung",
+          "body": "Sie laden Ihre Stoppliste hoch — die Route ist in Minuten fertig berechnet."
         },
         {
-          "title": "€5 pro Fahrzeug pro Monat",
-          "body": "Fester Preis. Keine Einrichtungsgebühren. Keine Verträge. Jederzeit kündbar."
+          "title": "Fahrerleistung im Blick",
+          "body": "Sie sehen, wie viele Stopps jeder Fahrer pro Schicht abarbeitet."
         },
         {
-          "title": "Gebaut für Deutschland",
-          "body": "Entwickelt für Last-Mile-Unternehmern auf Amazon Flex, DHL und ähnlichen Plattformen."
+          "title": "Umsatz pro Stunde",
+          "body": "Sie verfolgen den Umsatz pro Fahrer und pro Stunde in Echtzeit."
         }
       ]
     },
     "features": {
-      "heading": "Was es leistet",
-      "subtitle": "Routenoptimierung, die in der Praxis funktioniert",
+      "heading": "Was Fahrly Route leistet",
+      "subtitle": "Drei Kernfunktionen, die den täglichen Planungsaufwand auf ein Minimum reduzieren.",
       "items": [
         {
-          "title": "Mehrfach-Stopp-Planung",
-          "body": "Optimieren Sie Routen mit Dutzenden von Stopps pro Fahrer in Sekunden."
+          "title": "Automatische Routenplanung",
+          "body": "Fahrly Route berechnet Touren mit 100 oder mehr Stopps — ohne manuelle Anpassungen in mehreren Tools."
         },
         {
-          "title": "Flottenweite Übersicht",
-          "body": "Alle Fahrer und Routen auf einen Blick. Kein Nachfragen mehr über WhatsApp."
+          "title": "Fahrerleistung messen",
+          "body": "Sie sehen die Stopps pro Arbeitsstunde für jeden Fahrer und erkennen Leistungsunterschiede sofort."
         },
         {
-          "title": "Funktioniert auf jedem Gerät",
-          "body": "Fahrer nutzen es auf dem Smartphone. Sie steuern alles von überall."
+          "title": "Umsatz verfolgen",
+          "body": "Fahrly Route zeigt den Gesamtumsatz und den Umsatz pro Stunde — direkt aus den abgeschlossenen Touren."
         }
       ]
     },
     "deepDive": {
-      "heading": "So funktioniert es",
-      "subtitle": "In wenigen Minuten einsatzbereit",
+      "heading": "So funktioniert Fahrly Route",
+      "subtitle": "Von der Stoppliste zur fertigen Tour in drei Schritten.",
       "steps": [
         {
-          "title": "Fahrzeuge und Fahrer anlegen",
-          "body": "Richten Sie Ihre Flotte in Minuten ein. Keine technischen Kenntnisse erforderlich."
+          "title": "Stoppliste hochladen",
+          "body": "Sie importieren Ihre Lieferpunkte — egal ob 20 oder 200 Stopps."
         },
         {
-          "title": "Stopps importieren",
-          "body": "Lieferliste hochladen — wir berechnen automatisch die optimalen Routen."
+          "title": "Route wird berechnet",
+          "body": "Fahrly Route optimiert die Reihenfolge automatisch und weist Routen den Fahrern zu."
         },
         {
-          "title": "Routen an Fahrer senden",
-          "body": "Fahrer erhalten ihre optimierte Route direkt. Sie verfolgen den Fortschritt in Echtzeit."
+          "title": "Fahrer starten",
+          "body": "Jeder Fahrer erhält seine Tour und Sie verfolgen den Fortschritt in der Übersicht."
         }
       ]
     },
     "useCases": {
-      "heading": "Gebaut für",
-      "subtitle": "Unternehmern, die ernsthafte Flotten führen",
+      "heading": "Für wen Fahrly Route gebaut ist",
+      "subtitle": "Drei Betreibertypen — ein gemeinsames Problem.",
       "items": [
         {
-          "title": "Amazon Flex Unternehmern",
-          "body": "Hochvolumen-Schichten mit automatischer Routenoptimierung und Flottenübersicht bewältigen."
+          "title": "Amazon-Subunternehmer",
+          "body": "Sie übernehmen täglich neue Stopplisten von Amazon und benötigen eine schnelle Zuweisung auf Ihre Fahrer."
         },
         {
-          "title": "DHL Subunternehmer",
-          "body": "Manuelle Planung und WhatsApp-Koordination durch ein System ersetzen, das für Ihre Größe gebaut ist."
+          "title": "DHL-Subunternehmer",
+          "body": "Ihre Fahrer wechseln regelmäßig — Fahrly Route gibt neuen Fahrern sofort eine klare Tour ohne Einarbeitung."
         },
         {
-          "title": "Last- Mile - Flotten",
-          "body": "Effizienter operieren — ohne einen Logistikkoordinator einstellen zu müssen."
+          "title": "Hermes-Subunternehmer",
+          "body": "Sie verwalten 10 oder mehr Fahrer und verlieren Stunden mit manueller Planung in verschiedenen Tools."
         }
       ]
     },
     "integrations": {
-      "heading": "",
-      "subtitle": "",
+      "heading": "Kompatibel mit Ihrem Betrieb",
+      "subtitle": "Fahrly Route funktioniert mit den Plattformen, auf denen Sie heute schon arbeiten.",
       "integrations": [
-        {
-          "name": "Amazon Flex"
-        },
-        {
-          "name": "DHL"
-        },
-        {
-          "name": "Google Maps"
-        },
-        {
-          "name": "Mobile App"
-        },
-        {
-          "name": "CSV-Import"
-        },
-        {
-          "name": "Live-Tracking"
-        }
+        { "name": "Amazon Flex" },
+        { "name": "DHL" },
+        { "name": "Hermes" },
+        { "name": "Google Maps" }
       ]
     },
     "security": {
-      "heading": "",
-      "subtitle": "",
+      "heading": "Ihre Daten bleiben Ihre Daten",
+      "subtitle": "Fahrly Route speichert Ihre Tourendaten sicher und gibt sie nicht an Dritte weiter.",
       "items": []
     },
     "metrics": {
-      "heading": "Weniger Aufwand. Mehr Lieferungen.",
-      "subtitle": "Was Ihre Flotte gewinnt.",
+      "heading": "Was Betreiber berichten",
+      "subtitle": "Frühe Nutzer beschreiben den Unterschied in konkreten Begriffen.",
       "metrics": [
         {
-          "value": "20%",
-          "label": "Mehr Stops pro Fahrer",
-          "description": "Mehr Lieferungen. Gleiche Schicht."
+          "value": "100+",
+          "label": "Stopps pro Tour",
+          "description": "Keine künstliche Begrenzung auf 20 Stopps wie bei anderen Tools"
         },
         {
-          "value": "30%",
-          "label": "Weniger Planungszeit",
-          "description": "Routen in Sekunden statt Stunden."
+          "value": "1",
+          "label": "Software statt mehrerer",
+          "description": "Planung, Leistung und Umsatz in einem System"
         },
         {
-          "value": "€5",
-          "label": "Pro Fahrzeug pro Monat",
-          "description": "Kein Vertrag. Kein Risiko."
+          "value": "€10",
+          "label": "Pro Fahrer pro Monat",
+          "description": "Fester Preis ohne versteckte Gebühren"
         }
       ]
     },
     "pricing": {
-      "heading": "Einfache Preisgestaltung",
-      "subtitle": "Ein Tarif. Keine Überraschungen.",
+      "heading": "Preise",
+      "subtitle": "Ein Tarif. Keine versteckten Kosten.",
       "plans": [
         {
-          "name": "Routenoptimierung",
-          "price": "€5",
-          "description": "Pro Fahrzeug pro Monat",
+          "name": "Fahrly Route",
+          "price": "€10 pro Fahrer / Monat",
+          "description": "Abrechnung pro aktivem Fahrer. Monatlich kündbar.",
           "features": [
-            "Routenoptimierung",
-            "Flottenweite Übersicht",
-            "Fahrer-Mobilzugang",
-            "Keine Verträge"
+            "Tourenplanung mit 100+ Stopps",
+            "Automatische Fahrerzuweisung",
+            "Fahrerleistung pro Schicht",
+            "Umsatz- und Stundenverfolgung",
+            "Unbegrenzte Touren pro Monat"
           ],
-          "ctaLabel": "Warteliste beitreten"
+          "ctaLabel": "Jetzt loslegen"
         }
       ]
     },
     "faq": {
-      "heading": "Häufig gestellte Fragen",
-      "subtitle": "Alles, was Sie wissen müssen",
+      "heading": "Häufige Fragen",
+      "subtitle": "Direkte Antworten auf die Fragen, die Betreiber vor dem Kauf stellen.",
       "items": [
         {
-          "question": "Wie wird der Preis berechnet?",
-          "answer": "€5 pro Fahrzeug pro Monat. Eine Flotte mit 20 Fahrzeugen kostet €100/Monat. Keine Einrichtungsgebühren, keine Verträge."
+          "question": "Lohnt sich €10 pro Fahrer pro Monat?",
+          "answer": "Ein Betreiber mit 10 Fahrern zahlt €100 pro Monat. Wenn die Planung täglich eine Stunde weniger dauert, ist das mehr als gedeckt. Sie entscheiden."
         },
         {
-          "question": "Mit welchen Plattformen funktioniert es?",
-          "answer": "Gebaut für Unternehmern auf Amazon Flex, DHL und ähnlichen Last-Mile-Plattformen in Deutschland."
+          "question": "Was ist anders als bei Tools mit 20-Stopp-Limit?",
+          "answer": "Fahrly Route hat kein Stopp-Limit. Sie importieren Ihre vollständige Tagesliste und erhalten eine fertige Route — egal ob 50 oder 200 Stopps."
         },
         {
-          "question": "Wann ist es verfügbar?",
-          "answer": "Wir nehmen gerade die ersten Unternehmern auf. Warteliste beitreten für frühen Zugang."
+          "question": "Wie lange dauert die Einrichtung?",
+          "answer": "Sie können am selben Tag mit der ersten Tour starten. Es gibt keine komplexe Implementierung und keine Schulungspflicht für Fahrer."
         },
         {
-          "question": "Müssen meine Fahrer etwas installieren?",
-          "answer": "Fahrer greifen über eine mobiloptimierte Oberfläche auf ihre Routen zu. Kein App-Download erforderlich."
+          "question": "Funktioniert Fahrly Route mit Amazon, DHL und Hermes?",
+          "answer": "Ja. Fahrly Route ist unabhängig von der Plattform. Sie importieren Ihre Stoppliste manuell oder per Datei — egal woher sie stammt."
         }
       ]
     },
     "testimonials": {
-      "heading": "Was Unternehmern sagen",
-      "subtitle": "Erstes Feedback aus der Praxis",
+      "heading": "Was Betreiber sagen",
+      "subtitle": "Ergebnisse aus dem laufenden Betrieb.",
       "testimonials": []
     },
     "finalCta": {
-      "heading": "Bereit, manuelles Routing hinter sich zu lassen?",
-      "subtitle": "Warteliste beitreten. Frühe Unternehmern erhalten bevorzugtes Onboarding.",
-      "ctaLabel": "Warteliste beitreten"
+      "heading": "Tourenplanung, die Ihren Tag nicht blockiert",
+      "subtitle": "€10 pro Fahrer pro Monat. Monatlich kündbar. Heute starten.",
+      "ctaLabel": "Jetzt loslegen"
     }
   }
 }

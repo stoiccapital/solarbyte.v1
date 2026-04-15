@@ -1,11 +1,12 @@
 import React from 'react';
 import { components, colors, ColorTheme } from '../../config/design-system';
-import { WAITLIST_FORM_URL, isWaitlistLabel } from '../../config/links';
+import { WAITLIST_FORM_URL, getPrimaryCtaUrl, isWaitlistLabel, isPrimaryCtaLabel } from '../../config/links';
 
 export type CTAButtonProps = {
   variant: 'primary' | 'ghost';
   theme: ColorTheme;
   label: string;
+  locale?: 'de' | 'en';
   onClick?: () => void;
   href?: string;
   target?: '_self' | '_blank';
@@ -24,6 +25,7 @@ export function CTAButton({
   variant,
   theme,
   label,
+  locale = 'de',
   onClick,
   href,
   target = '_self',
@@ -52,7 +54,11 @@ export function CTAButton({
     variantClasses = `bg-bg-default border border-border-subtle text-text-primary hover:bg-bg-neutral-hover hover:border-border-strong active:bg-bg-neutral-active active:border-border-strong`;
   }
 
-  const effectiveHref = href ?? (isWaitlistLabel(label) ? WAITLIST_FORM_URL : undefined);
+  const effectiveHref =
+    href ??
+    (isPrimaryCtaLabel(label) ? getPrimaryCtaUrl(locale) :
+    isWaitlistLabel(label)    ? WAITLIST_FORM_URL         :
+    undefined);
   const anchorRel = rel ?? (target === '_blank' ? 'noreferrer' : undefined);
   const sharedClassName = `${baseClasses} ${variantClasses} cursor-pointer ${className}`;
 

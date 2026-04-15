@@ -1,10 +1,20 @@
-import type { PageCopyConfig } from '../config/types';
+import type { LegalDocumentCopy, LegalPagesCopy, PageCopyConfig } from '../config/types';
 import enData from './en.json';
 import deData from './de.json';
+import enDatenschutz from './legal/datenschutz/en.json';
+import deDatenschutz from './legal/datenschutz/de.json';
+import enImpressum from './legal/impressum/en.json';
+import deImpressum from './legal/impressum/de.json';
+import enNutzungsbedingungen from './legal/nutzungsbedingungen/en.json';
+import deNutzungsbedingungen from './legal/nutzungsbedingungen/de.json';
 
-const localeData: Record<'en' | 'de', Record<string, PageCopyConfig>> = {
-  en: enData as Record<string, PageCopyConfig>,
-  de: deData as Record<string, PageCopyConfig>,
+type LocaleDictionary = Record<string, unknown> & {
+  __legal?: LegalPagesCopy;
+};
+
+const localeData: Record<'en' | 'de', LocaleDictionary> = {
+  en: enData as LocaleDictionary,
+  de: deData as LocaleDictionary,
 };
 
 export function loadPageCopy(
@@ -12,7 +22,35 @@ export function loadPageCopy(
   lpId: string
 ): PageCopyConfig | null {
   const data = localeData[locale];
-  return data[lpId] || null;
+  const copy = data[lpId];
+  if (!copy || typeof copy !== 'object') {
+    return null;
+  }
+  return copy as PageCopyConfig;
+}
+
+export type LegalPageId = keyof LegalPagesCopy;
+
+const legalPageData: Record<LegalPageId, Record<'en' | 'de', LegalDocumentCopy>> = {
+  datenschutz: {
+    en: enDatenschutz as LegalDocumentCopy,
+    de: deDatenschutz as LegalDocumentCopy,
+  },
+  impressum: {
+    en: enImpressum as LegalDocumentCopy,
+    de: deImpressum as LegalDocumentCopy,
+  },
+  nutzungsbedingungen: {
+    en: enNutzungsbedingungen as LegalDocumentCopy,
+    de: deNutzungsbedingungen as LegalDocumentCopy,
+  },
+};
+
+export function loadLegalPageCopy(
+  locale: 'en' | 'de',
+  pageId: LegalPageId
+): LegalDocumentCopy | null {
+  return legalPageData[pageId]?.[locale] ?? null;
 }
 
 export type ShellMessages = {
@@ -53,7 +91,7 @@ const shellMessages: Record<'en' | 'de', ShellMessages> = {
         useCases: 'Use Cases',
         faq: 'FAQ',
       },
-      cta: 'Join Waitlist',
+      cta: 'Get Started',
       ariaLabels: {
         goToHomepage: 'Go to homepage',
         switchToEnglish: 'Switch to English',
@@ -80,7 +118,7 @@ const shellMessages: Record<'en' | 'de', ShellMessages> = {
         useCases: 'Anwendungsfälle',
         faq: 'FAQ',
       },
-      cta: 'Warteliste beitreten',
+      cta: 'Jetzt loslegen',
       ariaLabels: {
         goToHomepage: 'Zur Startseite',
         switchToEnglish: 'Zu Englisch wechseln',

@@ -64,7 +64,7 @@ export function LandingPageTemplate({
       {useAgencyHero ? (
         <HeroAgencyLp copy={copy.hero} theme={theme} />
       ) : (
-        <Hero copy={copy.hero} theme={theme} />
+        <Hero copy={copy.hero} theme={theme} locale={locale} />
       )}
       
       {/* 3. Social Proof */}
@@ -74,10 +74,10 @@ export function LandingPageTemplate({
       <ValueProps copy={copy.valueProps} theme={theme} />
       
       {/* 5. Features */}
-      <Features copy={copy.features} theme={theme} />
+      <Features copy={copy.features} theme={theme} locale={locale} />
       
       {/* 6. Deep Dive */}
-      <DeepDive copy={copy.deepDive || { heading: 'Deep Dive', subtitle: 'Learn more', steps: [] }} theme={theme} />
+      <DeepDive copy={copy.deepDive || { heading: 'Deep Dive', subtitle: 'Learn more', steps: [] }} theme={theme} locale={locale} />
       
       {/* 7. Use Cases */}
       <UseCases copy={copy.useCases || { heading: 'Use Cases', subtitle: 'Built for your workflows', items: [] }} theme={theme} />
@@ -95,13 +95,13 @@ export function LandingPageTemplate({
       <Testimonials copy={copy.testimonials || { heading: 'What customers say', subtitle: 'Trusted by teams worldwide', testimonials: [] }} theme={theme} />
       
       {/* 12. Pricing (optional) */}
-      <Pricing copy={copy.pricing || { heading: 'Simple pricing', subtitle: 'Choose the plan that works for you', plans: [] }} theme={theme} />
+      <Pricing copy={copy.pricing || { heading: 'Simple pricing', subtitle: 'Choose the plan that works for you', plans: [] }} theme={theme} locale={locale} />
       
       {/* 13. FAQ */}
       <FAQ theme={theme} content={copy.faq || { heading: 'Frequently asked questions', subtitle: 'Everything you need to know', items: [] }} />
       
       {/* 14. Final CTA */}
-      <FinalCTA copy={copy.finalCta} theme={theme} />
+      <FinalCTA copy={copy.finalCta} theme={theme} locale={locale} />
       </main>
       
       {/* 13. Footer */}

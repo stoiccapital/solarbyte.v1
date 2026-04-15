@@ -1,6 +1,6 @@
 import React from 'react';
-import { CTAButton } from './ui/CTAButton';
-import type { ColorTheme } from '../config/design-system';
+import { CTAButton } from './CTAButton';
+import type { ColorTheme } from '../../config/design-system';
 
 export type ButtonProps = {
   variant: 'primary' | 'secondary';

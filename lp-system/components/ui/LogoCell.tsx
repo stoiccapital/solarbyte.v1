@@ -28,11 +28,14 @@ export function LogoCell({ src, alt, theme, className = '', wrapperClassName = '
         ${spacing.logo.pad.md}
         ${borderClass}
         border
-        w-[220px]
-        h-16
+        w-full
+        h-12
+        md:h-14
+        min-h-[44px]
         flex
         items-center
         justify-center
+        overflow-hidden
         ${components.transition.default}
         ${wrapperClassName}
       `}
@@ -56,9 +59,9 @@ export function LogoCell({ src, alt, theme, className = '', wrapperClassName = '
           text-text-muted
           text-xs
           text-center
-          whitespace-nowrap
-          overflow-hidden
-          text-ellipsis
+          wrap-break-word
+          leading-tight
+          px-1
           ${opacityClass}
           ${className}
         `}>

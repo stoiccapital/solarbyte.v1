@@ -1,0 +1,63 @@
+{
+  "title": "Datenschutz",
+  "description": "Datenschutzhinweise von Fahrly",
+  "lastUpdated": "Stand: November 2025",
+  "sections": [
+    {
+      "heading": "1. Verantwortlicher",
+      "paragraphs": [
+        "Fahrly Solutions LLC",
+        "1111b South Governors Avenue, STE 40935",
+        "Dover, DE 19904, United States",
+        "E-Mail: support@fahrly.de",
+        "WhatsApp: +49 171 841 1868"
+      ]
+    },
+    {
+      "heading": "2. Verarbeitung personenbezogener Daten",
+      "paragraphs": [
+        "Wir verarbeiten personenbezogene Daten ausschliesslich gemaess der DSGVO.",
+        "Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 DSGVO zur Bereitstellung unserer Dienste, zur Kommunikation sowie zur Erfuellung gesetzlicher Pflichten."
+      ]
+    },
+    {
+      "heading": "3. Hosting und Speicherung",
+      "paragraphs": [
+        "Unsere Systeme werden auf Servern innerhalb der EU betrieben.",
+        "Alle Uebertragungen erfolgen SSL-verschluesselt."
+      ]
+    },
+    {
+      "heading": "4. Weitergabe an Dritte",
+      "paragraphs": [
+        "Daten werden nur weitergegeben an technische Dienstleister (z. B. Hosting), wenn gesetzlich vorgeschrieben oder mit Ihrer Einwilligung."
+      ]
+    },
+    {
+      "heading": "5. Ihre Rechte",
+      "paragraphs": [
+        "Sie haben folgende Rechte nach DSGVO: Auskunft, Berichtigung, Loeschung, Einschraenkung, Datenuebertragbarkeit und Widerspruch.",
+        "Anfragen bitte an support@fahrly.de."
+      ]
+    },
+    {
+      "heading": "6. Cookies",
+      "paragraphs": [
+        "Wir verwenden nur technisch notwendige Cookies fuer die Funktion der Website."
+      ]
+    },
+    {
+      "heading": "7. Speicherdauer",
+      "paragraphs": [
+        "Wir speichern personenbezogene Daten nur so lange, wie es fuer die genannten Zwecke erforderlich ist oder gesetzliche Vorgaben bestehen."
+      ]
+    },
+    {
+      "heading": "8. Kontakt Datenschutz",
+      "paragraphs": [
+        "Fahrly Solutions LLC",
+        "E-Mail: support@fahrly.de"
+      ]
+    }
+  ]
+}

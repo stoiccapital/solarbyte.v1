@@ -1,0 +1,41 @@
+{
+  "title": "Legal Notice",
+  "description": "Legal information pursuant to Section 5 TMG",
+  "sections": [
+    {
+      "heading": "Information pursuant to Section 5 TMG",
+      "paragraphs": [
+        "Fahrly Solutions LLC",
+        "1111b South Governors Avenue, STE 40935",
+        "Dover, DE 19904",
+        "United States"
+      ]
+    },
+    {
+      "heading": "Contact",
+      "paragraphs": [
+        "Email: support@fahrly.de",
+        "WhatsApp: +49 171 841 1868"
+      ]
+    },
+    {
+      "heading": "Authorized Representative",
+      "paragraphs": [
+        "Adam Belamri (responsible for content pursuant to Section 55(2) RStV)."
+      ]
+    },
+    {
+      "heading": "EU Online Dispute Resolution",
+      "paragraphs": [
+        "Platform of the EU Commission for online dispute resolution: https://ec.europa.eu/consumers/odr/",
+        "Our email address is listed above."
+      ]
+    },
+    {
+      "heading": "Consumer Dispute Resolution",
+      "paragraphs": [
+        "We are not willing or obliged to participate in dispute resolution proceedings before a consumer arbitration board."
+      ]
+    }
+  ]
+}

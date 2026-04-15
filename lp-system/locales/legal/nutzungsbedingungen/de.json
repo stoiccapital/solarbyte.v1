@@ -1,0 +1,110 @@
+{
+  "title": "Nutzungsbedingungen",
+  "description": "Allgemeine Geschaeftsbedingungen von Fahrly",
+  "lastUpdated": "Stand: Januar 2025",
+  "sections": [
+    {
+      "heading": "Section 1 Geltungsbereich",
+      "paragraphs": [
+        "Diese Allgemeinen Geschaeftsbedingungen (AGB) gelten fuer alle Vertraege ueber die Nutzung der Fahrly-Software und damit verbundenen Dienstleistungen innerhalb des Fahrly-Konzerns.",
+        "Anbieter im Sinne dieser AGB sind je nach Vertragsbeziehung entweder Fahrly Solutions LLC, Dover, Delaware, USA, oder Fahrly OUE, Estland (nachfolgend gemeinsam \"Fahrly\").",
+        "Diese AGB finden unabhaengig davon Anwendung, mit welcher der vorgenannten Gesellschaften der Kunde den Vertrag abgeschlossen hat.",
+        "Fahrly richtet sich ausschliesslich an Unternehmen (B2B)."
+      ]
+    },
+    {
+      "heading": "Section 2 Vertragsschluss",
+      "paragraphs": [
+        "Der Vertrag kommt zustande durch Ihre Registrierung auf unserer Plattform, unsere Bestaetigung per E-Mail oder in der App und die Aktivierung des Kundenkontos.",
+        "Mit der Registrierung bestaetigen Sie, dass Sie im Namen Ihres Unternehmens handeln duerfen."
+      ]
+    },
+    {
+      "heading": "Section 3 Leistungsumfang",
+      "paragraphs": [
+        "Fahrly bietet u. a. folgende Dienste: Fahrly GO (Nachrichtenvermittlung, Push-Routen, digitale Stundenzettel, Ausgabenerfassung, Community-Bewertung).",
+        "Fahrly Fleet umfasst digitales Onboarding, E-Signaturen, KI-gestuetzte Dokumentverarbeitung, Behoerdenkommunikation und Wartungserinnerungen.",
+        "Der genaue Leistungsumfang ergibt sich aus der jeweils gebuchten Produktversion."
+      ]
+    },
+    {
+      "heading": "Section 4 Preise und Zahlungsbedingungen",
+      "paragraphs": [
+        "Self Driver (Einzelfahrer): 30 EUR/Monat. Fleets (Unternehmen): 50 EUR/Monat.",
+        "Alle Preise sind Nettopreise. Fuer EU-Kunden mit gueltiger USt-ID gilt Reverse Charge (0 Prozent VAT).",
+        "Abrechnung monatlich im Voraus. Zulaessige Zahlungsarten: SEPA-Lastschrift, Kreditkarte, Ueberweisung.",
+        "Bei Zahlungsverzug kann der Zugang gesperrt werden."
+      ]
+    },
+    {
+      "heading": "Section 5 Kostenlose Testphase",
+      "paragraphs": [
+        "2 Tage kostenloser, vollumfaenglicher Test.",
+        "Keine Zahlungsdaten erforderlich.",
+        "Automatisches Ende nach 2 Tagen.",
+        "Optionaler Uebergang in ein kostenpflichtiges Abo."
+      ]
+    },
+    {
+      "heading": "Section 6 Vertragslaufzeit und Kuendigung",
+      "paragraphs": [
+        "Keine Mindestvertragslaufzeit. Monatlich kuendbar mit 30 Tagen Frist zum Monatsende.",
+        "Die Kuendigung bedarf der Schriftform per E-Mail an info@fahrly.de.",
+        "Auf Wunsch stellen wir vor Vertragsende einen Datenexport bereit.",
+        "Wichtiger Hinweis: Die blosse Nichtnutzung der Software stellt keine Kuendigung dar."
+      ]
+    },
+    {
+      "heading": "Section 7 Datenschutz und Datensicherheit",
+      "paragraphs": [
+        "Fahrly verarbeitet Daten ausschliesslich nach den Vorgaben der DSGVO.",
+        "Hauptmassnahmen: Hosting auf EU-Servern, SSL-Verschluesselung, Zugriff nur fuer berechtigte Mitarbeiter, regelmaessige Sicherheitsupdates.",
+        "Details in unserer Datenschutzerklaerung."
+      ]
+    },
+    {
+      "heading": "Section 8 Verfuegbarkeit und Support",
+      "paragraphs": [
+        "Zielverfuegbarkeit: 99,9 Prozent im Jahresmittel.",
+        "Support: Mo-Fr, 9-18 Uhr per WhatsApp.",
+        "Priority-Support fuer Fleet-Kunden.",
+        "Wartungsarbeiten erfolgen mit Vorankuendigung."
+      ]
+    },
+    {
+      "heading": "Section 9 Haftung",
+      "paragraphs": [
+        "Fahrly haftet unbeschraenkt bei Vorsatz und grober Fahrlaessigkeit, bei Verletzung von Leben, Koerper oder Gesundheit sowie bei Verletzung wesentlicher Vertragspflichten.",
+        "Im Uebrigen ist die Haftung auf den vorhersehbaren, vertragstypischen Schaden begrenzt.",
+        "Eine Haftung fuer entgangenen Gewinn besteht nicht."
+      ]
+    },
+    {
+      "heading": "Section 10 Aenderungen der AGB",
+      "paragraphs": [
+        "Fahrly kann diese AGB anpassen.",
+        "Aenderungen werden mindestens 4 Wochen vor Inkrafttreten mitgeteilt.",
+        "Widersprechen Sie nicht innerhalb dieser Frist, gelten die neuen AGB als angenommen."
+      ]
+    },
+    {
+      "heading": "Section 11 Anwendbares Recht und Gerichtsstand",
+      "paragraphs": [
+        "Es gilt das Recht des Bundesstaates Delaware, USA.",
+        "Fuer B2B-Kunden ist ausschliesslicher Gerichtsstand Delaware, USA.",
+        "Zwingende EU-Verbraucherschutzvorschriften finden keine Anwendung, da Fahrly ausschliesslich B2B anbietet."
+      ]
+    },
+    {
+      "heading": "Section 12 Kontakt",
+      "paragraphs": [
+        "Fahrly Solutions LLC",
+        "1111b South Governors Avenue, STE 40935",
+        "Dover, DE 19904, United States",
+        "E-Mail: support@fahrly.de",
+        "WhatsApp: +49 171 841 1868",
+        "Web: www.fahrly.de"
+      ]
+    }
+  ]
+}
