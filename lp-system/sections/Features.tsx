@@ -2,9 +2,7 @@ import React from 'react';
 import type { SectionFeaturesCopy } from '../config/types';
 import { SplitGrid } from '../components/layouts/SplitGrid';
 import { SingleColumn } from '../components/layouts/SingleColumn';
-import { RouteplanungPreview } from '../components/ui/mocks/RouteplanungPreview';
-import { FahrerleistungPreview } from '../components/ui/mocks/FahrerleistungPreview';
-import { UmsatzPreview } from '../components/ui/mocks/UmsatzPreview';
+import { MockPreviewClient } from '../components/ui/mocks/MockPreviewClient';
 import { spacing, typography, maxTextWidth, globalBackground, ColorTheme } from '../config/design-system';
 
 export type FeaturesProps = {
@@ -63,15 +61,15 @@ export function Features({ copy, theme, locale = 'de' }: FeaturesProps) {
                 <div className="flex h-full items-stretch justify-center lg:justify-end">
                   {isRoutePlanning ? (
                     <div className="h-full w-full">
-                      <RouteplanungPreview dark={isDark} locale={locale} />
+                      <MockPreviewClient type="routeplanung" dark={isDark} locale={locale} />
                     </div>
                   ) : isDriverPerformance ? (
                     <div className="h-full w-full">
-                      <FahrerleistungPreview dark={isDark} locale={locale} />
+                      <MockPreviewClient type="fahrerleistung" dark={isDark} locale={locale} />
                     </div>
                   ) : isRevenue ? (
                     <div className="h-full w-full">
-                      <UmsatzPreview dark={isDark} locale={locale} />
+                      <MockPreviewClient type="umsatz" dark={isDark} locale={locale} />
                     </div>
                   ) : (
                     <div className="w-full max-w-xl lg:max-w-2xl aspect-video rounded-xl border border-border-subtle bg-bg-neutral flex items-center justify-center">
