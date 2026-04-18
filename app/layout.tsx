@@ -3,8 +3,8 @@ import "./globals.css";
 import { DEFAULT_THEME } from "../lp-system/config/preferences";
 
 export const metadata: Metadata = {
-  title: "Routenoptimierung",
-  description: "Optimieren Sie die Routen um Zeit zu sparen.",
+  title: "Placeholder title",
+  description: "Placeholder site description.",
 };
 
 export default function RootLayout({

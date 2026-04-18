@@ -2,7 +2,7 @@ import React from 'react';
 import type { SectionHeroCopy } from '../config/types';
 import { CTAButton } from '../components/ui/CTAButton';
 import { CTAGroup } from '../components/ui/CTAGroup';
-import { HeroDashboardMock } from '../components/ui/mocks/HeroDashboardMock';
+import { MediaPlaceholder } from '../components/ui/MediaPlaceholder';
 import { CenteredLayout } from '../components/layouts/CenteredLayout';
 import { SplitGrid } from '../components/layouts/SplitGrid';
 import { spacing, typography, maxTextWidth, globalBackground, ColorTheme, components } from '../config/design-system';
@@ -21,8 +21,6 @@ export type HeroProps = {
  * Internal spacing: H1 → subtitle block.y.md, Subtitle → CTAGroup block.y.md
  */
 export function Hero({ copy, theme, locale = 'de' }: HeroProps) {
-  const isDark = theme === 'dark';
-
   return (
     <section id="hero" data-section-id="hero" className={`${spacing.section.y['2xl']} ${globalBackground.neutral.darkest}`}>
       <CenteredLayout>
@@ -50,7 +48,7 @@ export function Hero({ copy, theme, locale = 'de' }: HeroProps) {
           </div>
           <div className="flex h-full items-stretch justify-center lg:justify-end">
             <div className="h-full w-full">
-              <HeroDashboardMock dark={isDark} locale={locale} />
+              <MediaPlaceholder />
             </div>
           </div>
         </SplitGrid>

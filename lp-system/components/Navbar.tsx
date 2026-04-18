@@ -74,11 +74,11 @@ export function Navbar({ theme, labels, locale }: NavbarProps) {
     setIsOpen(false); // Close mobile menu after clicking a link
   };
 
-  // Navigation links configuration
+  // Shell keys pricing / useCases / faq render as “Nav placeholder 2–4” → scroll to features, pricing, testimonials
   const navLinks = [
-    { id: 'pricing', label: labels.links.pricing },
-    { id: 'use-cases', label: labels.links.useCases },
-    { id: 'faq', label: labels.links.faq },
+    { id: 'features', label: labels.links.pricing },
+    { id: 'pricing', label: labels.links.useCases },
+    { id: 'testimonials', label: labels.links.faq },
   ];
 
   return (

@@ -1,123 +1,165 @@
 {
   "fahrly-route": {
     "hero": {
-      "eyebrow": "Route Planning for Last-Mile Operators",
-      "title": "Plan routes in minutes, not hours",
-      "subtitle": "Fahrly Route calculates stops automatically for Amazon, DHL, and Hermes subcontractors — no stop limits. From $10 per driver per month.",
-      "primaryCtaLabel": "Get Started",
-      "secondaryCtaLabel": "Learn More"
+      "eyebrow": "Placeholder eyebrow",
+      "title": "Placeholder headline",
+      "subtitle": "Placeholder supporting copy. Replace with final marketing text.",
+      "primaryCtaLabel": "Primary CTA",
+      "secondaryCtaLabel": "Secondary CTA"
     },
     "socialProof": {
-      "label": "Trusted by 500+ Subcontractors",
+      "label": "Placeholder social proof label",
       "logos": [
-        { "alt": "AC Transfer GmbH" },
-        { "alt": "Muhammed GmbH" },
-        { "alt": "RheinTransfers GmbH" },
-        { "alt": "CounterTime GmbH" },
-        { "alt": "9PM GmbH" },
-        { "alt": "Drosselklappe GmbH" },
-        { "alt": "MK28 GmbH" },
-        { "alt": "YourCar GmbH" }
+        { "alt": "Logo placeholder 1" },
+        { "alt": "Logo placeholder 2" },
+        { "alt": "Logo placeholder 3" }
+      ]
+    },
+    "problem": {
+      "heading": "Placeholder problem section heading",
+      "subtitle": "Placeholder problem section subtitle.",
+      "items": [
+        { "title": "Placeholder problem 1", "body": "Placeholder body for the first problem card." },
+        { "title": "Placeholder problem 2", "body": "Placeholder body for the second problem card." },
+        { "title": "Placeholder problem 3", "body": "Placeholder body for the third problem card." }
       ]
     },
     "valueProps": {
-      "heading": "Built for fleet operators",
-      "subtitle": "Fahrly Route solves the three most common problems in daily route planning.",
+      "heading": "Placeholder section heading",
+      "subtitle": "Placeholder section subtitle.",
       "items": [
-        {"title": "Fast route planning", "body": "You upload your stop list — the route is calculated and assigned within minutes."},
-        {"title": "Driver performance", "body": "You see how many stops each driver completes per shift."},
-        {"title": "Revenue per hour", "body": "You track revenue per driver and per hour directly from completed routes."}
+        { "title": "Placeholder card title 1", "body": "Placeholder body text for the first value proposition." },
+        { "title": "Placeholder card title 2", "body": "Placeholder body text for the second value proposition." },
+        { "title": "Placeholder card title 3", "body": "Placeholder body text for the third value proposition." }
       ]
     },
     "features": {
-      "heading": "What Fahrly Route does",
-      "subtitle": "Three core functions that reduce daily planning effort to a minimum.",
+      "heading": "Placeholder features heading",
+      "subtitle": "Placeholder features subtitle.",
       "items": [
-        {"title": "Automatic route planning", "body": "Fahrly Route calculates routes with 100 or more stops — no manual work across multiple tools."},
-        {"title": "Measure driver performance", "body": "You see stops per working hour for every driver and identify performance differences immediately."},
-        {"title": "Track revenue", "body": "Fahrly Route shows total revenue and revenue per hour — pulled directly from completed routes."}
+        { "title": "Placeholder feature 1", "body": "Placeholder description for feature one." },
+        { "title": "Placeholder feature 2", "body": "Placeholder description for feature two." },
+        { "title": "Placeholder feature 3", "body": "Placeholder description for feature three." }
       ]
     },
     "deepDive": {
-      "heading": "How Fahrly Route works",
-      "subtitle": "From stop list to finished route in three steps.",
+      "heading": "Placeholder how-it-works heading",
+      "subtitle": "Placeholder how-it-works subtitle.",
       "steps": [
-        {"title": "Upload your stop list", "body": "You import your delivery points — whether 20 or 200 stops."},
-        {"title": "Route is calculated", "body": "Fahrly Route optimizes the sequence automatically and assigns routes to your drivers."},
-        {"title": "Drivers start their route", "body": "Each driver receives their tour and you track progress from the overview."}
+        { "title": "Placeholder step 1", "body": "Placeholder copy for step one." },
+        { "title": "Placeholder step 2", "body": "Placeholder copy for step two." },
+        { "title": "Placeholder step 3", "body": "Placeholder copy for step three." }
       ]
     },
     "useCases": {
-      "heading": "Who Fahrly Route is built for",
-      "subtitle": "Three operator types — one shared problem.",
+      "heading": "Placeholder use cases heading",
+      "subtitle": "Placeholder use cases subtitle.",
       "items": [
-        {"title": "Amazon subcontractors", "body": "You receive new stop lists from Amazon daily and need fast assignment across your drivers."},
-        {"title": "DHL subcontractors", "body": "Your drivers rotate regularly — Fahrly Route gives new drivers a clear route without onboarding time."},
-        {"title": "Hermes subcontractors", "body": "You manage 10 or more drivers and lose hours to manual planning across multiple tools."}
+        { "title": "Placeholder use case 1", "body": "Placeholder use case body one." },
+        { "title": "Placeholder use case 2", "body": "Placeholder use case body two." },
+        { "title": "Placeholder use case 3", "body": "Placeholder use case body three." }
       ]
     },
     "integrations": {
-      "heading": "Compatible with your operation",
-      "subtitle": "Fahrly Route works with the platforms you already operate on.",
+      "heading": "Placeholder integrations heading",
+      "subtitle": "Placeholder integrations subtitle.",
       "integrations": [
-        {"name": "Amazon Flex"},
-        {"name": "DHL"},
-        {"name": "Hermes"},
-        {"name": "Google Maps"}
+        { "name": "Integration A" },
+        { "name": "Integration B" },
+        { "name": "Integration C" }
       ]
     },
     "security": {
-      "heading": "Your data stays yours",
-      "subtitle": "Fahrly Route stores your route data securely and does not share it with third parties.",
+      "heading": "Placeholder security heading",
+      "subtitle": "Placeholder security subtitle.",
       "items": []
     },
     "metrics": {
-      "heading": "What operators report",
-      "subtitle": "Early users describe the difference in concrete terms.",
+      "heading": "Placeholder metrics heading",
+      "subtitle": "Placeholder metrics subtitle.",
       "metrics": [
-        {"value": "100+", "label": "Stops per route", "description": "No artificial 20-stop limit like other tools impose"},
-        {"value": "1", "label": "Software, not several", "description": "Planning, performance, and revenue in one system"},
-        {"value": "$10", "label": "Per driver per month", "description": "Fixed price with no hidden fees"}
+        { "value": "00", "label": "Metric label 1", "description": "Placeholder metric description one." },
+        { "value": "00", "label": "Metric label 2", "description": "Placeholder metric description two." },
+        { "value": "00", "label": "Metric label 3", "description": "Placeholder metric description three." }
       ]
     },
     "pricing": {
-      "heading": "Pricing",
-      "subtitle": "One plan. No hidden costs.",
+      "heading": "Placeholder pricing heading",
+      "subtitle": "Placeholder pricing subtitle.",
       "plans": [
         {
-          "name": "Fahrly Route",
-          "price": "$10 per driver / month",
-          "description": "Billed per active driver. Cancel any month.",
+          "name": "Placeholder plan 1",
+          "price": "Placeholder price 1",
+          "description": "Placeholder plan description for tier one.",
           "features": [
-            "Route planning with 100+ stops",
-            "Automatic driver assignment",
-            "Driver performance per shift",
-            "Revenue and hourly tracking",
-            "Unlimited routes per month"
+            "Placeholder bullet 1",
+            "Placeholder bullet 2",
+            "Placeholder bullet 3"
           ],
-          "ctaLabel": "Get Started"
+          "ctaLabel": "Placeholder CTA"
+        },
+        {
+          "name": "Placeholder plan 2",
+          "price": "Placeholder price 2",
+          "description": "Placeholder plan description for tier two.",
+          "features": [
+            "Placeholder bullet 1",
+            "Placeholder bullet 2",
+            "Placeholder bullet 3"
+          ],
+          "ctaLabel": "Placeholder CTA"
+        },
+        {
+          "name": "Placeholder plan 3",
+          "price": "Placeholder price 3",
+          "description": "Placeholder plan description for tier three.",
+          "features": [
+            "Placeholder bullet 1",
+            "Placeholder bullet 2",
+            "Placeholder bullet 3"
+          ],
+          "ctaLabel": "Placeholder CTA"
         }
       ]
     },
     "faq": {
-      "heading": "Common questions",
-      "subtitle": "Direct answers to what operators ask before buying.",
+      "heading": "Placeholder FAQ heading",
+      "subtitle": "Placeholder FAQ subtitle.",
       "items": [
-        {"question": "Is $10 per driver per month worth it?", "answer": "An operator with 10 drivers pays $100 per month. If daily planning takes one hour less, the cost is covered many times over. You decide."},
-        {"question": "How is this different from tools with a 20-stop limit?", "answer": "Fahrly Route has no stop limit. You import your full daily list and receive a finished route — whether that is 50 or 200 stops."},
-        {"question": "How long does setup take?", "answer": "You can run your first route on the same day you sign up. There is no complex implementation and no required training for drivers."},
-        {"question": "Does Fahrly Route work with Amazon, DHL, and Hermes?", "answer": "Yes. Fahrly Route is platform-independent. You import your stop list manually or by file — regardless of where it comes from."}
+        { "question": "Placeholder question 1?", "answer": "Placeholder answer text one." },
+        { "question": "Placeholder question 2?", "answer": "Placeholder answer text two." },
+        { "question": "Placeholder question 3?", "answer": "Placeholder answer text three." },
+        { "question": "Placeholder question 4?", "answer": "Placeholder answer text four." },
+        { "question": "Placeholder question 5?", "answer": "Placeholder answer text five." }
       ]
     },
     "testimonials": {
-      "heading": "What operators say",
-      "subtitle": "Results from live operations.",
-      "testimonials": []
+      "heading": "Placeholder testimonials heading",
+      "subtitle": "Placeholder testimonials subtitle.",
+      "testimonials": [
+        {
+          "quote": "Placeholder quote from a customer describing their experience in one or two sentences.",
+          "name": "Placeholder name",
+          "role": "Placeholder role, Company",
+          "metric": "Placeholder metric"
+        },
+        {
+          "quote": "Second placeholder testimonial text so the grid shows multiple cards.",
+          "name": "Placeholder name 2",
+          "role": "Placeholder role, Org"
+        },
+        {
+          "quote": "Third placeholder quote for the testimonials row layout.",
+          "name": "Placeholder name 3",
+          "role": "Placeholder role, Team",
+          "metric": "00% placeholder"
+        }
+      ]
     },
     "finalCta": {
-      "heading": "Route planning that does not block your day",
-      "subtitle": "$10 per driver per month. Cancel any time. Start today.",
-      "ctaLabel": "Get Started"
+      "heading": "Placeholder final CTA heading",
+      "subtitle": "Placeholder final CTA subtitle.",
+      "ctaLabel": "Placeholder CTA"
     }
   }
 }

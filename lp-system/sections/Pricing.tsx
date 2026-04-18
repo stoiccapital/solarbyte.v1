@@ -37,6 +37,9 @@ export function Pricing({ copy, theme, locale = 'de' }: PricingProps) {
     />
   ));
 
+  const gridColsClass =
+    plans.length === 1 ? 'md:grid-cols-1' : plans.length === 2 ? 'md:grid-cols-2' : 'md:grid-cols-3';
+
   return (
     <section id="pricing" data-section-id="pricing" className={`${spacing.section.y.xl} ${globalBackground.neutral.darkest}`}>
       <CenteredLayout>
@@ -46,7 +49,7 @@ export function Pricing({ copy, theme, locale = 'de' }: PricingProps) {
         <p className={`${typography.body} text-text-secondary ${spacing.block.y.md}`}>
           {copy.subtitle}
         </p>
-        <div className={`grid grid-cols-1 md:grid-cols-${plans.length === 2 ? '2' : '3'} ${spacing.grid.x.md} ${spacing.grid.y.md}`}>
+        <div className={`grid grid-cols-1 ${gridColsClass} ${spacing.grid.x.md} ${spacing.grid.y.md}`}>
           {pricingCards}
         </div>
       </CenteredLayout>

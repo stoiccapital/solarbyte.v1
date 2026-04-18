@@ -7,6 +7,7 @@ import { Footer } from '../components/Footer';
 import { Hero } from '../sections/Hero';
 import { HeroAgencyLp } from '../sections/HeroAgencyLp';
 import { SocialProof } from '../sections/SocialProof';
+import { Problem } from '../sections/Problem';
 import { ValueProps } from '../sections/ValueProps';
 import { Features } from '../sections/Features';
 import { DeepDive } from '../sections/DeepDive';
@@ -33,15 +34,19 @@ export type LandingPageTemplateProps = {
  * 1. Navbar
  * 2. Hero
  * 3. Social Proof
- * 4. Value Proposition
- * 5. Features
- * 6. Deep Dive
- * 7. Use Cases
- * 8. Testimonials
- * 9. Pricing (optional)
- * 10. FAQ
- * 11. Final CTA
- * 12. Footer
+ * 4. Problem (optional)
+ * 5. Value Proposition
+ * 6. Features
+ * 7. Deep Dive
+ * 8. Use Cases
+ * 9. Integrations
+ * 10. Metrics
+ * 11. Security
+ * 12. Testimonials
+ * 13. Pricing (optional)
+ * 14. FAQ
+ * 15. Final CTA
+ * 16. Footer
  */
 export function LandingPageTemplate({
   theme,
@@ -70,41 +75,44 @@ export function LandingPageTemplate({
       {/* 3. Social Proof */}
       <SocialProof copy={copy.socialProof} theme={theme} />
       
-      {/* 4. Value Proposition */}
+      {/* 4. Problem */}
+      <Problem copy={copy.problem || { heading: '', subtitle: '', items: [] }} theme={theme} />
+      
+      {/* 5. Value Proposition */}
       <ValueProps copy={copy.valueProps} theme={theme} />
       
-      {/* 5. Features */}
+      {/* 6. Features */}
       <Features copy={copy.features} theme={theme} locale={locale} />
       
-      {/* 6. Deep Dive */}
+      {/* 7. Deep Dive */}
       <DeepDive copy={copy.deepDive || { heading: 'Deep Dive', subtitle: 'Learn more', steps: [] }} theme={theme} locale={locale} />
       
-      {/* 7. Use Cases */}
+      {/* 8. Use Cases */}
       <UseCases copy={copy.useCases || { heading: 'Use Cases', subtitle: 'Built for your workflows', items: [] }} theme={theme} />
       
-      {/* 8. Integrations */}
+      {/* 9. Integrations */}
       <Integrations copy={copy.integrations || { heading: 'Integrations', subtitle: 'Works with your tools', integrations: [] }} theme={theme} />
       
-      {/* 9. Metrics */}
+      {/* 10. Metrics */}
       <Metrics copy={copy.metrics || { heading: 'Metrics', subtitle: 'Proven results', metrics: [] }} theme={theme} />
       
-      {/* 10. Security */}
+      {/* 11. Security */}
       <Security copy={copy.security || { heading: 'Security', subtitle: 'Enterprise-grade protection', items: [] }} theme={theme} />
       
-      {/* 11. Testimonials */}
+      {/* 12. Testimonials */}
       <Testimonials copy={copy.testimonials || { heading: 'What customers say', subtitle: 'Trusted by teams worldwide', testimonials: [] }} theme={theme} />
       
-      {/* 12. Pricing (optional) */}
+      {/* 13. Pricing (optional) */}
       <Pricing copy={copy.pricing || { heading: 'Simple pricing', subtitle: 'Choose the plan that works for you', plans: [] }} theme={theme} locale={locale} />
       
-      {/* 13. FAQ */}
+      {/* 14. FAQ */}
       <FAQ theme={theme} content={copy.faq || { heading: 'Frequently asked questions', subtitle: 'Everything you need to know', items: [] }} />
       
-      {/* 14. Final CTA */}
+      {/* 15. Final CTA */}
       <FinalCTA copy={copy.finalCta} theme={theme} locale={locale} />
       </main>
       
-      {/* 13. Footer */}
+      {/* 16. Footer */}
       <Footer theme={theme} labels={messages.footer} locale={locale} />
     </div>
   );

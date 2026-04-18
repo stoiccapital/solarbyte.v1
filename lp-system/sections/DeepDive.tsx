@@ -2,7 +2,7 @@ import React from 'react';
 import type { SectionDeepDiveCopy } from '../config/types';
 import { SplitGrid } from '../components/layouts/SplitGrid';
 import { SingleColumn } from '../components/layouts/SingleColumn';
-import { HowItWorksMock } from '../components/ui/mocks/HowItWorksMock';
+import { MediaPlaceholder } from '../components/ui/MediaPlaceholder';
 import { spacing, typography, maxTextWidth, globalBackground, ColorTheme } from '../config/design-system';
 
 export type DeepDiveProps = {
@@ -18,7 +18,6 @@ export type DeepDiveProps = {
  * Internal: H2 → body block.y.md, Body → media block.y.lg
  */
 export function DeepDive({ copy, theme, locale = 'de' }: DeepDiveProps) {
-  const isDark = theme === 'dark';
   return (
     <section id="deep-dive" data-section-id="deep-dive" className={`${spacing.section.y.xl} ${globalBackground.neutral.darkest}`}>
       <SingleColumn>
@@ -33,7 +32,7 @@ export function DeepDive({ copy, theme, locale = 'de' }: DeepDiveProps) {
           </div>
           <div className="flex h-full items-stretch justify-center lg:justify-end">
             <div className="h-full w-full">
-              <HowItWorksMock dark={isDark} locale={locale} />
+              <MediaPlaceholder />
             </div>
           </div>
         </SplitGrid>

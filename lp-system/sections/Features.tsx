@@ -2,7 +2,7 @@ import React from 'react';
 import type { SectionFeaturesCopy } from '../config/types';
 import { SplitGrid } from '../components/layouts/SplitGrid';
 import { SingleColumn } from '../components/layouts/SingleColumn';
-import { MockPreviewClient } from '../components/ui/mocks/MockPreviewClient';
+import { MediaPlaceholder } from '../components/ui/MediaPlaceholder';
 import { spacing, typography, maxTextWidth, globalBackground, ColorTheme } from '../config/design-system';
 
 export type FeaturesProps = {
@@ -19,9 +19,8 @@ export type FeaturesProps = {
  * Between features: block.y.xl
  * Text blocks LEFT aligned
  */
-export function Features({ copy, theme, locale = 'de' }: FeaturesProps) {
-  const isDark = theme === 'dark';
-
+export function Features({ copy, ..._rest }: FeaturesProps) {
+  void _rest;
   return (
     <section id="features" data-section-id="features" className={`${spacing.section.y.xl} ${globalBackground.neutral.darkest}`}>
       <SingleColumn>
@@ -35,52 +34,27 @@ export function Features({ copy, theme, locale = 'de' }: FeaturesProps) {
             {copy.subtitle}
           </p>
         </div>
-        {copy.items.map((item, index) => {
-          const isRoutePlanning =
-            item.title.toLowerCase().includes('routenplanung') ||
-            item.title.toLowerCase().includes('route planning');
-          const isDriverPerformance =
-            item.title.toLowerCase().includes('fahrerleistung') ||
-            item.title.toLowerCase().includes('driver performance');
-          const isRevenue =
-            item.title.toLowerCase().includes('umsatz') ||
-            item.title.toLowerCase().includes('revenue');
-          return (
-            <div key={index} className={index < copy.items.length - 1 ? spacing.block.y.xl : ''}>
-              <SplitGrid>
-                <div className="text-left">
-                  <div className={spacing.block.y.md}>
-                    <h3 className={`${typography.h3} text-text-primary`}>
-                      {item.title}
-                    </h3>
-                  </div>
-                  <p className={`${typography.body} text-text-secondary ${maxTextWidth}`}>
-                    {item.body}
-                  </p>
+        {copy.items.map((item, index) => (
+          <div key={index} className={index < copy.items.length - 1 ? spacing.block.y.xl : ''}>
+            <SplitGrid>
+              <div className="text-left">
+                <div className={spacing.block.y.md}>
+                  <h3 className={`${typography.h3} text-text-primary`}>
+                    {item.title}
+                  </h3>
                 </div>
-                <div className="flex h-full items-stretch justify-center lg:justify-end">
-                  {isRoutePlanning ? (
-                    <div className="h-full w-full">
-                      <MockPreviewClient type="routeplanung" dark={isDark} locale={locale} />
-                    </div>
-                  ) : isDriverPerformance ? (
-                    <div className="h-full w-full">
-                      <MockPreviewClient type="fahrerleistung" dark={isDark} locale={locale} />
-                    </div>
-                  ) : isRevenue ? (
-                    <div className="h-full w-full">
-                      <MockPreviewClient type="umsatz" dark={isDark} locale={locale} />
-                    </div>
-                  ) : (
-                    <div className="w-full max-w-xl lg:max-w-2xl aspect-video rounded-xl border border-border-subtle bg-bg-neutral flex items-center justify-center">
-                      <div className="text-text-muted text-sm">Preview</div>
-                    </div>
-                  )}
+                <p className={`${typography.body} text-text-secondary ${maxTextWidth}`}>
+                  {item.body}
+                </p>
+              </div>
+              <div className="flex h-full items-stretch justify-center lg:justify-end">
+                <div className="h-full w-full">
+                  <MediaPlaceholder />
                 </div>
-              </SplitGrid>
-            </div>
-          );
-        })}
+              </div>
+            </SplitGrid>
+          </div>
+        ))}
       </SingleColumn>
     </section>
   );

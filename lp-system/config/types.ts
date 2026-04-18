@@ -23,6 +23,9 @@ export type SectionValuePropsCopy = {
   }[];
 };
 
+/** Same shape as value props: heading, subtitle, three problem statements. */
+export type SectionProblemCopy = SectionValuePropsCopy;
+
 export type SectionFeaturesCopy = {
   heading: string;
   subtitle: string;
@@ -136,6 +139,7 @@ export type LegalPagesCopy = {
 export type PageCopyConfig = {
   hero: SectionHeroCopy;
   socialProof: SectionSocialProofCopy;
+  problem?: SectionProblemCopy;
   valueProps: SectionValuePropsCopy;
   features: SectionFeaturesCopy;
   deepDive?: SectionDeepDiveCopy;

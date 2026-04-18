@@ -1,183 +1,165 @@
 {
   "fahrly-route": {
     "hero": {
-      "eyebrow": "Routenplanung für Last-Mile-Betreiber",
-      "title": "Routen planen in Minuten, nicht Stunden",
-      "subtitle": "Fahrly Route berechnet Touren mit 100+ Stopps automatisch — für Amazon-, DHL- und Hermes-Subunternehmer. Ab €10 pro Fahrer pro Monat.",
-      "primaryCtaLabel": "Jetzt loslegen",
-      "secondaryCtaLabel": "Mehr erfahren"
+      "eyebrow": "Platzhalter Eyebrow",
+      "title": "Platzhalter Überschrift",
+      "subtitle": "Platzhalter Fließtext. Später durch finalen Marketingtext ersetzen.",
+      "primaryCtaLabel": "Primärer CTA",
+      "secondaryCtaLabel": "Sekundärer CTA"
     },
     "socialProof": {
-      "label": "Vertraut von 500+ Subunternehmer",
+      "label": "Platzhalter Social-Proof-Label",
       "logos": [
-        { "alt": "AC Transfer GmbH" },
-        { "alt": "Muhammed GmbH" },
-        { "alt": "RheinTransfers GmbH" },
-        { "alt": "CounterTime GmbH" },
-        { "alt": "9PM GmbH" },
-        { "alt": "Drosselklappe GmbH" },
-        { "alt": "MK28 GmbH" },
-        { "alt": "YourCar GmbH" }
+        { "alt": "Logo Platzhalter 1" },
+        { "alt": "Logo Platzhalter 2" },
+        { "alt": "Logo Platzhalter 3" }
+      ]
+    },
+    "problem": {
+      "heading": "Platzhalter Problem-Abschnittsüberschrift",
+      "subtitle": "Platzhalter Problem-Abschnittsuntertitel.",
+      "items": [
+        { "title": "Platzhalter Problem 1", "body": "Platzhaltertext für die erste Problemkarte." },
+        { "title": "Platzhalter Problem 2", "body": "Platzhaltertext für die zweite Problemkarte." },
+        { "title": "Platzhalter Problem 3", "body": "Platzhaltertext für die dritte Problemkarte." }
       ]
     },
     "valueProps": {
-      "heading": "Gebaut für Flottenbetreiber",
-      "subtitle": "Fahrly Route löst die drei häufigsten Probleme bei der täglichen Tourenplanung.",
+      "heading": "Platzhalter Abschnittsüberschrift",
+      "subtitle": "Platzhalter Abschnittsuntertitel.",
       "items": [
-        {
-          "title": "Schnelle Tourenplanung",
-          "body": "Sie laden Ihre Stoppliste hoch — die Route ist in Minuten fertig berechnet."
-        },
-        {
-          "title": "Fahrerleistung im Blick",
-          "body": "Sie sehen, wie viele Stopps jeder Fahrer pro Schicht abarbeitet."
-        },
-        {
-          "title": "Umsatz pro Stunde",
-          "body": "Sie verfolgen den Umsatz pro Fahrer und pro Stunde in Echtzeit."
-        }
+        { "title": "Platzhalter Karte 1", "body": "Platzhaltertext für die erste Value Proposition." },
+        { "title": "Platzhalter Karte 2", "body": "Platzhaltertext für die zweite Value Proposition." },
+        { "title": "Platzhalter Karte 3", "body": "Platzhaltertext für die dritte Value Proposition." }
       ]
     },
     "features": {
-      "heading": "Was Fahrly Route leistet",
-      "subtitle": "Drei Kernfunktionen, die den täglichen Planungsaufwand auf ein Minimum reduzieren.",
+      "heading": "Platzhalter Features-Überschrift",
+      "subtitle": "Platzhalter Features-Untertitel.",
       "items": [
-        {
-          "title": "Automatische Routenplanung",
-          "body": "Fahrly Route berechnet Touren mit 100 oder mehr Stopps — ohne manuelle Anpassungen in mehreren Tools."
-        },
-        {
-          "title": "Fahrerleistung messen",
-          "body": "Sie sehen die Stopps pro Arbeitsstunde für jeden Fahrer und erkennen Leistungsunterschiede sofort."
-        },
-        {
-          "title": "Umsatz verfolgen",
-          "body": "Fahrly Route zeigt den Gesamtumsatz und den Umsatz pro Stunde — direkt aus den abgeschlossenen Touren."
-        }
+        { "title": "Platzhalter Feature 1", "body": "Platzhalterbeschreibung für Feature eins." },
+        { "title": "Platzhalter Feature 2", "body": "Platzhalterbeschreibung für Feature zwei." },
+        { "title": "Platzhalter Feature 3", "body": "Platzhalterbeschreibung für Feature drei." }
       ]
     },
     "deepDive": {
-      "heading": "So funktioniert Fahrly Route",
-      "subtitle": "Von der Stoppliste zur fertigen Tour in drei Schritten.",
+      "heading": "Platzhalter So-funktioniert-es-Überschrift",
+      "subtitle": "Platzhalter So-funktioniert-es-Untertitel.",
       "steps": [
-        {
-          "title": "Stoppliste hochladen",
-          "body": "Sie importieren Ihre Lieferpunkte — egal ob 20 oder 200 Stopps."
-        },
-        {
-          "title": "Route wird berechnet",
-          "body": "Fahrly Route optimiert die Reihenfolge automatisch und weist Routen den Fahrern zu."
-        },
-        {
-          "title": "Fahrer starten",
-          "body": "Jeder Fahrer erhält seine Tour und Sie verfolgen den Fortschritt in der Übersicht."
-        }
+        { "title": "Platzhalter Schritt 1", "body": "Platzhaltertext für Schritt eins." },
+        { "title": "Platzhalter Schritt 2", "body": "Platzhaltertext für Schritt zwei." },
+        { "title": "Platzhalter Schritt 3", "body": "Platzhaltertext für Schritt drei." }
       ]
     },
     "useCases": {
-      "heading": "Für wen Fahrly Route gebaut ist",
-      "subtitle": "Drei Betreibertypen — ein gemeinsames Problem.",
+      "heading": "Platzhalter Anwendungsfälle-Überschrift",
+      "subtitle": "Platzhalter Anwendungsfälle-Untertitel.",
       "items": [
-        {
-          "title": "Amazon-Subunternehmer",
-          "body": "Sie übernehmen täglich neue Stopplisten von Amazon und benötigen eine schnelle Zuweisung auf Ihre Fahrer."
-        },
-        {
-          "title": "DHL-Subunternehmer",
-          "body": "Ihre Fahrer wechseln regelmäßig — Fahrly Route gibt neuen Fahrern sofort eine klare Tour ohne Einarbeitung."
-        },
-        {
-          "title": "Hermes-Subunternehmer",
-          "body": "Sie verwalten 10 oder mehr Fahrer und verlieren Stunden mit manueller Planung in verschiedenen Tools."
-        }
+        { "title": "Platzhalter Anwendungsfall 1", "body": "Platzhaltertext Anwendungsfall eins." },
+        { "title": "Platzhalter Anwendungsfall 2", "body": "Platzhaltertext Anwendungsfall zwei." },
+        { "title": "Platzhalter Anwendungsfall 3", "body": "Platzhaltertext Anwendungsfall drei." }
       ]
     },
     "integrations": {
-      "heading": "Kompatibel mit Ihrem Betrieb",
-      "subtitle": "Fahrly Route funktioniert mit den Plattformen, auf denen Sie heute schon arbeiten.",
+      "heading": "Platzhalter Integrationen-Überschrift",
+      "subtitle": "Platzhalter Integrationen-Untertitel.",
       "integrations": [
-        { "name": "Amazon Flex" },
-        { "name": "DHL" },
-        { "name": "Hermes" },
-        { "name": "Google Maps" }
+        { "name": "Integration A" },
+        { "name": "Integration B" },
+        { "name": "Integration C" }
       ]
     },
     "security": {
-      "heading": "Ihre Daten bleiben Ihre Daten",
-      "subtitle": "Fahrly Route speichert Ihre Tourendaten sicher und gibt sie nicht an Dritte weiter.",
+      "heading": "Platzhalter Sicherheit-Überschrift",
+      "subtitle": "Platzhalter Sicherheit-Untertitel.",
       "items": []
     },
     "metrics": {
-      "heading": "Was Betreiber berichten",
-      "subtitle": "Frühe Nutzer beschreiben den Unterschied in konkreten Begriffen.",
+      "heading": "Platzhalter Kennzahlen-Überschrift",
+      "subtitle": "Platzhalter Kennzahlen-Untertitel.",
       "metrics": [
-        {
-          "value": "100+",
-          "label": "Stopps pro Tour",
-          "description": "Keine künstliche Begrenzung auf 20 Stopps wie bei anderen Tools"
-        },
-        {
-          "value": "1",
-          "label": "Software statt mehrerer",
-          "description": "Planung, Leistung und Umsatz in einem System"
-        },
-        {
-          "value": "€10",
-          "label": "Pro Fahrer pro Monat",
-          "description": "Fester Preis ohne versteckte Gebühren"
-        }
+        { "value": "00", "label": "Kennzahl 1", "description": "Platzhalterbeschreibung Kennzahl eins." },
+        { "value": "00", "label": "Kennzahl 2", "description": "Platzhalterbeschreibung Kennzahl zwei." },
+        { "value": "00", "label": "Kennzahl 3", "description": "Platzhalterbeschreibung Kennzahl drei." }
       ]
     },
     "pricing": {
-      "heading": "Preise",
-      "subtitle": "Ein Tarif. Keine versteckten Kosten.",
+      "heading": "Platzhalter Preise-Überschrift",
+      "subtitle": "Platzhalter Preise-Untertitel.",
       "plans": [
         {
-          "name": "Fahrly Route",
-          "price": "€10 pro Fahrer / Monat",
-          "description": "Abrechnung pro aktivem Fahrer. Monatlich kündbar.",
+          "name": "Platzhalter Tarif 1",
+          "price": "Platzhalter Preis 1",
+          "description": "Platzhalter Tarifbeschreibung für Stufe eins.",
           "features": [
-            "Tourenplanung mit 100+ Stopps",
-            "Automatische Fahrerzuweisung",
-            "Fahrerleistung pro Schicht",
-            "Umsatz- und Stundenverfolgung",
-            "Unbegrenzte Touren pro Monat"
+            "Platzhalter Aufzählung 1",
+            "Platzhalter Aufzählung 2",
+            "Platzhalter Aufzählung 3"
           ],
-          "ctaLabel": "Jetzt loslegen"
+          "ctaLabel": "Platzhalter CTA"
+        },
+        {
+          "name": "Platzhalter Tarif 2",
+          "price": "Platzhalter Preis 2",
+          "description": "Platzhalter Tarifbeschreibung für Stufe zwei.",
+          "features": [
+            "Platzhalter Aufzählung 1",
+            "Platzhalter Aufzählung 2",
+            "Platzhalter Aufzählung 3"
+          ],
+          "ctaLabel": "Platzhalter CTA"
+        },
+        {
+          "name": "Platzhalter Tarif 3",
+          "price": "Platzhalter Preis 3",
+          "description": "Platzhalter Tarifbeschreibung für Stufe drei.",
+          "features": [
+            "Platzhalter Aufzählung 1",
+            "Platzhalter Aufzählung 2",
+            "Platzhalter Aufzählung 3"
+          ],
+          "ctaLabel": "Platzhalter CTA"
         }
       ]
     },
     "faq": {
-      "heading": "Häufige Fragen",
-      "subtitle": "Direkte Antworten auf die Fragen, die Betreiber vor dem Kauf stellen.",
+      "heading": "Platzhalter FAQ-Überschrift",
+      "subtitle": "Platzhalter FAQ-Untertitel.",
       "items": [
-        {
-          "question": "Lohnt sich €10 pro Fahrer pro Monat?",
-          "answer": "Ein Betreiber mit 10 Fahrern zahlt €100 pro Monat. Wenn die Planung täglich eine Stunde weniger dauert, ist das mehr als gedeckt. Sie entscheiden."
-        },
-        {
-          "question": "Was ist anders als bei Tools mit 20-Stopp-Limit?",
-          "answer": "Fahrly Route hat kein Stopp-Limit. Sie importieren Ihre vollständige Tagesliste und erhalten eine fertige Route — egal ob 50 oder 200 Stopps."
-        },
-        {
-          "question": "Wie lange dauert die Einrichtung?",
-          "answer": "Sie können am selben Tag mit der ersten Tour starten. Es gibt keine komplexe Implementierung und keine Schulungspflicht für Fahrer."
-        },
-        {
-          "question": "Funktioniert Fahrly Route mit Amazon, DHL und Hermes?",
-          "answer": "Ja. Fahrly Route ist unabhängig von der Plattform. Sie importieren Ihre Stoppliste manuell oder per Datei — egal woher sie stammt."
-        }
+        { "question": "Platzhalter Frage 1?", "answer": "Platzhalter Antworttext eins." },
+        { "question": "Platzhalter Frage 2?", "answer": "Platzhalter Antworttext zwei." },
+        { "question": "Platzhalter Frage 3?", "answer": "Platzhalter Antworttext drei." },
+        { "question": "Platzhalter Frage 4?", "answer": "Platzhalter Antworttext vier." },
+        { "question": "Platzhalter Frage 5?", "answer": "Platzhalter Antworttext fünf." }
       ]
     },
     "testimonials": {
-      "heading": "Was Betreiber sagen",
-      "subtitle": "Ergebnisse aus dem laufenden Betrieb.",
-      "testimonials": []
+      "heading": "Platzhalter Testimonials-Überschrift",
+      "subtitle": "Platzhalter Testimonials-Untertitel.",
+      "testimonials": [
+        {
+          "quote": "Platzhalter-Zitat eines Kunden zur Erfahrung in ein bis zwei Sätzen.",
+          "name": "Platzhalter Name",
+          "role": "Platzhalter Rolle, Firma",
+          "metric": "Platzhalter Kennzahl"
+        },
+        {
+          "quote": "Zweites Platzhalter-Zitat, damit die Karten im Raster sichtbar sind.",
+          "name": "Platzhalter Name 2",
+          "role": "Platzhalter Rolle, Organisation"
+        },
+        {
+          "quote": "Drittes Platzhalter-Zitat für die Testimonials-Zeile.",
+          "name": "Platzhalter Name 3",
+          "role": "Platzhalter Rolle, Team",
+          "metric": "00 % Platzhalter"
+        }
+      ]
     },
     "finalCta": {
-      "heading": "Tourenplanung, die Ihren Tag nicht blockiert",
-      "subtitle": "€10 pro Fahrer pro Monat. Monatlich kündbar. Heute starten.",
-      "ctaLabel": "Jetzt loslegen"
+      "heading": "Platzhalter Abschluss-CTA-Überschrift",
+      "subtitle": "Platzhalter Abschluss-CTA-Untertitel.",
+      "ctaLabel": "Platzhalter CTA"
     }
   }
 }

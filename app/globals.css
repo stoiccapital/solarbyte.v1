@@ -25,12 +25,38 @@
   --link-hover: rgb(18 24 38); /* Primary text color for link hover */
   /* Card hover tokens */
   --card-hover-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); /* Subtle shadow on hover */
+  /* Accent color tokens */
+  --accent: rgb(59 130 246); /* Blue-500 — primary accent */
+  --accent-hover: rgb(37 99 235); /* Blue-600 — hover state */
+  --accent-active: rgb(29 78 216); /* Blue-700 — active state */
+  --accent-text: rgb(255 255 255); /* Text on accent background */
+  --accent-subtle: rgb(239 246 255); /* Blue-50 — subtle accent background */
+  --accent-subtle-text: rgb(29 78 216); /* Blue-700 — text on subtle accent bg */
+  /* Typography tokens */
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-hero: 3.5rem;
+  --font-normal: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+  --leading-tight: 1.2;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.7;
 }
 
 /* Dark theme - html.dark has higher specificity and overrides :root */
 html.dark {
   --bg-default: rgb(2 6 23); /* slate-950 */
-  --bg-neutral: rgb(2 6 23); /* slate-950 */
+  --bg-neutral: rgb(8 15 35); /* Distinct from bg-default for section separation in dark mode */
   --bg-neutral-hover: rgb(15 23 42); /* Hover state for neutral backgrounds (slightly lighter) */
   --bg-neutral-active: rgb(30 41 59); /* Active state for neutral backgrounds (stronger than hover) */
   --text-primary: rgb(248 250 252); /* slate-50 */
@@ -52,6 +78,13 @@ html.dark {
   --link-hover: rgb(248 250 252); /* Primary text color for link hover */
   /* Card hover tokens */
   --card-hover-shadow: 0 4px 6px -1px rgba(255, 255, 255, 0.1), 0 2px 4px -1px rgba(255, 255, 255, 0.06); /* Subtle shadow on hover */
+  /* Accent color tokens */
+  --accent: rgb(59 130 246); /* Blue-500 — primary accent */
+  --accent-hover: rgb(37 99 235); /* Blue-600 — hover state */
+  --accent-active: rgb(29 78 216); /* Blue-700 — active state */
+  --accent-text: rgb(255 255 255); /* Text on accent background */
+  --accent-subtle: rgb(23 37 84); /* Dark accent background */
+  --accent-subtle-text: rgb(147 197 253); /* Blue-300 — readable on dark */
 }
 
 html {
@@ -175,5 +208,33 @@ body {
   .nav-surface {
     background-color: var(--bg-default) !important;
     border-color: var(--border-subtle) !important;
+  }
+
+  .bg-accent {
+    background-color: var(--accent);
+  }
+
+  .text-accent {
+    color: var(--accent);
+  }
+
+  .hover\:bg-accent-hover:hover {
+    background-color: var(--accent-hover);
+  }
+
+  .active\:bg-accent-active:active {
+    background-color: var(--accent-active);
+  }
+
+  .bg-accent-subtle {
+    background-color: var(--accent-subtle);
+  }
+
+  .text-accent-subtle-text {
+    color: var(--accent-subtle-text);
+  }
+
+  .border-accent {
+    border-color: var(--accent);
   }
 }

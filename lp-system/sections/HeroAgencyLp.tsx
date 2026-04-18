@@ -2,7 +2,7 @@ import React from 'react';
 import type { SectionHeroCopy } from '../config/types';
 import { CTAButton } from '../components/ui/CTAButton';
 import { CTAGroup } from '../components/ui/CTAGroup';
-import { HeroDashboardMock } from '../components/ui/mocks/HeroDashboardMock';
+import { MediaPlaceholder } from '../components/ui/MediaPlaceholder';
 import { SplitGrid } from '../components/layouts/SplitGrid';
 import { CenteredLayout } from '../components/layouts/CenteredLayout';
 import { spacing, typography, maxTextWidth, globalBackground, ColorTheme } from '../config/design-system';
@@ -19,11 +19,9 @@ export type HeroAgencyLpProps = {
  * Alignment: Text column LEFT aligned
  * Section spacing: Top section.y.2xl, Bottom section.y.2xl
  * Internal spacing: H1 → subtitle block.y.md, Subtitle → CTAGroup block.y.md
- * Visual: Premium landing page preview mock on the right
+ * Visual: Media placeholder on the right until a real preview is wired
  */
 export function HeroAgencyLp({ copy, theme, locale = 'de' }: HeroAgencyLpProps) {
-  const isDark = theme === 'dark';
-
   return (
     <section id="hero" data-section-id="hero" className={`${spacing.section.y['2xl']} ${globalBackground.neutral.darkest}`}>
       <CenteredLayout>
@@ -53,7 +51,7 @@ export function HeroAgencyLp({ copy, theme, locale = 'de' }: HeroAgencyLpProps) 
           </div>
           <div className="flex h-full items-stretch justify-center lg:justify-end">
             <div className="h-full w-full">
-              <HeroDashboardMock dark={isDark} />
+              <MediaPlaceholder />
             </div>
           </div>
         </SplitGrid>

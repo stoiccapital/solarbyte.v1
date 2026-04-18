@@ -63,11 +63,13 @@ export function PricingCard({
         {body}
       </p>
       
-      <ul className={`flex flex-col ${spacing.block.y.md} grow text-text-secondary`}>
+      <ul
+        className={`mb-8 flex flex-col gap-y-2 text-text-secondary ${typography.body}`}
+      >
         {features.map((feature, index) => (
-          <li key={index} className={`flex items-start ${index > 0 ? spacing.element.y.xs : ''}`}>
-            <span className="mr-2">✓</span>
-            <span className={typography.body}>{feature}</span>
+          <li key={index} className="flex items-start">
+            <span className="mr-2 shrink-0">✓</span>
+            <span>{feature}</span>
           </li>
         ))}
       </ul>
