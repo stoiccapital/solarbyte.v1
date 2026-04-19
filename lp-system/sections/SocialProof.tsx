@@ -14,7 +14,7 @@ export type SocialProofProps = {
  * Layout: CenteredLayout
  * Alignment: Heading + subtitle CENTER, Logos centered via LogoGrid
  * Section spacing: Top section.y.xl, Bottom section.y.xl
- * Internal: H2 → subtitle block.y.md, Subtitle → LogoGrid block.y.lg
+ * Internal: label → LogoGrid block.y.lg (2×2 mobile, single row of 4 on md+)
  */
 export function SocialProof({ copy, theme }: SocialProofProps) {
   const logos =

@@ -1,5 +1,5 @@
 import React from 'react';
-import { spacing, colors, components, ColorTheme } from '../../config/design-system';
+import { spacing, components, ColorTheme } from '../../config/design-system';
 
 export type LogoCellProps = {
   src?: string;
@@ -12,22 +12,17 @@ export type LogoCellProps = {
 /**
  * LogoCell Component
  * Single logo cell with normalized styling
- * Owns: Internal padding, logo height, border styling
+ * Owns: Internal padding, logo height
  * Does NOT own: Section-level spacing
  */
 export function LogoCell({ src, alt, theme, className = '', wrapperClassName = '' }: LogoCellProps) {
-  const themeColors = colors[theme];
   const isDark = theme === 'dark';
-  
-  const borderClass = isDark ? colors.dark.divider.subtle : themeColors.divider.subtle;
   const opacityClass = isDark ? 'opacity-70 hover:opacity-100' : 'opacity-80 hover:opacity-100';
 
   return (
     <div
       className={`
         ${spacing.logo.pad.md}
-        ${borderClass}
-        border
         w-full
         h-12
         md:h-14

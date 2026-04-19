@@ -21,7 +21,6 @@ export function Problem({ copy, theme }: ProblemProps) {
   const problemCards = copy.items.map((item, index) => (
     <FeatureCard
       key={index}
-      icon={<div className={`${typography.textXs}`}>⚡</div>}
       title={item.title}
       body={item.body}
       theme={theme}

@@ -67,8 +67,6 @@ export function ValueProps({ copy, theme }: ValuePropsProps) {
           <GermanyIcon />
         </Icon>
       );
-    } else {
-      icon = <div className={`${typography.textXs}`}>⚡</div>;
     }
     
     return (

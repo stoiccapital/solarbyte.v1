@@ -181,12 +181,10 @@
     "socialProof": {
       "label": "200+ systems installed in the Munich area since we were founded.",
       "logos": [
-        { "alt": "SMA Solar" },
-        { "alt": "Fronius" },
-        { "alt": "LG Solar" },
-        { "alt": "Victron Energy" },
-        { "alt": "Tesla Powerwall" },
-        { "alt": "Wallbox" }
+        { "src": "/images/integrations/sick.png", "alt": "SICK logo" },
+        { "src": "/images/integrations/fuwa.png", "alt": "FUWA logo" },
+        { "src": "/images/integrations/enphase.png", "alt": "Enphase Energy logo" },
+        { "src": "/images/integrations/grunauer.png", "alt": "Grünauer — We make energy logo" }
       ]
     },
     "problem": {
@@ -284,15 +282,13 @@
       ]
     },
     "integrations": {
-      "heading": "Manufacturers ZolarByte works with",
-      "subtitle": "ZolarByte sources components exclusively from certified brand manufacturers with warranty coverage.",
+      "heading": "Partners ZolarByte Works With",
+      "subtitle": "ZolarByte works exclusively with certified partners and branded products with manufacturer warranty.",
       "integrations": [
-        { "name": "SMA Solar" },
-        { "name": "Fronius" },
-        { "name": "LG Solar" },
-        { "name": "Victron Energy" },
-        { "name": "Tesla Powerwall" },
-        { "name": "Wallbox" }
+        { "name": "SICK", "src": "/images/integrations/sick.png", "alt": "SICK logo" },
+        { "name": "FUWA", "src": "/images/integrations/fuwa.png", "alt": "FUWA logo" },
+        { "name": "Enphase", "src": "/images/integrations/enphase.png", "alt": "Enphase Energy logo" },
+        { "name": "Grünauer", "src": "/images/integrations/grunauer.png", "alt": "Grünauer — We make energy logo" }
       ]
     },
     "security": {

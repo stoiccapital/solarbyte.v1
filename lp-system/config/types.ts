@@ -98,6 +98,10 @@ export type SectionIntegrationsCopy = {
   subtitle: string;
   integrations: {
     name: string;
+    /** Public URL for partner logo image (e.g. /images/integrations/foo.png). */
+    src?: string;
+    /** Alt text for the logo image; falls back to `name` when omitted. */
+    alt?: string;
   }[];
 };
 
