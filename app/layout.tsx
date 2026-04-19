@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import de from "../lp-system/locales/de.json";
 import { DEFAULT_THEME } from "../lp-system/config/preferences";
 
 export const metadata: Metadata = {
-  title: "Placeholder title",
-  description: "Placeholder site description.",
+  title: de.meta.title,
+  description: de.meta.description,
 };
 
 export default function RootLayout({
@@ -20,7 +21,7 @@ export default function RootLayout({
   const htmlClassName = theme === 'dark' ? 'dark' : '';
 
   return (
-    <html lang="en" className={htmlClassName} data-theme={theme}>
+    <html lang="de" className={htmlClassName} data-theme={theme}>
       <body className="bg-bg-default text-text-primary">
         {children}
       </body>

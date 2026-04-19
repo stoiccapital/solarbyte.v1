@@ -138,7 +138,14 @@ export type LegalPagesCopy = {
   nutzungsbedingungen: LegalDocumentCopy;
 };
 
+/** Document title and meta description for the landing route (optional per LP). */
+export type PageMetaCopy = {
+  title: string;
+  description: string;
+};
+
 export type PageCopyConfig = {
+  meta?: PageMetaCopy;
   hero: SectionHeroCopy;
   socialProof: SectionSocialProofCopy;
   problem?: SectionProblemCopy;

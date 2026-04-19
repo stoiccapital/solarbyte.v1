@@ -1,4 +1,8 @@
 {
+  "meta": {
+    "title": "ZolarByte – Solar Installation & Electrical Services Munich",
+    "description": "PV systems, wallboxes and electrical inspections in the Munich region. Fixed-price quote within 48 hours. Certified master electrician."
+  },
   "fahrly-route": {
     "hero": {
       "eyebrow": "Placeholder eyebrow",
@@ -163,6 +167,10 @@
     }
   },
   "zolarbyte": {
+    "meta": {
+      "title": "ZolarByte – Solar Installation & Electrical Services Munich",
+      "description": "PV systems, wallboxes and electrical inspections in the Munich region. Fixed-price quote within 48 hours. Certified master electrician."
+    },
     "hero": {
       "eyebrow": "Certified Master Electrician in Karlsfeld",
       "title": "Solar installed. Your electricity bill drops.",

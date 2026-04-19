@@ -1,4 +1,8 @@
 {
+  "meta": {
+    "title": "ZolarByte – Solaranlage & Elektroinstallation München",
+    "description": "PV-Anlagen, Wallboxen und E-Checks in der Region München. Festpreisangebot in 48 Stunden. Zertifizierter Meisterbetrieb."
+  },
   "fahrly-route": {
     "hero": {
       "eyebrow": "Platzhalter Eyebrow",
@@ -163,6 +167,10 @@
     }
   },
   "zolarbyte": {
+    "meta": {
+      "title": "ZolarByte – Solaranlage & Elektroinstallation München",
+      "description": "PV-Anlagen, Wallboxen und E-Checks in der Region München. Festpreisangebot in 48 Stunden. Zertifizierter Meisterbetrieb."
+    },
     "hero": {
       "eyebrow": "Elektrotechnik Meisterbetrieb in Karlsfeld",
       "title": "Solaranlage installiert. Strom selbst produziert.",
