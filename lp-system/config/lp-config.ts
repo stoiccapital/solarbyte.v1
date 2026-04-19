@@ -8,6 +8,9 @@ export type LandingPageConfig = {
 export const DEFAULT_LOCALE = 'en';
 export const DEFAULT_LP_ID = 'fahrly-route';
 
+/** German locale landing page (ZolarByte Karlsfeld). */
+export const ZOLARBYTE_LP_ID = 'zolarbyte';
+
 export const landingPages: LandingPageConfig[] = [
   { id: 'agency-lp', vertical: 'agency', slug: 'landing-pages', theme: 'light' },
   { id: 'fahrly-route', vertical: 'saas', slug: 'fleet', theme: 'dark' },

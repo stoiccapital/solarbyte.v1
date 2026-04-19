@@ -86,8 +86,8 @@ export function Navbar({ theme, labels, locale }: NavbarProps) {
       <div className={`${layout.container.maxWidth} ${layout.container.px} mx-auto`}>
         <div className={`flex items-center justify-between ${navbar.height}`}>
           {/* Left: Logo */}
-          <div 
-            className="text-xl font-bold text-text-primary cursor-pointer hover:text-link-hover transition-colors"
+          <div
+            className="flex cursor-pointer items-center transition-opacity hover:opacity-90"
             onClick={handleLogoClick}
             role="button"
             tabIndex={0}
@@ -99,7 +99,14 @@ export function Navbar({ theme, labels, locale }: NavbarProps) {
               }
             }}
           >
-            {labels.brand}
+            <img
+              src="/images/zolarbyte-logo.png"
+              alt={labels.brand}
+              width={220}
+              height={48}
+              className="h-9 w-auto max-h-10 max-w-[min(220px,55vw)] object-contain object-left md:h-10"
+              decoding="async"
+            />
           </div>
           
           {/* Middle: Navigation Links (Desktop Only) */}

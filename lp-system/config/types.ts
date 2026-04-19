@@ -65,6 +65,8 @@ export type SectionFinalCtaCopy = {
 export type SectionTestimonialsCopy = {
   heading: string;
   subtitle: string;
+  /** Optional Google reviews line (shown below testimonial cards). */
+  googleRating?: string;
   testimonials: {
     quote: string;
     name: string;

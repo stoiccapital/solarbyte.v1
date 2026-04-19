@@ -84,14 +84,14 @@ export type ShellMessages = {
 const shellMessages: Record<'en' | 'de', ShellMessages> = {
   en: {
     navbar: {
-      brand: 'Brand placeholder',
+      brand: 'ZolarByte',
       links: {
         features: 'Nav placeholder 1',
-        pricing: 'Nav placeholder 2',
-        useCases: 'Nav placeholder 3',
-        faq: 'Nav placeholder 4',
+        pricing: 'Services',
+        useCases: 'Packages',
+        faq: 'References',
       },
-      cta: 'CTA placeholder',
+      cta: 'Request a quote',
       ariaLabels: {
         goToHomepage: 'Go to homepage (placeholder)',
         switchToEnglish: 'Switch to English (placeholder)',
@@ -111,14 +111,14 @@ const shellMessages: Record<'en' | 'de', ShellMessages> = {
   },
   de: {
     navbar: {
-      brand: 'Marken-Platzhalter',
+      brand: 'ZolarByte',
       links: {
         features: 'Nav Platzhalter 1',
-        pricing: 'Nav Platzhalter 2',
-        useCases: 'Nav Platzhalter 3',
-        faq: 'Nav Platzhalter 4',
+        pricing: 'Leistungen',
+        useCases: 'Leistungspakete',
+        faq: 'Referenzen',
       },
-      cta: 'CTA Platzhalter',
+      cta: 'Jetzt anfragen',
       ariaLabels: {
         goToHomepage: 'Zur Startseite (Platzhalter)',
         switchToEnglish: 'Zu Englisch wechseln (Platzhalter)',

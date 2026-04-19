@@ -2,7 +2,6 @@ import React from 'react';
 import type { SectionHeroCopy } from '../config/types';
 import { CTAButton } from '../components/ui/CTAButton';
 import { CTAGroup } from '../components/ui/CTAGroup';
-import { MediaPlaceholder } from '../components/ui/MediaPlaceholder';
 import { CenteredLayout } from '../components/layouts/CenteredLayout';
 import { SplitGrid } from '../components/layouts/SplitGrid';
 import { spacing, typography, maxTextWidth, globalBackground, ColorTheme, components } from '../config/design-system';
@@ -46,9 +45,13 @@ export function Hero({ copy, theme, locale = 'de' }: HeroProps) {
               </CTAGroup>
             </div>
           </div>
-          <div className="flex h-full items-stretch justify-center lg:justify-end">
-            <div className="h-full w-full">
-              <MediaPlaceholder />
+          <div className="flex h-full min-h-0 w-full items-stretch justify-center lg:justify-end">
+            <div className="relative h-full w-full min-h-[280px] max-w-xl overflow-hidden rounded-xl lg:min-h-[400px] lg:max-w-2xl">
+              <img
+                src="/images/hero-installation.jpg"
+                alt="ZolarByte PV-Anlage Installation München"
+                className="absolute inset-0 h-full w-full rounded-xl object-cover"
+              />
             </div>
           </div>
         </SplitGrid>

@@ -1,9 +1,9 @@
 import { loadPageCopy } from '../../lp-system/locales';
 import { LandingPageTemplate } from '../../lp-system/templates/LandingPage';
 import { DEFAULT_THEME, LOCALES } from '../../lp-system/config/preferences';
-import { DEFAULT_LP_ID } from '../../lp-system/config/lp-config';
+import { ZOLARBYTE_LP_ID } from '../../lp-system/config/lp-config';
 
-const FIXED_LP_ID = DEFAULT_LP_ID;
+const LP_ID = ZOLARBYTE_LP_ID;
 
 export function generateStaticParams() {
   return LOCALES.map((locale) => ({
@@ -17,10 +17,10 @@ type Props = {
 
 export default async function LocalePage({ params }: Props) {
   const { locale } = await params;
-  const copy = loadPageCopy(locale, FIXED_LP_ID);
-  
+  const copy = loadPageCopy(locale, LP_ID);
+
   if (!copy) {
-    throw new Error(`Copy not found for LP ID: ${FIXED_LP_ID} and locale: ${locale}`);
+    throw new Error(`Copy not found for LP ID: ${LP_ID} and locale: ${locale}`);
   }
 
   // For static export, use default theme (theme switching will be handled client-side)
@@ -31,7 +31,7 @@ export default async function LocalePage({ params }: Props) {
       theme={theme} 
       copy={copy} 
       locale={locale}
-      lpId={FIXED_LP_ID}
+      lpId={LP_ID}
     />
   );
 }

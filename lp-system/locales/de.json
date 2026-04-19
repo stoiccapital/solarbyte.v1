@@ -161,5 +161,254 @@
       "subtitle": "Platzhalter Abschluss-CTA-Untertitel.",
       "ctaLabel": "Platzhalter CTA"
     }
+  },
+  "zolarbyte": {
+    "hero": {
+      "eyebrow": "Elektrotechnik Meisterbetrieb in Karlsfeld",
+      "title": "Solaranlage installiert. Strom selbst produziert.",
+      "subtitle": "ZolarByte plant, installiert und wartet PV-Anlagen, E-Ladestationen und Elektroinstallationen in der Region München. Festpreisangebot innerhalb von 48 Stunden.",
+      "primaryCtaLabel": "Jetzt anfragen",
+      "secondaryCtaLabel": "Mehr erfahren"
+    },
+    "socialProof": {
+      "label": "Bereits 200+ installierte Anlagen in der Region München seit Gründung.",
+      "logos": [
+        { "alt": "SMA Solar" },
+        { "alt": "Fronius" },
+        { "alt": "LG Solar" },
+        { "alt": "Victron Energy" },
+        { "alt": "Tesla Powerwall" },
+        { "alt": "Wallbox" }
+      ]
+    },
+    "problem": {
+      "heading": "Was Hauseigentümer aufhält",
+      "subtitle": "Die meisten Eigentümer wollen eine Solaranlage — und warten trotzdem jahrelang.",
+      "items": [
+        {
+          "title": "Kein Angebot, das stimmt",
+          "body": "Angebote kommen spät, sind unvollständig oder passen nicht zum Dach."
+        },
+        {
+          "title": "Handwerker nicht erreichbar",
+          "body": "Rückruf kommt nicht. Installation verzögert sich um Monate."
+        },
+        {
+          "title": "Förderung bleibt liegen",
+          "body": "Ohne fachgerechte Dokumentation verfällt die Einspeisevergütung oder wird abgelehnt."
+        }
+      ]
+    },
+    "valueProps": {
+      "heading": "Für Eigentümer in Bayern",
+      "subtitle": "ZolarByte übernimmt die gesamte Prozesskette — von der Planung bis zur Abnahme.",
+      "items": [
+        {
+          "title": "Festpreis vorab",
+          "body": "Sie erhalten ein vollständiges Angebot mit Materialkosten und Montagezeit vor der Beauftragung."
+        },
+        {
+          "title": "Zertifizierte Meisterqualität",
+          "body": "Alle Installationen werden von einem eingetragenen Elektrotechnik-Meisterbetrieb ausgeführt."
+        },
+        {
+          "title": "Vollständige Dokumentation",
+          "body": "Jede Anlage wird normgerecht nach VDE dokumentiert — für Förderantrag und Netzbetreiber."
+        }
+      ]
+    },
+    "features": {
+      "heading": "Leistungen im Überblick",
+      "subtitle": "ZolarByte führt alle Arbeiten selbst aus — kein Subunternehmer, keine Verzögerung.",
+      "items": [
+        {
+          "title": "PV-Anlage & Speicher",
+          "body": "Planung, Montage und Inbetriebnahme von Photovoltaikanlagen mit optionalem Batteriespeicher."
+        },
+        {
+          "title": "E-Check nach DGUV",
+          "body": "Prüfung jeder Elektroinstallation nach aktuellen VDE-Richtlinien mit normgerechter Dokumentation."
+        },
+        {
+          "title": "E-Mobilität & Wallbox",
+          "body": "Installation und Konfiguration von Ladestationen für Elektrofahrzeuge — förderungsfähig nach BAFA."
+        }
+      ]
+    },
+    "deepDive": {
+      "heading": "So läuft ein Auftrag ab",
+      "subtitle": "Von der Anfrage bis zur Inbetriebnahme dauert ein Standardprojekt vier bis sechs Wochen.",
+      "steps": [
+        {
+          "title": "Anfrage",
+          "body": "Formular ausfüllen oder anrufen. Wir melden uns innerhalb eines Werktages."
+        },
+        {
+          "title": "Vor-Ort-Termin",
+          "body": "Kostenlose Besichtigung. Dachanalyse, Systemauslegung, Festpreisangebot innerhalb von 48 Stunden."
+        },
+        {
+          "title": "Montage",
+          "body": "Unser Team führt die Installation in 1–3 Tagen durch. Kein Subunternehmer."
+        },
+        {
+          "title": "Inbetriebnahme",
+          "body": "Übergabe mit VDE-Dokumentation, Anmeldung beim Netzbetreiber, Einweisung."
+        }
+      ]
+    },
+    "useCases": {
+      "heading": "Wer ZolarByte beauftragt",
+      "subtitle": "Privatpersonen, Vermieter und Gewerbebetriebe mit Immobilien in der Region München.",
+      "items": [
+        {
+          "title": "Hauseigentümer",
+          "body": "Sie wollen Strom selbst produzieren und die Energiekosten dauerhaft senken."
+        },
+        {
+          "title": "Vermieter und WEG",
+          "body": "Sie wollen Mieterstrom einführen oder den Wert der Immobilie durch eine PV-Anlage steigern."
+        },
+        {
+          "title": "Gewerbebetriebe",
+          "body": "Sie benötigen E-Check, Neuinstallation oder Wartung einer bestehenden Elektroanlage."
+        }
+      ]
+    },
+    "integrations": {
+      "heading": "Hersteller, mit denen ZolarByte arbeitet",
+      "subtitle": "ZolarByte bezieht Komponenten ausschließlich von zertifizierten Markenhersteller mit Garantie.",
+      "integrations": [
+        { "name": "SMA Solar" },
+        { "name": "Fronius" },
+        { "name": "LG Solar" },
+        { "name": "Victron Energy" },
+        { "name": "Tesla Powerwall" },
+        { "name": "Wallbox" }
+      ]
+    },
+    "security": {
+      "heading": "Zertifizierungen und Qualitätsstandards",
+      "subtitle": "Alle Arbeiten werden nach aktuellen Normen ausgeführt und vollständig dokumentiert.",
+      "items": []
+    },
+    "metrics": {
+      "heading": "ZolarByte in Zahlen",
+      "subtitle": "Referenzwerte aus abgeschlossenen Projekten in der Region München.",
+      "metrics": [
+        {
+          "value": "200+",
+          "label": "Installierte Anlagen",
+          "description": "PV-Anlagen, Wallboxen und Elektroinstallationen seit Gründung"
+        },
+        {
+          "value": "48h",
+          "label": "Angebotsfrist",
+          "description": "Festpreisangebot nach Vor-Ort-Besichtigung innerhalb von 48 Stunden"
+        },
+        {
+          "value": "Ø 5 Wo.",
+          "label": "Projektlaufzeit",
+          "description": "Von der Anfrage bis zur Inbetriebnahme — Standardprojekt in vier bis sechs Wochen"
+        }
+      ]
+    },
+    "testimonials": {
+      "heading": "Was Kunden sagen",
+      "subtitle": "Referenzen aus abgeschlossenen Projekten in der Region München.",
+      "googleRating": "4,7 von 5 Sternen auf Google · 13 Bewertungen",
+      "testimonials": [
+        {
+          "quote": "Sehr zuverlässig, pünktlich und ein hohes Fachwissen. Wir als Auftraggeber sind höchst zufrieden und freuen uns über die weitere Zusammenarbeit mit ZolarByte.",
+          "name": "Lukas Stiefenhofer",
+          "role": "Auftraggeber"
+        },
+        {
+          "quote": "Pünktlich, sehr freundlich, sehr saubere und rücksichtsvolle Arbeit. Danke und gerne wieder — top 100 %.",
+          "name": "Stefan Perschl",
+          "role": "Privatkunde"
+        },
+        {
+          "quote": "Sehr kompetent! Geht auf den Kunden ein und ist sehr freundlich! Sehr ordentliche und saubere Arbeit! Sehr empfehlenswert!",
+          "name": "Maria Daniil",
+          "role": "Privatkunde"
+        }
+      ]
+    },
+    "pricing": {
+      "heading": "Preise und Leistungspakete",
+      "subtitle": "Festpreise auf Anfrage — individuell kalkuliert nach Dachgröße, System und Installationsaufwand.",
+      "plans": [
+        {
+          "name": "E-Check",
+          "price": "ab 149 €",
+          "description": "Prüfung einer bestehenden Elektroinstallation nach DGUV.",
+          "features": [
+            "Sichtprüfung aller Betriebsmittel",
+            "Messung nach VDE 0701/0702",
+            "Normgerechtes Prüfprotokoll",
+            "Dokumentation für Versicherung und Behörden"
+          ],
+          "ctaLabel": "Jetzt anfragen"
+        },
+        {
+          "name": "Photovoltaik Basis",
+          "price": "ab 4.900 €",
+          "description": "PV-Anlage bis 10 kWp inkl. Montage, Inbetriebnahme und Anmeldung.",
+          "features": [
+            "Vor-Ort-Planung und Systemauslegung",
+            "Montage auf Schrägdach oder Flachdach",
+            "Wechselrichter nach Wahl",
+            "Anmeldung beim Netzbetreiber",
+            "VDE-Dokumentation und Übergabe"
+          ],
+          "ctaLabel": "Jetzt anfragen"
+        },
+        {
+          "name": "PV + Speicher + Wallbox",
+          "price": "ab 12.900 €",
+          "description": "Komplettpaket: PV-Anlage mit Batteriespeicher und E-Ladestation.",
+          "features": [
+            "Alles aus Photovoltaik Basis",
+            "Batteriespeicher nach Kapazitätsbedarf",
+            "Wallbox-Installation BAFA-förderungsfähig",
+            "Systemintegration und Konfiguration",
+            "Schulung und Inbetriebnahme-Protokoll"
+          ],
+          "ctaLabel": "Jetzt anfragen"
+        }
+      ]
+    },
+    "faq": {
+      "heading": "Häufige Fragen",
+      "subtitle": "Antworten auf die Fragen, die vor einer Beauftragung am häufigsten gestellt werden.",
+      "items": [
+        {
+          "question": "Wie lange dauert es von der Anfrage bis zur fertigen Anlage?",
+          "answer": "Ein Standardprojekt dauert vier bis sechs Wochen. Nach der Vor-Ort-Besichtigung erhalten Sie das Angebot innerhalb von 48 Stunden. Die Montage selbst dauert bei einer Wohnhausanlage ein bis drei Tage."
+        },
+        {
+          "question": "Welche Förderung bekomme ich für eine PV-Anlage?",
+          "answer": "Die Einspeisevergütung wird über den Netzbetreiber abgerechnet. Für Wallboxen gilt die BAFA-Förderung. ZolarByte liefert alle erforderlichen Unterlagen für die Anmeldung."
+        },
+        {
+          "question": "Arbeitet ZolarByte mit Subunternehmern?",
+          "answer": "Nein. Alle Installationen werden vom ZolarByte-Team ausgeführt. Das stellt gleichbleibende Qualität und direkte Ansprechpartner sicher."
+        },
+        {
+          "question": "Ist mein Dach geeignet?",
+          "answer": "Das wird beim Vor-Ort-Termin geprüft. Ausrichtung, Neigung, Verschattung und Statik werden vor dem Angebot bewertet. Bei ungeeignetem Dach erhalten Sie eine ehrliche Einschätzung."
+        },
+        {
+          "question": "Was kostet ein E-Check?",
+          "answer": "Der Preis hängt vom Umfang der zu prüfenden Installation ab. Kontaktieren Sie ZolarByte für ein Festpreisangebot nach Angabe der Objektgröße."
+        }
+      ]
+    },
+    "finalCta": {
+      "heading": "Festpreisangebot in 48 Stunden — kostenlos und unverbindlich",
+      "subtitle": "ZolarByte meldet sich innerhalb eines Werktages für einen Vor-Ort-Termin.",
+      "ctaLabel": "Jetzt anfragen"
+    }
   }
 }

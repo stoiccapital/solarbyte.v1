@@ -5,6 +5,12 @@ import { SingleColumn } from '../components/layouts/SingleColumn';
 import { MediaPlaceholder } from '../components/ui/MediaPlaceholder';
 import { spacing, typography, maxTextWidth, globalBackground, ColorTheme } from '../config/design-system';
 
+const FEATURE_MEDIA: { src: string; alt: string }[] = [
+  { src: '/images/pv-anlage.jpg', alt: 'PV-Anlage Installation München' },
+  { src: '/images/e-check.jpg', alt: 'E-Check Elektroinstallation' },
+  { src: '/images/wallbox.jpg', alt: 'Wallbox E-Mobilität Installation' },
+];
+
 export type FeaturesProps = {
   copy: SectionFeaturesCopy;
   theme: ColorTheme;
@@ -47,10 +53,19 @@ export function Features({ copy, ..._rest }: FeaturesProps) {
                   {item.body}
                 </p>
               </div>
-              <div className="flex h-full items-stretch justify-center lg:justify-end">
-                <div className="h-full w-full">
+              <div className="flex h-full min-h-0 w-full items-center justify-center lg:justify-end">
+                {FEATURE_MEDIA[index] ? (
+                  <div className="relative aspect-16/10 w-full max-w-xl overflow-hidden rounded-xl border border-border-subtle lg:max-w-2xl">
+                    <img
+                      src={FEATURE_MEDIA[index].src}
+                      alt={FEATURE_MEDIA[index].alt}
+                      className="absolute inset-0 h-full w-full rounded-xl object-cover"
+                      loading="lazy"
+                    />
+                  </div>
+                ) : (
                   <MediaPlaceholder />
-                </div>
+                )}
               </div>
             </SplitGrid>
           </div>

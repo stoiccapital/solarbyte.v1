@@ -15,12 +15,12 @@
   --border-strong: rgb(175 190 210); /* Stronger borders for hover states */
   --ring-color: rgb(59 130 246); /* Blue-500 for visible focus rings on light background */
   --ring-offset: rgb(2 6 23); /* Dark offset for ring contrast */
-  /* CTA button tokens - primary button: black background + white text in light mode */
-  --cta-bg: rgb(12 12 12); /* Near-black background for primary CTAs */
-  --cta-text: rgb(255 255 255); /* White text on CTA background */
-  --cta-hover: rgb(60 60 60); /* Lighter on hover (increased delta for better visibility) */
-  --cta-active: rgb(5 5 5); /* Darker on active (visible delta) */
-  --cta-shadow-hover: 0 4px 12px -2px rgba(0, 0, 0, 0.25), 0 2px 4px -1px rgba(0, 0, 0, 0.15); /* Subtle lift shadow on hover */
+  /* CTA button tokens - primary: #B52C95 */
+  --cta-bg: rgb(181 44 149); /* #B52C95 */
+  --cta-text: rgb(255 255 255);
+  --cta-hover: rgb(148 36 122);
+  --cta-active: rgb(122 30 100);
+  --cta-shadow-hover: 0 4px 12px -2px rgba(181, 44, 149, 0.38), 0 2px 4px -1px rgba(122, 30, 100, 0.22);
   /* Link hover tokens */
   --link-hover: rgb(18 24 38); /* Primary text color for link hover */
   /* Card hover tokens */
@@ -68,12 +68,12 @@ html.dark {
   --border-strong: rgba(255, 255, 255, 0.2); /* Stronger borders for hover states in dark mode */
   --ring-color: rgba(255, 255, 255, 0.5); /* white/50 for focus rings */
   --ring-offset: rgb(248 250 252); /* slate-50 for ring offset in dark mode */
-  /* CTA button tokens - primary button: white background + black text in dark mode */
-  --cta-bg: rgb(255 255 255); /* White background for primary CTAs */
-  --cta-text: rgb(2 6 23); /* Near-black text on white background */
-  --cta-hover: rgb(230 230 230); /* Darker on hover (increased delta for better visibility) */
-  --cta-active: rgb(220 220 220); /* More darker on active (visible delta) */
-  --cta-shadow-hover: 0 4px 12px -2px rgba(0, 0, 0, 0.15), 0 2px 4px -1px rgba(0, 0, 0, 0.1); /* Subtle lift shadow on hover */
+  /* CTA button tokens - primary: #B52C95 on dark UI */
+  --cta-bg: rgb(181 44 149); /* #B52C95 */
+  --cta-text: rgb(255 255 255);
+  --cta-hover: rgb(200 62 166);
+  --cta-active: rgb(154 40 128);
+  --cta-shadow-hover: 0 4px 12px -2px rgba(181, 44, 149, 0.45), 0 2px 4px -1px rgba(154, 40, 128, 0.28);
   /* Link hover tokens */
   --link-hover: rgb(248 250 252); /* Primary text color for link hover */
   /* Card hover tokens */

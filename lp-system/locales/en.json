@@ -161,5 +161,254 @@
       "subtitle": "Placeholder final CTA subtitle.",
       "ctaLabel": "Placeholder CTA"
     }
+  },
+  "zolarbyte": {
+    "hero": {
+      "eyebrow": "Certified Master Electrician in Karlsfeld",
+      "title": "Solar installed. Your electricity bill drops.",
+      "subtitle": "ZolarByte plans, installs, and services PV systems, EV chargers, and electrical installations in the Munich area. Fixed-price quote within 48 hours.",
+      "primaryCtaLabel": "Request a quote",
+      "secondaryCtaLabel": "Learn more"
+    },
+    "socialProof": {
+      "label": "200+ systems installed in the Munich area since we were founded.",
+      "logos": [
+        { "alt": "SMA Solar" },
+        { "alt": "Fronius" },
+        { "alt": "LG Solar" },
+        { "alt": "Victron Energy" },
+        { "alt": "Tesla Powerwall" },
+        { "alt": "Wallbox" }
+      ]
+    },
+    "problem": {
+      "heading": "What stops homeowners",
+      "subtitle": "Most homeowners want solar — and wait years anyway.",
+      "items": [
+        {
+          "title": "No quote that works",
+          "body": "Quotes arrive late, are incomplete, or don't match what the roof actually needs."
+        },
+        {
+          "title": "Tradesmen unreachable",
+          "body": "No callback. Installation gets delayed by months."
+        },
+        {
+          "title": "Subsidies expire",
+          "body": "Without proper documentation, feed-in tariff applications get rejected or delayed."
+        }
+      ]
+    },
+    "valueProps": {
+      "heading": "Built for Bavaria",
+      "subtitle": "ZolarByte handles the full process — from planning through grid connection.",
+      "items": [
+        {
+          "title": "Fixed price upfront",
+          "body": "You receive a complete quote with material costs and installation time before you commit."
+        },
+        {
+          "title": "Certified master quality",
+          "body": "All installations are carried out by a registered master electrician firm."
+        },
+        {
+          "title": "Complete documentation",
+          "body": "Every system is documented to VDE standards — ready for your subsidy application and grid operator."
+        }
+      ]
+    },
+    "features": {
+      "heading": "Services at a glance",
+      "subtitle": "ZolarByte performs all work in-house — no subcontractors, no delays.",
+      "items": [
+        {
+          "title": "PV System & Storage",
+          "body": "Planning, installation, and commissioning of photovoltaic systems with optional battery storage."
+        },
+        {
+          "title": "Electrical Safety Check",
+          "body": "Inspection of any electrical installation to current VDE standards with normative documentation."
+        },
+        {
+          "title": "EV Charging & Wallbox",
+          "body": "Installation and configuration of EV charging stations — eligible for BAFA subsidy."
+        }
+      ]
+    },
+    "deepDive": {
+      "heading": "How a project works",
+      "subtitle": "From first contact to commissioned system takes four to six weeks on a standard project.",
+      "steps": [
+        {
+          "title": "Inquiry",
+          "body": "Fill out the form or call us. We respond within one business day."
+        },
+        {
+          "title": "On-site visit",
+          "body": "Free inspection. Roof analysis, system design, and fixed-price quote within 48 hours."
+        },
+        {
+          "title": "Installation",
+          "body": "Our team completes installation in 1–3 days. No subcontractors."
+        },
+        {
+          "title": "Commissioning",
+          "body": "Handover with VDE documentation, grid operator registration, and walkthrough."
+        }
+      ]
+    },
+    "useCases": {
+      "heading": "Who hires ZolarByte",
+      "subtitle": "Homeowners, landlords, and businesses with properties in the Munich area.",
+      "items": [
+        {
+          "title": "Homeowners",
+          "body": "You want to produce your own electricity and permanently reduce your energy costs."
+        },
+        {
+          "title": "Landlords and HOAs",
+          "body": "You want to introduce tenant electricity or increase property value with a PV installation."
+        },
+        {
+          "title": "Commercial properties",
+          "body": "You need an electrical safety check, new installation, or maintenance on an existing system."
+        }
+      ]
+    },
+    "integrations": {
+      "heading": "Manufacturers ZolarByte works with",
+      "subtitle": "ZolarByte sources components exclusively from certified brand manufacturers with warranty coverage.",
+      "integrations": [
+        { "name": "SMA Solar" },
+        { "name": "Fronius" },
+        { "name": "LG Solar" },
+        { "name": "Victron Energy" },
+        { "name": "Tesla Powerwall" },
+        { "name": "Wallbox" }
+      ]
+    },
+    "security": {
+      "heading": "Certifications and quality standards",
+      "subtitle": "All work is carried out to current standards and fully documented.",
+      "items": []
+    },
+    "metrics": {
+      "heading": "ZolarByte by the numbers",
+      "subtitle": "Reference values from completed projects in the Munich area.",
+      "metrics": [
+        {
+          "value": "200+",
+          "label": "Systems installed",
+          "description": "PV systems, wallboxes, and electrical installations since founding"
+        },
+        {
+          "value": "48h",
+          "label": "Quote turnaround",
+          "description": "Fixed-price quote delivered within 48 hours of site visit"
+        },
+        {
+          "value": "~5 wk.",
+          "label": "Project timeline",
+          "description": "From inquiry to commissioning — a typical project takes four to six weeks"
+        }
+      ]
+    },
+    "testimonials": {
+      "heading": "What customers say",
+      "subtitle": "References from completed projects in the Munich area.",
+      "googleRating": "4.7 out of 5 stars on Google · 13 reviews",
+      "testimonials": [
+        {
+          "quote": "Very reliable, punctual, and highly knowledgeable. As the client we are extremely satisfied and look forward to continuing to work with ZolarByte.",
+          "name": "Lukas Stiefenhofer",
+          "role": "Client"
+        },
+        {
+          "quote": "Punctual, very friendly, very clean and considerate work. Thank you — would hire again — top 100%.",
+          "name": "Stefan Perschl",
+          "role": "Homeowner"
+        },
+        {
+          "quote": "Very competent! Listens to the customer and is very friendly! Very neat and clean work! Highly recommended!",
+          "name": "Maria Daniil",
+          "role": "Homeowner"
+        }
+      ]
+    },
+    "pricing": {
+      "heading": "Pricing and packages",
+      "subtitle": "Fixed prices on request — calculated individually based on roof size, system, and installation scope.",
+      "plans": [
+        {
+          "name": "Electrical Safety Check",
+          "price": "from €149",
+          "description": "Inspection of an existing electrical installation per DGUV.",
+          "features": [
+            "Visual inspection of all equipment",
+            "Measurement to VDE 0701/0702",
+            "Normative test report",
+            "Documentation for insurers and authorities"
+          ],
+          "ctaLabel": "Request a quote"
+        },
+        {
+          "name": "Solar Basic",
+          "price": "from €4,900",
+          "description": "PV system up to 10 kWp including installation, commissioning, and grid registration.",
+          "features": [
+            "On-site planning and system design",
+            "Pitched or flat roof mounting",
+            "Inverter of your choice",
+            "Grid operator registration",
+            "VDE documentation and handover"
+          ],
+          "ctaLabel": "Request a quote"
+        },
+        {
+          "name": "Solar + Storage + Wallbox",
+          "price": "from €12,900",
+          "description": "Complete package: PV system with battery storage and EV charging station.",
+          "features": [
+            "Everything in Solar Basic",
+            "Battery storage sized to your consumption",
+            "BAFA-eligible wallbox installation",
+            "System integration and configuration",
+            "Training and commissioning report"
+          ],
+          "ctaLabel": "Request a quote"
+        }
+      ]
+    },
+    "faq": {
+      "heading": "Frequently asked questions",
+      "subtitle": "Answers to the questions most commonly asked before hiring ZolarByte.",
+      "items": [
+        {
+          "question": "How long does it take from first contact to a finished system?",
+          "answer": "A standard project takes four to six weeks. After the site visit, you receive a quote within 48 hours. Installation on a single-family home takes one to three days."
+        },
+        {
+          "question": "What subsidies are available for a PV system?",
+          "answer": "Feed-in tariffs are settled through the grid operator. BAFA subsidies apply to wallbox installations. ZolarByte provides all required documents for the applications."
+        },
+        {
+          "question": "Does ZolarByte use subcontractors?",
+          "answer": "No. All installations are carried out by the ZolarByte team. This ensures consistent quality and a single point of contact throughout the project."
+        },
+        {
+          "question": "Is my roof suitable for solar?",
+          "answer": "That is assessed at the site visit. Orientation, pitch, shading, and structural load are all evaluated before the quote is prepared. If the roof is unsuitable, you get an honest assessment."
+        },
+        {
+          "question": "What does an electrical safety check cost?",
+          "answer": "The price depends on the scope of the installation to be inspected. Contact ZolarByte for a fixed-price quote after stating the property size."
+        }
+      ]
+    },
+    "finalCta": {
+      "heading": "Fixed-price quote in 48 hours — free and non-binding",
+      "subtitle": "ZolarByte responds within one business day to schedule a site visit.",
+      "ctaLabel": "Request a quote"
+    }
   }
 }

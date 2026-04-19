@@ -17,8 +17,8 @@ export function SplitGrid({ children, reverse = false }: SplitGridProps) {
   
   return (
     <div className={`grid grid-cols-1 lg:grid-cols-2 ${spacing.grid.x.md} items-stretch`}>
-      <div className={reverse ? 'lg:order-2' : ''}>{textContent}</div>
-      <div className={reverse ? 'lg:order-1' : ''}>{mediaContent}</div>
+      <div className={`min-w-0 h-full ${reverse ? 'lg:order-2' : ''}`}>{textContent}</div>
+      <div className={`min-w-0 h-full ${reverse ? 'lg:order-1' : ''}`}>{mediaContent}</div>
     </div>
   );
 }

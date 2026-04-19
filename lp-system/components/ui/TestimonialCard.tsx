@@ -47,7 +47,7 @@ export function TestimonialCard({
         ${className}
       `}
     >
-      <p className={`${typography.body} text-text-secondary italic ${spacing.block.y.md}`}>
+      <p className={`${typography.body} text-text-secondary not-italic ${spacing.block.y.md}`}>
         &ldquo;{quote}&rdquo;
       </p>
       

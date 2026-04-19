@@ -2,7 +2,6 @@ import React from 'react';
 import type { SectionDeepDiveCopy } from '../config/types';
 import { SplitGrid } from '../components/layouts/SplitGrid';
 import { SingleColumn } from '../components/layouts/SingleColumn';
-import { MediaPlaceholder } from '../components/ui/MediaPlaceholder';
 import { spacing, typography, maxTextWidth, globalBackground, ColorTheme } from '../config/design-system';
 
 export type DeepDiveProps = {
@@ -13,11 +12,12 @@ export type DeepDiveProps = {
 
 /**
  * Deep Dive Section
- * Layout: SingleColumn or SplitGrid (text + media)
- * Section spacing: section.y.xl
- * Internal: H2 → body block.y.md, Body → media block.y.lg
+ * Layout: SplitGrid — copy left, vertical stepper right (stacked on mobile).
  */
-export function DeepDive({ copy, theme, locale = 'de' }: DeepDiveProps) {
+export function DeepDive({ copy, theme: _theme, locale: _locale = 'de' }: DeepDiveProps) {
+  const steps = copy.steps;
+  const isLast = (index: number) => index === steps.length - 1;
+
   return (
     <section id="deep-dive" data-section-id="deep-dive" className={`${spacing.section.y.xl} ${globalBackground.neutral.darkest}`}>
       <SingleColumn>
@@ -30,10 +30,27 @@ export function DeepDive({ copy, theme, locale = 'de' }: DeepDiveProps) {
               {copy.subtitle}
             </p>
           </div>
-          <div className="flex h-full items-stretch justify-center lg:justify-end">
-            <div className="h-full w-full">
-              <MediaPlaceholder />
-            </div>
+          <div className="flex h-full w-full items-start justify-center lg:justify-end">
+            <ol className="flex w-full max-w-xl flex-col gap-8 lg:max-w-none">
+              {steps.map((step, index) => (
+                <li key={index} className="flex min-h-0 gap-4">
+                  <div className="flex w-10 shrink-0 flex-col items-center self-stretch">
+                    <span className="relative z-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-border-strong bg-bg-default text-sm font-semibold text-text-primary">
+                      {index + 1}
+                    </span>
+                    {!isLast(index) ? (
+                      <div className="mt-2 min-h-2 w-px flex-1 bg-border-subtle" aria-hidden />
+                    ) : null}
+                  </div>
+                  <div className="min-w-0 flex-1 pt-0.5">
+                    <h3 className={`${typography.h3} text-text-primary ${spacing.element.y.xs}`}>
+                      {step.title}
+                    </h3>
+                    <p className={`${typography.body} text-text-secondary`}>{step.body}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
           </div>
         </SplitGrid>
       </SingleColumn>
